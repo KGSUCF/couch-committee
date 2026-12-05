@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Couch Committee · Sitcom discovery</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script type="module" src="app.js"></script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to shows</a>
+    <header>
+      <div class="brand">CC <span>COUCH COMMITTEE</span></div>
+      <p class="eyebrow">YOUR PERSONAL TV GUIDE</p>
+      <h1>A good evening starts<br />with a good sitcom.</h1>
+      <p>Old favorites. New possibilities. A little room on the couch.</p>
+    </header>
+    <main id="main">
+      <div id="message" role="status" aria-live="polite">
+        Tuning in… Loading the catalog.
+      </div>
+      <section class="panel" aria-labelledby="library-title">
+        <div class="heading">
+          <div>
+            <p class="eyebrow">THE COLLECTION</p>
+            <h2 id="library-title">Find your shows</h2>
+          </div>
+          <span class="badge">Local & personal</span>
+        </div>
+        <p>
+          Yes = I liked it · Meh = It was okay · No = I didn’t like it. Ratings
+          are optional.
+        </p>
+        <div class="filters">
+          <label
+            >Search titles<input
+              id="search"
+              type="search"
+              placeholder="Try Frasier…" /></label
+          ><label
+            >Premiere decade<select id="decade">
+              <option value="">Every decade</option>
+            </select></label
+          ><label
+            >Show type<select id="kind">
+              <option value="">Every type</option>
+            </select></label
+          >
+        </div>
+        <label
+          >Sort shows<select id="sort">
+            <option value="newest">Newest first</option>
+            <option value="oldest">Oldest first</option>
+            <option value="title">Title A–Z</option>
+          </select></label
+        >
+        <div id="extra-filters"></div>
+        <p id="counts" role="status"></p>
+        <div id="shows" class="cards"></div>
+        <div class="pager">
+          <button id="previous">Previous</button><span id="page-label"></span
+          ><button id="next">Next</button>
+        </div>
+      </section>
+      <div id="later-sections"></div>
+      <section class="panel" aria-labelledby="backup-title">
+        <h2 id="backup-title">Keep your place</h2>
+        <p>
+          Your choices stay in this browser, on this site. They aren’t uploaded.
+          Export a backup before clearing browser data or changing devices.
+        </p>
+        <div class="actions">
+          <button id="export">Export personal backup</button
+          ><label class="file-label"
+            >Import personal backup<input
+              type="file"
+              id="import"
+              accept=".json,application/json"
+          /></label>
+        </div>
+        <p>
+          Import validates the entire file, then asks before
+          <strong>replacing</strong> your current profile. It does not merge
+          profiles.
+        </p>
+      </section>
+      <footer>
+        Built for unhurried browsing. Catalog annotations are provisional;
+        recognition is not a promise of enjoyment.
+        <a href="https://github.com/KGSUCF/ENG6806_ChatGPT_sitcom_tracker"
+          >Project & dataset notes</a
+        >. Data includes
+        <a href="https://www.tvmaze.com/api">TVmaze</a> observations; see
+        catalog source and reuse notes.
+      </footer>
+    </main>
+  </body>
+</html>
