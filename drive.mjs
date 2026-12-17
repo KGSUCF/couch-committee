@@ -1,3 +1,4 @@
+import {equalProfiles} from './reconcile.mjs';
 // OAuth tokens live only in this tab. Drive enforces the file's sharing permissions.
 const api = 'https://www.googleapis.com/drive/v3/files';
 const folder = 'application/vnd.google-apps.folder';
@@ -58,20 +59,31 @@ export class Drive {
     return meta;
   }
   async open(id) {
-    const meta = await this.metadata(id);
-    const response = await this.request('/'+id+'?alt=media');
-    const profile = this.validate(await response.json());
-    if ((await this.metadata(id)).version !== meta.version) throw Error('History changed while opening. Please retry.');
-    this.meta = meta;
-    this.editable = !!(meta.ownedByMe && meta.capabilities?.canEdit);
-    return profile;
+    let meta = await this.metadata(id);
+    for (let attempt=0; attempt<3; attempt++) {
+      const response = await this.request('/'+id+'?alt=media');
+      const profile = this.validate(await response.json());
+      const after = await this.metadata(id);
+      if (after.version === meta.version) {
+        this.meta = after;
+        this.editable = !!(after.ownedByMe && after.capabilities?.canEdit);
+        this.saved = structuredClone(profile);
+        return profile;
+      }
+      meta = after;
+    }
+    throw Error('History is still changing. Please retry.');
   }
   async write(profile) {
     const {id,version,parents} = this.meta;
     const check = async () => {
       const current = await this.metadata(id);
       if (!this.editable || !current.ownedByMe || !current.capabilities?.canEdit) throw Error('Only the file owner can save.');
-      if (version !== current.version) throw Error('History changed elsewhere. Export your pending changes before reloading.');
+      if (version !== current.version) {
+        const error=Error('Drive has a newer version.');
+        error.stale=true;
+        throw error;
+      }
     };
     await check();
     const day = new Date().toISOString().slice(0,10);
@@ -84,7 +96,15 @@ export class Drive {
       this.backedUp = day;
       await check();
     }
-    const updated = await this.json('upload/drive/v3/files/'+id+'?uploadType=media&fields='+fields,'PATCH',profile);
-    this.meta = updated;
+    try {
+      this.meta = await this.json('upload/drive/v3/files/'+id+'?uploadType=media&fields='+fields,'PATCH',profile);
+    } catch (error) {
+      // A lost upload response does not mean the upload failed. Read before retrying.
+      const probe=new Drive(this.token,this.validate);
+      const remote=await probe.open(id).catch(()=>null);
+      if (!remote || !probe.editable || !equalProfiles(profile,remote)) throw error;
+      this.meta=probe.meta;
+    }
+    this.saved=structuredClone(profile);
   }
 }

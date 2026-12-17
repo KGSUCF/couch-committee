@@ -1,3 +1,4 @@
+import {equalProfiles,reconcile} from './reconcile.mjs';
 import {Drive, scope} from './drive.mjs';
 import {clientId, pickerKey} from './google-config.mjs';
 const scripts = new Map();
@@ -57,7 +58,7 @@ export function household({validate, replace, fresh, lock}) {
   function status(text,error=false) {
     const banner=$('save-status');
     banner.hidden=!(pending || error || text==='Saved to Google Drive.');
-    banner.textContent=error?'Drive needs attention · See details':pending?'Saving to Drive…':'Saved to Google Drive ✓';
+    banner.textContent=error?'Drive needs attention · See details':pending?'Saving to Drive…':'Saved to Google Drive ✓ '+lastSave;
     banner.classList.toggle('error',error);
     $('switch-account').hidden=!hint || !!drive?.meta;
     $('switch-account').disabled=!ready || busy || connecting;
@@ -72,30 +73,53 @@ export function household({validate, replace, fresh, lock}) {
     $('leave').disabled=busy || connecting;
     $('create').disabled=busy || connecting || paused;
     $('shared').disabled=busy || connecting || !pickerKey || paused;
+    $('save-now').hidden=!drive?.editable;
+    $('save-now').disabled=!pending || paused || busy || connecting;
     $('retry').hidden=!pending || !paused;
     $('drive-file').hidden=!drive?.meta || !drive.editable;
     if (drive?.meta && drive.editable) $('drive-file').href='https://drive.google.com/file/d/'+drive.meta.id+'/view';
     lock(connecting || (!!drive && (!drive.editable || paused)));
   }
-  const fail=e=>{paused=true;busy=connecting=false;status((pending?'Changes not saved to Drive. Export a backup before leaving. ':'')+e.message,true)};
+  let lastSave='';
+  function rebase(session,remote) {
+    if (!session.editable || drive.meta.id!==session.meta.id)
+      throw Error('Reconnect as the owner of this household.');
+    const merged=reconcile(drive.saved,pending,remote);
+    if (!equalProfiles(merged,pending)) replace(merged);
+    pending=equalProfiles(merged,remote)?null:merged;
+    session.backedUp=drive.backedUp;
+    drive=session;
+  }
+  const fail=e=>{paused=true;busy=connecting=false;status((pending?'Save unconfirmed. Export a backup before leaving. ':'')+e.message,true)};
   async function flush() {
     if (busy || !pending || paused || connecting) return;
     busy=true;
     status('Saving to Google Drive…');
     try {
-      const snapshot=pending;
-      await drive.write(snapshot);
-      if (pending===snapshot) pending=null;
+      let retries=0;
+      while (pending) {
+        const snapshot=pending;
+        try {
+          await drive.write(snapshot);
+          if (pending===snapshot) pending=null;
+          retries=0;
+        } catch (e) {
+          if (!e.stale || ++retries>3) throw e;
+          const session=new Drive(drive.token,validate);
+          const remote=await session.open(drive.meta.id);
+          // Include edits made while waiting for Drive, even after the upload started.
+          rebase(session,remote);
+        }
+      }
       busy=false;
-      if (pending) return flush();
+      lastSave=new Date().toLocaleTimeString([], {hour:'numeric',minute:'2-digit'});
       status('Saved to Google Drive.');
     } catch(e) {fail(e)}
   }
   async function open(session,id,resume=false) {
     const data=await session.open(id);
     if (resume && pending) {
-      if (!session.editable || drive.meta.id!==id || session.meta.version!==drive.meta.version)
-        throw Error('Drive has a different version or account. Export before reloading.');
+      rebase(session,data);
     } else {pending=null; replace(data)}
     const newSession=drive!==session || !drive?.meta;
     drive=session;
@@ -142,6 +166,7 @@ export function household({validate, replace, fresh, lock}) {
         }).build().setVisible(true);
     } catch(e){fail(e)}
   };
+  $('save-now').onclick=()=>{clearTimeout(timer);flush()};
   $('retry').onclick=()=>{paused=false;flush()};
   $('leave').onclick=()=>{
     if (connecting || (busy && pending)) return;

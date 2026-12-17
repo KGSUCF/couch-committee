@@ -37,7 +37,7 @@ test('Back up before writing, skip duplicate daily copies and stop on a stale ve
   await d.write(profile);
   await d.write(profile);
   version++;
-  await assert.rejects(d.write(profile),/changed elsewhere/);
+  await assert.rejects(d.write(profile),/newer version/);
   assert.deepEqual(calls,['POST','PATCH','PATCH']);
 });
 test('A failed backup stops the write',async()=>{
@@ -46,4 +46,21 @@ test('A failed backup stops the write',async()=>{
   d.find=async key=>key.startsWith('backup-')?undefined:key;
   d.json=async(path,method)=>{assert.equal(method,'POST');throw Error('Quota exceeded')};
   await assert.rejects(d.write(profile),/Quota/);
+});
+
+test('A lost upload reply is verified against actual Drive data',async()=>{
+  const d=drive();
+  d.meta=meta; d.editable=true; d.backedUp=new Date().toISOString().slice(0,10);
+  d.metadata=async()=>meta;
+  d.json=async()=>{throw Error('Reply lost')};
+  const original=globalThis.fetch;
+  try {
+    let remote=profile;
+    globalThis.fetch=async url=>Response.json(url.includes('alt=media')?remote:{...meta,version:'2'});
+    await d.write(profile);
+    assert.equal(d.meta.version,'2');
+    d.metadata=async()=>d.meta;
+    remote={...profile,version:99};
+    await assert.rejects(d.write(profile),/Reply lost/);
+  } finally {globalThis.fetch=original}
 });
