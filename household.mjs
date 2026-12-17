@@ -14,14 +14,60 @@ function script(src) {
 export function household({validate, replace, fresh, lock}) {
   const $=id=>document.getElementById(id);
   let drive, pending, busy=false, timer, paused=false, connecting=false;
+  const storage = document.defaultView;
+  const key = 'couch-committee-google-hint';
+  let hint = '', generation = 0, ready = false;
+  try {hint = storage.localStorage.getItem(key) || ''} catch {}
+  $('remember').checked = !!hint;
+  function updateHint(email) {
+    hint = email;
+    try {
+      if (email) storage.localStorage.setItem(key,email);
+      else storage.localStorage.removeItem(key);
+    } catch {
+      $('remember-note').textContent='Could not update saved email. Check browser storage settings.';
+    }
+    $('switch-account').hidden = !hint || !!drive?.meta;
+  }
+  async function remember(session) {
+    const request=++generation;
+    if (!$('remember').checked || !session?.meta) return;
+    try {
+      const res=await fetch('https://www.googleapis.com/drive/v3/about?fields=user(emailAddress)', {
+        headers:{Authorization:'Bearer '+session.token},cache:'no-store',signal:AbortSignal.timeout(10000)
+      });
+      if (!res.ok) throw Error();
+      const email=(await res.json()).user?.emailAddress;
+      if (!email) throw Error();
+      if (request===generation && $('remember').checked && session===drive) {
+        updateHint(email);
+        if (hint) $('remember-note').textContent='Uncheck to forget your email. Close household ends this session.';
+      }
+    } catch {
+      if (request===generation) $('remember-note').textContent='Could not remember this account. You can still use Drive.';
+    }
+  }
+  $('remember').onchange=()=>{
+    generation++;
+    if (!$('remember').checked) {
+      updateHint('');
+      $('remember-note').textContent='Google may ask you to choose an account next time.';
+    } else remember(drive);
+  };
   function status(text,error=false) {
+    const banner=$('save-status');
+    banner.hidden=!(pending || error || text==='Saved to Google Drive.');
+    banner.textContent=error?'Drive needs attention · See details':pending?'Saving to Drive…':'Saved to Google Drive ✓';
+    banner.classList.toggle('error',error);
+    $('switch-account').hidden=!hint || !!drive?.meta;
+    $('switch-account').disabled=!ready || busy || connecting;
     $('sync').textContent=text;
     $('sync').classList.toggle('error',error);
     $('mode').textContent=drive?.meta ? drive.editable?'Household · Owner':'Household · Viewer':'This browser only';
     $('leave').hidden=!drive;
     $('refresh').hidden=!drive?.meta;
     $('refresh').disabled=busy || connecting;
-    $('connect').disabled=busy || connecting || !clientId;
+    $('connect').disabled=busy || connecting || !ready || !clientId;
     $('connect').textContent=drive?'Reconnect Google Drive':'Connect Google Drive';
     $('leave').disabled=busy || connecting;
     $('create').disabled=busy || connecting || paused;
@@ -51,7 +97,9 @@ export function household({validate, replace, fresh, lock}) {
       if (!session.editable || drive.meta.id!==id || session.meta.version!==drive.meta.version)
         throw Error('Drive has a different version or account. Export before reloading.');
     } else {pending=null; replace(data)}
+    const newSession=drive!==session || !drive?.meta;
     drive=session;
+    if (newSession || !$("choice").hidden) remember(session);
     connecting=paused=busy=false;
     $('choice').hidden=true;
     status(drive.editable?'Household open. Changes save automatically.':'Viewing shared history. Only the owner can edit.');
@@ -119,17 +167,23 @@ export function household({validate, replace, fresh, lock}) {
   status('Connect to open your household. Until then, changes stay in this browser.');
   $('connect').disabled=true;
   script('https://accounts.google.com/gsi/client').then(()=>{
+    ready=true;
     $('connect').disabled=false;
-    $('connect').onclick=()=>{
+    $('switch-account').disabled=false;
+    $('switch-account').onclick=()=>authorize(true);
+    $('connect').onclick=()=>authorize(false);
+    function authorize(choose){
       if (busy || connecting) return;
       connecting=true;
       status('Waiting for Google…');
       lock(true);
       try {
+        const reuse = !choose && hint && $('remember').checked;
         google.accounts.oauth2.initTokenClient({client_id:clientId,scope,include_granted_scopes:false,
+          ...(reuse ? {login_hint:hint} : {}),
           callback:r=>r.access_token?connected(r.access_token).catch(fail):fail(Error('Google access was not granted.')),
           error_callback:()=>fail(Error('Google sign-in closed. Connect again when ready.'))
-        }).requestAccessToken({prompt:'select_account'});
+        }).requestAccessToken({prompt:reuse?'':'select_account'});
       } catch(e){fail(e)}
     };
   }).catch(fail);

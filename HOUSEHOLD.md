@@ -21,3 +21,9 @@ Connected changes queue automatically. Wait for the saved message before switchi
 The first change each UTC day copies the previous file to the private backups folder. Backups accumulate until the owner removes them. Download one and use Import to restore it. Never commit personal profile files. The tracker does not share files automatically.
 
 Run node --test tests/*.test.mjs with jsdom installed for the interface suite. Drive tests simulate responses. Real Google authorization and two-account verification require configured credentials.
+
+## Returning on a personal device
+
+In a regular Firefox tab on Android, check **Remember my Google email on this device** before connecting, or while the household is open. This saves just the Drive account email as a Google login hint in this browser on the kgsucf.github.io origin. Other pages on this origin can also read local storage. Use only on trusted devices. Uncheck to forget it. Choose another account overrides the hint. Closing the household ends the active connection but keeps the preference.
+
+After refreshing, tap Connect Google Drive. Google may still require account selection or authorization. No access token is persisted. Use Reload from Drive to refresh your list without restarting the session. A green confirmation appears above the catalog after a successful cloud save.

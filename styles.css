@@ -339,3 +339,23 @@ legend {
   .compact .card {grid-template-columns:minmax(0,1fr) auto}
   .card,.pattern {overflow-wrap:anywhere}
 }
+
+#save-status:not([hidden]) {
+  position: sticky;
+  top: 8px;
+  z-index: 3;
+  display: block;
+  width: fit-content;
+  margin: 0 auto 12px;
+  padding: 7px 16px;
+  border-radius: 24px;
+  background: var(--teal);
+  color: white;
+  font-size: 14px;
+  font-weight: 650;
+  text-decoration: none;
+}
+#save-status.error {background: #902c20}
+#home-title {scroll-margin-top: 72px}
+#remember-label {cursor:pointer}
+#remember-note {margin-top: 4px}

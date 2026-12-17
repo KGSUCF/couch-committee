@@ -23,8 +23,11 @@
       <section class="panel" aria-labelledby="home-title">
         <div class="heading"><h2 id="home-title">Our household</h2><span id="mode" class="badge">This browser only</span></div>
         <p id="sync" role="status">Checking storage…</p>
+        <label id="remember-label"><input id="remember" type="checkbox"> Remember my Google email on this device</label>
+        <p class="meta" id="remember-note">For personal devices only. You’ll still tap Connect after reopening. Uncheck to forget the address.</p>
         <div class="actions">
           <button id="connect">Connect Google Drive</button>
+          <button id="switch-account" hidden>Choose another account</button>
           <button id="retry" hidden>Retry save</button>
           <button id="refresh" hidden>Reload from Drive</button>
           <button id="leave" hidden>Close household</button>
@@ -36,10 +39,11 @@
         </div>
         <details><summary>How sharing works</summary>
           <p>On your first visit, connect Google Drive and create a household. On other devices, connect with the same account. Wait for “Saved to Google Drive” before switching devices.</p>
-          <p>To invite someone, open the file in Drive and share just viewing-history.json with their Google account as a Viewer. Keep general access restricted. They can connect here and select the shared file. Only the owner can edit.</p>
+          <p>To invite someone, open the file in Drive and share just viewing-history.json with their Google account as a Viewer. Keep general access restricted. The file includes ratings, survey answers and preference adjustments. Opening shared files in this tracker still requires Google Picker setup. Only the owner can edit.</p>
           <p>Google access applies to files created or opened with this tracker. Close the household on a shared device. Google may ask you to reconnect periodically.</p>
         </details>
       </section>
+      <a href="#home-title" id="save-status" hidden></a>
       <div id="message" role="status" aria-live="polite">
         Tuning in… Loading the catalog.
       </div>
