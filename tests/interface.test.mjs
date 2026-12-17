@@ -191,3 +191,7 @@ assert(document.getElementById("counts").textContent.includes("1 rated"));
 console.log(
   "Invalid/cancelled/legacy replacement import and refresh persistence passed.",
 );
+
+// Release the Drive refresh timers created by both simulated visits.
+dom.window.close();
+fresh.window.close();
