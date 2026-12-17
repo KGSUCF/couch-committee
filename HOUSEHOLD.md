@@ -1,0 +1,23 @@
+# The Couch Committee
+
+[Open the personal tracker](https://kgsucf.github.io/couch-committee/). See [the baseline](BASELINE.md) for the separate, preserved course project.
+
+## One-time website setup
+
+1. Create a Google Cloud project under the household owner's personal account. Enable Google Drive API and Google Picker API.
+2. In Google Auth Platform set up Branding with the app name and support email. Choose External, Testing and add the owner and each invited viewer as test users. Under Data Access select only https://www.googleapis.com/auth/drive.file.
+3. Create a Web application OAuth client. The authorized JavaScript origin is https://kgsucf.github.io (no path). Use the public client ID in google-config.mjs. Never publish a client secret, password, token or downloaded credential file.
+4. For the viewer chooser, create a browser API key restricted to websites matching https://kgsucf.github.io/* and to Google Picker API only. Use that restricted browser key as pickerKey in google-config.mjs. It will be visible in the public webpage. The owner connection works independently of the chooser.
+5. Test with a disposable rating. Confirm that Drive shows Couch Committee/viewing-history.json, wait for the saved message and reconnect on another device. Share only the JSON file with a specific Google account as Viewer. Keep General access restricted and the parent folder private. Verify a viewer can open it using Open a shared household and cannot edit. Undo or clear the trial entry before using it for real.
+
+## Everyday use
+
+Connect on each visit. Owner sign-in finds the existing household. The first connection offers a blank household or a shared file. A viewer selects the shared file through Google Picker. There is no need to make a new file on another device. Browser-only history stays separate. Export and import allow deliberate replacement after validation. On Android, open the personal tracker in Chrome and choose Add to Home screen.
+
+Only the Drive owner can edit in the tracker. Drive permissions protect the underlying file. Google sessions expire and may require another click. Tokens and the connected profile stay in memory. Close the household on shared devices. Local mode uses a different key from the coursework. The sites share an origin, so keep other sites at that origin trusted.
+
+Connected changes queue automatically. Wait for the saved message before switching devices. Open tabs check every 30 seconds while visible and on return. Use one editing device at a time. Version checks detect earlier saves but cannot guarantee against simultaneous writes between the check and upload. Export any unsaved changes before reloading. A tab closed before upload can lose pending changes. No offline sync is provided.
+
+The first change each UTC day copies the previous file to the private backups folder. Backups accumulate until the owner removes them. Download one and use Import to restore it. Never commit personal profile files. The tracker does not share files automatically.
+
+Run node --test tests/*.test.mjs with jsdom installed for the interface suite. Drive tests simulate responses. Real Google authorization and two-account verification require configured credentials.

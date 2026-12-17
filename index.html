@@ -3,6 +3,10 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="manifest" href="./manifest.webmanifest">
+    <link rel="icon" href="./couch.svg">
+    <link rel="apple-touch-icon" href="./couch-192.png">
+    <meta name="theme-color" content="#184d47">
     <title>Couch Committee · Sitcom discovery</title>
     <link rel="stylesheet" href="styles.css" />
     <script type="module" src="app.js"></script>
@@ -10,12 +14,32 @@
   <body>
     <a class="skip" href="#main">Skip to shows</a>
     <header>
-      <div class="brand">CC <span>COUCH COMMITTEE</span></div>
+      <div class="brand"><img src="couch.svg" width="52" height="52" alt=""> <span>COUCH COMMITTEE</span></div>
       <p class="eyebrow">YOUR PERSONAL TV GUIDE</p>
       <h1>A good evening starts<br />with a good sitcom.</h1>
       <p>Old favorites. New possibilities. A little room on the couch.</p>
     </header>
     <main id="main">
+      <section class="panel" aria-labelledby="home-title">
+        <div class="heading"><h2 id="home-title">Our household</h2><span id="mode" class="badge">This browser only</span></div>
+        <p id="sync" role="status">Checking storage…</p>
+        <div class="actions">
+          <button id="connect">Connect Google Drive</button>
+          <button id="retry" hidden>Retry save</button>
+          <button id="refresh" hidden>Reload from Drive</button>
+          <button id="leave" hidden>Close household</button>
+          <a id="drive-file" hidden target="_blank" rel="noopener noreferrer">Open file in Drive</a>
+        </div>
+        <div id="choice" hidden>
+          <button id="create">Create my household</button>
+          <button id="shared">Open a shared household</button>
+        </div>
+        <details><summary>How sharing works</summary>
+          <p>On your first visit, connect Google Drive and create a household. On other devices, connect with the same account. Wait for “Saved to Google Drive” before switching devices.</p>
+          <p>To invite someone, open the file in Drive and share just viewing-history.json with their Google account as a Viewer. Keep general access restricted. They can connect here and select the shared file. Only the owner can edit.</p>
+          <p>Google access applies to files created or opened with this tracker. Close the household on a shared device. Google may ask you to reconnect periodically.</p>
+        </details>
+      </section>
       <div id="message" role="status" aria-live="polite">
         Tuning in… Loading the catalog.
       </div>
@@ -25,7 +49,7 @@
             <p class="eyebrow">THE COLLECTION</p>
             <h2 id="library-title">Find your shows</h2>
           </div>
-          <span class="badge">Local & personal</span>
+
         </div>
         <p>
           Yes = I liked it · Meh = It was okay · No = I didn’t like it. Ratings
@@ -66,8 +90,7 @@
       <section class="panel" aria-labelledby="backup-title">
         <h2 id="backup-title">Keep your place</h2>
         <p>
-          Your choices stay in this browser, on this site. They aren’t uploaded.
-          Export a backup before clearing browser data or changing devices.
+          Export the profile currently on screen. Browser-only entries stay separate from your household. While connected, the first save each day also backs up the previous Drive file.
         </p>
         <div class="actions">
           <button id="export">Export personal backup</button
@@ -87,7 +110,7 @@
       <footer>
         Built for unhurried browsing. Catalog annotations are provisional;
         recognition is not a promise of enjoyment.
-        <a href="https://github.com/KGSUCF/ENG6806_ChatGPT_sitcom_tracker"
+        <a href="https://github.com/KGSUCF/couch-committee"
           >Project & dataset notes</a
         >. Data includes
         <a href="https://www.tvmaze.com/api">TVmaze</a> observations; see

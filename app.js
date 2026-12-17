@@ -1,3 +1,4 @@
+import { household } from "./household.mjs";
 import {
   emptyProfile,
   validateProfile,
@@ -15,6 +16,13 @@ let catalog,
   page = 0,
   storageBlocked = false;
 const undo = [];
+let syncSave = () => false, locked = false;
+function lock(value) {
+  locked = value;
+  document.querySelectorAll("[data-view],[data-rate],[data-seen],[data-longago],[data-adjust],[data-survey],#reset-survey,#reset-adjustments,#import")
+    .forEach(el => el.disabled = value || (el.dataset.rate === "" && !profile.ratings[el.dataset.id]));
+  $("undo").disabled = value || !undo.length;
+}
 const escape = (s) =>
   String(s).replace(
     /[&<>"']/g,
@@ -28,6 +36,7 @@ const notice = (text, error = false) => {
   $("message").classList.toggle("error", error);
 };
 function save(next, restore = false) {
+  if (locked) return false;
   if (storageBlocked && !restore) {
     notice(
       "Saved data could not be read. Export or repair it before making changes; nothing has been overwritten.",
@@ -36,12 +45,13 @@ function save(next, restore = false) {
     return false;
   }
   try {
-    localStorage.setItem(STORAGE_KEY, JSON.stringify(next));
+    const cloud = syncSave(next);
+    if (!cloud) localStorage.setItem(STORAGE_KEY, JSON.stringify(next));
     undo.push(structuredClone(profile));
     if (undo.length > 30) undo.shift();
     profile = next;
     storageBlocked = false;
-    notice("Saved in this browser.");
+    notice(cloud ? "" : "Saved in this browser.");
     return true;
   } catch {
     notice(
@@ -112,7 +122,7 @@ function render() {
   renderRecommendations();
   renderSurvey();
   renderPatterns();
-  $("undo").disabled = undo.length === 0;
+  lock(locked);
 }
 function featureLabel(key) {
   const [group, value] = key.split(":");
@@ -147,7 +157,7 @@ function renderRecommendations() {
 $("later-sections").innerHTML =
   '<section class="panel" aria-labelledby="recommend-title"><p class="eyebrow">NEXT ON YOUR TV</p><h2 id="recommend-title">A few possibilities</h2><p>By default, recommendations use the catalog’s 165 documented-selection records and only shows you marked Not seen. Recognition determines eligibility, never your personal score.</p><label><input type="checkbox" id="include-unknown"> Include Unknown viewing status (these may already be familiar)</label><label><input type="checkbox" id="include-candidates"> Also include the 139 candidates needing reputation evidence</label><label><input type="checkbox" id="discovery"> Broader discovery list: up to 50, ranked from the full eligible pool</label><p id="rec-summary" role="status"></p><div id="recommendations" class="cards"></div><p class="meta">Use the same Seen/rating controls here. Results refresh immediately; Undo above restores recent changes. Negative scores can still appear when all options fit poorly. No score is a match percentage.</p></section>';
 for (const id of ["include-unknown", "include-candidates", "discovery"])
-  $(id).onchange = renderRecommendations;
+  $(id).onchange = () => {renderRecommendations(); lock(locked);};
 function renderSurvey() {
   for (const q of SURVEY)
     $("survey-" + q.key).value = String(profile.survey[q.key] || 0);
@@ -383,8 +393,17 @@ async function start() {
       .querySelectorAll("button,input,select")
       .forEach((e) => (e.disabled = false));
     render();
-    if (!storageBlocked)
-      notice("Ready. Your ratings are optional and private to this browser.");
+    syncSave = household({
+      validate: raw => validateProfile(raw, catalog), fresh: emptyProfile, lock,
+      replace(data) {
+        profile = data;
+        storageBlocked = false;
+        undo.length = 0;
+        notice("");
+        render();
+      },
+    });
+    if (!storageBlocked) notice("");
   } catch (error) {
     notice(
       `Could not load the catalog: ${error.message}. Serve this folder over HTTP, or reload to retry.`,

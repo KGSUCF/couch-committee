@@ -325,3 +325,17 @@ legend {
 .compact .status-controls button {
   padding: 6px 10px;
 }
+.brand,.actions {display:flex;align-items:center}
+#mode {display:inline-block;white-space:normal}
+#connect:enabled,#create {color:white;background:var(--teal)}
+#choice {margin-top:12px}
+#sync {overflow-wrap:anywhere}
+#message:empty {display:none}
+#drive-file {font-size:15px}
+@media(max-width:480px){
+  #mode {margin-top:8px}
+  .file-label input {max-width:100%}
+  .file-label {min-width:0}
+  .compact .card {grid-template-columns:minmax(0,1fr) auto}
+  .card,.pattern {overflow-wrap:anywhere}
+}

@@ -1,3 +1,9 @@
+# The Couch Committee · Personal edition
+
+[Open the tracker](https://kgsucf.github.io/couch-committee/) · [Household setup and backups](HOUSEHOLD.md) · [Preserved starting point](BASELINE.md)
+
+The course notes below describe the original version. The personal edition adds optional Google Drive storage and phone icons. Until Google setup is complete, use browser mode for practice only.
+
 # Sitcom Tracker and Recommender
 
 A learning project for ENG 6806: build a personal sitcom discovery tool while practicing plain HTML, CSS, JavaScript, and GitHub version control.

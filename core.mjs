@@ -1,7 +1,7 @@
 // Pure data functions: no browser or storage access, so they are easy to test.
 export const FORMAT = "couch-committee-profile";
 export const VERSION = 4;
-export const STORAGE_KEY = "couch-committee-profile";
+export const STORAGE_KEY = "couch-committee-personal-v1";
 export const emptyProfile = () => ({
   format: FORMAT,
   version: VERSION,

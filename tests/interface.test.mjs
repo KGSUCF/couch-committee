@@ -16,6 +16,7 @@ globalThis.confirm = () => true;
 globalThis.fetch = async () => ({ ok: true, json: async () => catalog });
 const app = fs
   .readFileSync(new URL("app.js", root), "utf8")
+  .replace("./household.mjs", new URL("household.mjs", root).href)
   .replace("./core.mjs", new URL("core.mjs", root).href);
 await import(
   "data:text/javascript;base64," + Buffer.from(app).toString("base64")
@@ -34,7 +35,7 @@ assert.equal(document.querySelectorAll("#shows .card").length, 1);
 const card = document.querySelector("#shows .card");
 const id = card.querySelector("[data-rate]").dataset.id;
 card.querySelector("[data-rate=yes]").click();
-let p = JSON.parse(localStorage.getItem("couch-committee-profile"));
+let p = JSON.parse(localStorage.getItem("couch-committee-personal-v1"));
 assert.equal(p.ratings[id], "yes");
 assert.equal(p.viewing[id], "seen");
 let sel = document.querySelector("#shows [data-view]");
@@ -42,7 +43,7 @@ globalThis.confirm = () => false;
 sel.value = "not-seen";
 sel.dispatchEvent(event("change"));
 assert.equal(
-  JSON.parse(localStorage.getItem("couch-committee-profile")).ratings[id],
+  JSON.parse(localStorage.getItem("couch-committee-personal-v1")).ratings[id],
   "yes",
 );
 globalThis.confirm = () => true;
@@ -50,12 +51,12 @@ sel = document.querySelector("#shows [data-view]");
 sel.value = "not-seen";
 sel.dispatchEvent(event("change"));
 assert.equal(
-  JSON.parse(localStorage.getItem("couch-committee-profile")).ratings[id],
+  JSON.parse(localStorage.getItem("couch-committee-personal-v1")).ratings[id],
   undefined,
 );
 $("undo").click();
 assert.equal(
-  JSON.parse(localStorage.getItem("couch-committee-profile")).ratings[id],
+  JSON.parse(localStorage.getItem("couch-committee-personal-v1")).ratings[id],
   "yes",
 );
 $("search").value = "";
@@ -74,13 +75,13 @@ const survey = $("survey-tone:warm");
 survey.value = "1";
 survey.dispatchEvent(event("change"));
 assert.equal(
-  JSON.parse(localStorage.getItem("couch-committee-profile")).survey[
+  JSON.parse(localStorage.getItem("couch-committee-personal-v1")).survey[
     "tone:warm"
   ],
   1,
 );
 $("reset-survey").click();
-p = JSON.parse(localStorage.getItem("couch-committee-profile"));
+p = JSON.parse(localStorage.getItem("couch-committee-personal-v1"));
 assert.deepEqual(p.survey, {});
 assert.equal(p.ratings[id], "yes");
 console.log(
@@ -91,18 +92,18 @@ const correction = document.querySelector("[data-adjust]"),
 correction.value = "ignore";
 correction.dispatchEvent(event("change"));
 assert.equal(
-  JSON.parse(localStorage.getItem("couch-committee-profile")).adjustments[
+  JSON.parse(localStorage.getItem("couch-committee-personal-v1")).adjustments[
     feature
   ],
   "ignore",
 );
 $("reset-adjustments").click();
-p = JSON.parse(localStorage.getItem("couch-committee-profile"));
+p = JSON.parse(localStorage.getItem("couch-committee-personal-v1"));
 assert.deepEqual(p.adjustments, {});
 assert.equal(p.ratings[id], "yes");
 console.log("DOM feature corrections and independent reset passed.");
 // Import is atomic, replacement-only, and cancelable.
-const before = localStorage.getItem("couch-committee-profile");
+const before = localStorage.getItem("couch-committee-personal-v1");
 async function importText(text) {
   await $("import").onchange({
     target: {
@@ -112,7 +113,7 @@ async function importText(text) {
   });
 }
 await importText("{broken");
-assert.equal(localStorage.getItem("couch-committee-profile"), before);
+assert.equal(localStorage.getItem("couch-committee-personal-v1"), before);
 globalThis.confirm = () => false;
 await importText(
   JSON.stringify({
@@ -121,7 +122,7 @@ await importText(
     ratings: {},
   }),
 );
-assert.equal(localStorage.getItem("couch-committee-profile"), before);
+assert.equal(localStorage.getItem("couch-committee-personal-v1"), before);
 globalThis.confirm = () => true;
 await importText(
   JSON.stringify({
@@ -130,14 +131,14 @@ await importText(
     ratings: { [id]: "meh" },
   }),
 );
-p = JSON.parse(localStorage.getItem("couch-committee-profile"));
+p = JSON.parse(localStorage.getItem("couch-committee-personal-v1"));
 assert.equal(p.version, 4);
 assert.equal(p.ratings[id], "meh");
 assert.equal(p.viewing[id], "seen");
 assert.deepEqual(p.survey, {});
 assert.deepEqual(p.adjustments, {});
 
-const savedBeforeSorting = localStorage.getItem("couch-committee-profile");
+const savedBeforeSorting = localStorage.getItem("couch-committee-personal-v1");
 const recBeforeSorting = document.getElementById("recommendations").innerHTML;
 $("search").value = "";
 $("search").dispatchEvent(event("input"));
@@ -162,7 +163,7 @@ $("sort").value = "title";
 $("sort").dispatchEvent(event("input"));
 assert.equal($("search").value, "Frasier");
 assert.equal(
-  localStorage.getItem("couch-committee-profile"),
+  localStorage.getItem("couch-committee-personal-v1"),
   savedBeforeSorting,
 );
 assert.equal(
@@ -173,19 +174,19 @@ console.log(
   "DOM sorting: default/newest, oldest, pagination reset, retained search, profile and recommendation invariance passed.",
 );
 // Simulate a fresh page using the saved browser data.
-const stored = localStorage.getItem("couch-committee-profile");
+const stored = localStorage.getItem("couch-committee-personal-v1");
 const fresh = new JSDOM(fs.readFileSync(new URL("index.html", root), "utf8"), {
   url: "http://localhost:8000",
 });
 for (const key of ["document", "localStorage", "Option"])
   globalThis[key] = fresh.window[key];
-localStorage.setItem("couch-committee-profile", stored);
+localStorage.setItem("couch-committee-personal-v1", stored);
 await import(
   "data:text/javascript;base64," +
     Buffer.from(app + "\n// fresh page").toString("base64")
 );
 await new Promise((r) => setTimeout(r, 20));
-assert.equal(localStorage.getItem("couch-committee-profile"), stored);
+assert.equal(localStorage.getItem("couch-committee-personal-v1"), stored);
 assert(document.getElementById("counts").textContent.includes("1 rated"));
 console.log(
   "Invalid/cancelled/legacy replacement import and refresh persistence passed.",
