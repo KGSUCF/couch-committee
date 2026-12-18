@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Couch Committee</title>
+  <link rel="icon" href="./couch-192.png" sizes="192x192">
+  <link rel="apple-touch-icon" href="./couch-192.png">
+  <meta name="theme-color" content="#184d47">
+  <!-- Keep this ordinary bookmark page free of web app installation metadata. -->
+</head>
+<body>
+  <main role="status">Opening the Couch Committee…</main>
+  <script type="module">
+    // Keep the shortcut URL in a normal tab and share the main tracker UI.
+    try {
+      const response = await fetch('./index.html', {cache:'no-cache'});
+      if (!response.ok) throw Error('Page unavailable');
+      const page = new DOMParser().parseFromString(await response.text(), 'text/html');
+      const css = page.querySelector('link[rel="stylesheet"]');
+      const script = page.querySelector('script[type="module"][src]');
+      if (!css || !script || !page.getElementById('connect')) throw Error('Incomplete page');
+      document.head.append(css);
+      document.body.replaceChildren(...page.body.childNodes);
+      await import(script.src);
+    } catch {
+      const message = document.createElement('main');
+      message.setAttribute('role','alert');
+      message.textContent = 'Could not open the tracker. Check your connection and reload, or ';
+      const link = document.createElement('a');
+      link.href = './';
+      link.textContent = 'open the main tracker';
+      message.append(link);
+      document.body.replaceChildren(message);
+    }
+  </script>
+</body>
+</html>
