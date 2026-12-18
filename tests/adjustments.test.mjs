@@ -49,3 +49,11 @@ assert.deepEqual(
 console.log(
   "Corrections, ignore, reset, conflicting/sparse evidence, v3 migration and backups passed.",
 );
+
+const old = {...sparse,version:4};
+assert.equal(validateProfile(old,c).ratings[s.id],'yes');
+const favorite = structuredClone(sparse);
+favorite.ratings[s.id]='fame';
+assert.deepEqual(validateProfile(JSON.parse(JSON.stringify(favorite)),c),favorite);
+assert.deepEqual(ratingEvidence(c,favorite),ratingEvidence(c,sparse));
+assert.throws(()=>validateProfile({...favorite,viewing:{}},c),/Seen/);

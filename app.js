@@ -9,7 +9,7 @@ import {
   ratingEvidence,
   SURVEY,
   sortShows,
-} from "./core.mjs";
+} from "./core.mjs?v=5";
 const $ = (id) => document.getElementById(id);
 let catalog,
   profile,
@@ -63,7 +63,7 @@ function save(next, restore = false) {
 }
 function card(show) {
   const rating = profile.ratings[show.id];
-  return `<article class="card"><h3>${escape(show.title)}</h3><p class="meta">${show.years.start ?? "Unknown premiere"} · ${escape(show.kind)} · ${escape(show.medium)}</p><div class="status-controls"><label>Viewing status<select data-view="${escape(show.id)}" aria-label="Viewing status for ${escape(show.title)}">${[
+  return `<article class="card"><h3>${rating === "fame" ? '<span class="honor" aria-label="Hall of Fame">★</span> ' : ""}${escape(show.title)}</h3><p class="meta">${show.years.start ?? "Unknown premiere"} · ${escape(show.kind)} · ${escape(show.medium)}</p><div class="status-controls"><label>Viewing status<select data-view="${escape(show.id)}" aria-label="Viewing status for ${escape(show.title)}">${[
     ["unknown", "Unknown"],
     ["seen", "Seen"],
     ["not-seen", "Not seen"],
@@ -75,6 +75,7 @@ function card(show) {
     .join(
       "",
     )}</select></label><button data-seen="${escape(show.id)}">${statusOf(profile, show.id) === "seen" ? "Seen ✓" : "Mark Seen"}</button><button data-longago="${escape(show.id)}">Too long ago to judge</button></div><div class="rating actions" role="group" aria-label="Rate ${escape(show.title)}">${[
+    ["fame", "Hall of Fame", "I loved it"],
     ["yes", "Yes", "I liked it"],
     ["meh", "Meh", "It was okay"],
     ["no", "No", "I didn’t like it"],
@@ -98,6 +99,7 @@ function filtered() {
       (!$("decade").value ||
         String(Math.floor(s.years.start / 10) * 10) === $("decade").value) &&
       (!$("kind").value || s.kind === $("kind").value) &&
+      (!$("favorites").checked || profile.ratings[s.id] === "fame") &&
       (!$("view-filter").value ||
         statusOf(profile, s.id) === $("view-filter").value),
   );
@@ -107,6 +109,7 @@ function render() {
     size = $("compact").checked ? 60 : 30;
   $("shows").classList.toggle("compact", $("compact").checked);
   page = Math.min(page, Math.max(0, Math.ceil(list.length / size) - 1));
+  $("favorite-count").textContent = Object.values(profile.ratings).filter(r => r === "fame").length;
   $("counts").textContent =
     `${list.length} of ${catalog.shows.length} shows · ${Object.keys(profile.ratings).length} rated · ${Object.values(profile.viewing).filter((v) => v === "seen").length} seen · ${catalog.shows.filter((s) => statusOf(profile, s.id) === "not-seen").length} not seen · ${catalog.shows.filter((s) => statusOf(profile, s.id) === "unknown").length} unknown`;
   $("shows").innerHTML =
@@ -114,7 +117,9 @@ function render() {
       .slice(page * size, (page + 1) * size)
       .map(card)
       .join("") ||
-    '<p class="empty">No shows match. Try a different search or clear your filters.</p>';
+    ($("favorites").checked && $("favorite-count").textContent === "0"
+      ? '<p class="empty">Your Hall of Fame is empty. Uncheck the filter and choose Hall of Fame on a show you love.</p>'
+      : '<p class="empty">No shows match. Try a different search or clear your filters.</p>');
   $("page-label").textContent =
     `Page ${page + 1} of ${Math.max(1, Math.ceil(list.length / size))}`;
   $("previous").disabled = page === 0;
@@ -260,7 +265,7 @@ document.addEventListener("click", (event) => {
       ?.focus();
   }
 });
-for (const id of ["search", "decade", "kind", "sort"])
+for (const id of ["search", "decade", "kind", "sort", "favorites"])
   $(id).addEventListener("input", () => {
     page = 0;
     render();

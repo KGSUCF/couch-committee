@@ -359,3 +359,11 @@ legend {
 #home-title {scroll-margin-top: 72px}
 #remember-label {cursor:pointer}
 #remember-note {margin-top: 4px}
+
+.favorites {display:inline-flex;align-items:center;gap:4px;min-height:44px;margin-top:12px;cursor:pointer}
+.favorites input {width:19px;height:19px;accent-color:var(--teal)}
+.rating [data-rate="fame"] {border-color:#ac771d;background:#fff5d7;color:#694100;font-weight:700}
+.rating [data-rate="fame"]::before {content:"★ ";color:#986100}
+.rating [data-rate="fame"][aria-pressed="true"] {background:#ffce56;color:#392700;box-shadow:inset 0 0 0 2px #694100}
+.rating [data-rate="fame"][aria-pressed="true"]::before {color:inherit}
+.honor {color:#986100}

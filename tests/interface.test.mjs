@@ -38,6 +38,17 @@ card.querySelector("[data-rate=yes]").click();
 let p = JSON.parse(localStorage.getItem("couch-committee-personal-v1"));
 assert.equal(p.ratings[id], "yes");
 assert.equal(p.viewing[id], "seen");
+document.querySelector("#shows [data-rate=fame]").click();
+assert.equal(JSON.parse(localStorage.getItem("couch-committee-personal-v1")).ratings[id], "fame");
+$("search").value = "";
+$("favorites").click();
+assert.equal(document.querySelectorAll("#shows .card").length, 1);
+assert.equal(document.querySelector("#shows [data-rate=fame]").getAttribute("aria-pressed"), "true");
+$("undo").click();
+assert.equal(document.querySelectorAll("#shows .card").length, 0);
+$("favorites").click();
+$("search").value = "Cheers";
+$("search").dispatchEvent(event("input"));
 let sel = document.querySelector("#shows [data-view]");
 globalThis.confirm = () => false;
 sel.value = "not-seen";
@@ -132,7 +143,7 @@ await importText(
   }),
 );
 p = JSON.parse(localStorage.getItem("couch-committee-personal-v1"));
-assert.equal(p.version, 4);
+assert.equal(p.version, 5);
 assert.equal(p.ratings[id], "meh");
 assert.equal(p.viewing[id], "seen");
 assert.deepEqual(p.survey, {});

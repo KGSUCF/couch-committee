@@ -1,6 +1,6 @@
 // Pure data functions: no browser or storage access, so they are easy to test.
 export const FORMAT = "couch-committee-profile";
-export const VERSION = 4;
+export const VERSION = 5;
 export const STORAGE_KEY = "couch-committee-personal-v1";
 export const emptyProfile = () => ({
   format: FORMAT,
@@ -15,7 +15,7 @@ export function validateProfile(raw, catalog) {
   if (
     !object(raw) ||
     raw.format !== FORMAT ||
-    ![1, 2, 3, 4].includes(raw.version) ||
+    ![1, 2, 3, 4, 5].includes(raw.version) ||
     !object(raw.ratings)
   )
     throw Error("Not a supported Couch Committee backup.");
@@ -26,7 +26,7 @@ export function validateProfile(raw, catalog) {
       ? catalog.id_aliases[old]
       : old;
     if (!ids.has(id)) throw Error(`Unknown show ID: ${old}`);
-    if (!["yes", "meh", "no"].includes(rating))
+    if (!["yes", "meh", "no"].includes(rating) && !(raw.version >= 5 && rating === "fame"))
       throw Error(`Invalid rating for ${old}`);
     if (Object.hasOwn(next.ratings, id))
       throw Error(
@@ -101,7 +101,9 @@ export function features(show) {
 export function ratingEvidence(catalog, profile) {
   const evidence = {};
   for (const show of catalog.shows) {
-    const rating = profile.ratings[show.id];
+    // Hall of Fame is a favorites list with the same evidence weight as Yes.
+    const choice = profile.ratings[show.id];
+    const rating = choice === "fame" ? "yes" : choice;
     if (!rating) continue;
     for (const key of features(show)) {
       const e = (evidence[key] ??= {

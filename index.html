@@ -3,13 +3,13 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <link rel="manifest" href="./manifest.webmanifest">
-    <link rel="icon" href="./couch.svg">
+    <link rel="manifest" href="./manifest.webmanifest?v=browser">
+    <link rel="icon" href="./couch-192.png" sizes="192x192">
     <link rel="apple-touch-icon" href="./couch-192.png">
     <meta name="theme-color" content="#184d47">
     <title>Couch Committee · Sitcom discovery</title>
-    <link rel="stylesheet" href="styles.css" />
-    <script type="module" src="app.js"></script>
+    <link rel="stylesheet" href="styles.css?v=5" />
+    <script type="module" src="app.js?v=5"></script>
   </head>
   <body>
     <a class="skip" href="#main">Skip to shows</a>
@@ -57,7 +57,7 @@
 
         </div>
         <p>
-          Yes = I liked it · Meh = It was okay · No = I didn’t like it. Ratings
+          <strong>★ Hall of Fame = I loved it</strong> · Yes = I liked it · Meh = It was okay · No = I didn’t like it. Ratings
           are optional.
         </p>
         <div class="filters">
@@ -83,6 +83,7 @@
             <option value="title">Title A–Z</option>
           </select></label
         >
+        <label class="favorites"><input type="checkbox" id="favorites"> ★ Hall of Fame only (<span id="favorite-count">0</span>)</label>
         <div id="extra-filters"></div>
         <p id="counts" role="status"></p>
         <div id="shows" class="cards"></div>

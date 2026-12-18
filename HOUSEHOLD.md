@@ -33,3 +33,11 @@ After refreshing, tap Connect Google Drive. Google may still require account sel
 Each change updates the pending profile. Save now sends queued edits immediately. While a save is running, later edits wait for that upload to finish. A timestamp appears when the queue is clear. If a reply is lost, the tracker checks the actual file before reporting success.
 
 When Drive reports a different version, the tracker compares the last loaded or saved profile with both sets of changes. Independent show edits, survey answers and preference corrections can be combined. Each show's viewing status and rating travel together. The tracker pauses on incompatible edits to the same item. Export a fresh backup before discarding pending edits. Automatic merging that brings in remote edits clears the old undo history. Version checks cannot guarantee against two devices writing simultaneously.
+
+## Hall of Fame and Firefox shortcuts
+
+Use Hall of Fame on a full rating card for a show you loved. Turn off Compact history mode to see the rating buttons. The Hall of Fame only checkbox works alongside the search and other filters. Hall of Fame and Yes currently count equally toward recommendations. No existing Yes is promoted automatically.
+
+This release reads profile versions 1–5 and writes version 5. Refresh older tabs on each device after confirming pending saves, before editing a version 5 household. Reload from Drive only reloads data.
+
+The Android shortcut now requests normal browser mode for Google sign-in. Remove the old standalone icon and add a fresh shortcut from the tracker page in regular Firefox. Verify that opening the icon and connecting shows the same household before editing.
