@@ -1,9 +1,9 @@
 {
   "meta": {
     "title": "Sitcoms and related English-language comedies, around 1970 onward",
-    "version": "3.0.0",
-    "built_on": "2026-10-26",
-    "show_count": 304,
+    "version": "3.1.0",
+    "built_on": "2026-12-20",
+    "show_count": 307,
     "scope": {
       "language": "English or predominantly English",
       "countries": "Any; production country claims remain attributed where not independently checked.",
@@ -107,6 +107,13 @@
           "Separated editorial weights from primary tags and kept legacy annotations out of automatic scoring.",
           "Restored four missing titles and explicitly classified three pre-1970 exceptions.",
           "Removed empty personal viewing records from the shared catalog."
+        ]
+      },
+      {
+        "version": "3.1.0",
+        "date": "2026-12-20",
+        "changes": [
+          "Added three comedies with first-season critic snapshots. added_on records the catalog addition date for the 90-day filter."
         ]
       }
     ],
@@ -16627,6 +16634,30 @@
       "accessed_on": "2026-10-21",
       "verification_status": "imported_link_not_retrieved_in_this_release",
       "use": "Original run, season count, and series premise."
+    },
+    "rt-st-denis-medical-2024-s1": {
+      "id": "rt-st-denis-medical-2024-s1",
+      "title": "St. Denis Medical – Season 1",
+      "kind": "review_aggregator",
+      "url": "https://www.rottentomatoes.com/tv/st_denis_medical/s01",
+      "accessed_on": "2026-12-20",
+      "note": "Rotten Tomatoes first-season critic snapshot."
+    },
+    "rt-the-fall-and-rise-of-reggie-dinkins-2026-s1": {
+      "id": "rt-the-fall-and-rise-of-reggie-dinkins-2026-s1",
+      "title": "The Fall and Rise of Reggie Dinkins – Season 1",
+      "kind": "review_aggregator",
+      "url": "https://www.rottentomatoes.com/tv/the_fall_and_rise_of_reggie_dinkins/s01",
+      "accessed_on": "2026-12-20",
+      "note": "Rotten Tomatoes first-season critic snapshot."
+    },
+    "rt-margos-got-money-troubles-2026-s1": {
+      "id": "rt-margos-got-money-troubles-2026-s1",
+      "title": "Margo's Got Money Troubles – Season 1",
+      "kind": "review_aggregator",
+      "url": "https://www.rottentomatoes.com/tv/margos_got_money_troubles/s01",
+      "accessed_on": "2026-12-20",
+      "note": "Rotten Tomatoes first-season critic snapshot."
     }
   },
   "id_aliases": {
@@ -141070,6 +141101,291 @@
         "awards-emmy"
       ],
       "quality_issues": []
+    },
+    {
+      "id": "st-denis-medical-2024",
+      "title": "St. Denis Medical",
+      "added_on": "2026-12-20",
+      "alternate_titles": [
+        "St Denis Medical"
+      ],
+      "legacy_ids": [],
+      "external_ids": {
+        "imdb": null,
+        "tvmaze": null,
+        "thetvdb": null
+      },
+      "kind": "sitcom",
+      "medium": "live-action",
+      "country": [
+        "US"
+      ],
+      "language": "en",
+      "years": {
+        "start": 2024,
+        "end": null
+      },
+      "premiere_date": "2024-11-12",
+      "status": "running",
+      "networks": [
+        "NBC"
+      ],
+      "seasons": null,
+      "awards": [],
+      "tags": {
+        "format": "single-cam",
+        "structure": "mixed",
+        "content": "mild",
+        "devices": [
+          "mockumentary"
+        ],
+        "setting": [
+          "workplace",
+          "medical"
+        ],
+        "themes": [
+          "coworkers"
+        ],
+        "audience": [
+          "adult"
+        ],
+        "cast": [
+          "ensemble"
+        ],
+        "humor": [
+          "deadpan",
+          "cringe"
+        ],
+        "tone": [
+          "warm"
+        ]
+      },
+      "source_ids": [
+        "rt-st-denis-medical-2024-s1"
+      ],
+      "field_provenance": {
+        "years": [
+          "rt-st-denis-medical-2024-s1"
+        ],
+        "editorial_fields": "Manual classification from premise and genre. Tags are editorial judgments."
+      },
+      "qualification": {
+        "status": "sourced_recognition_snapshot",
+        "is_universally_well_regarded": null,
+        "curation_reasons": [
+          "curated-newer"
+        ],
+        "evidence": [
+          {
+            "type": "rotten_tomatoes_critics",
+            "season": 1,
+            "percent": 81,
+            "review_count": 27,
+            "as_of": "2026-12-20",
+            "source_ids": [
+              "rt-st-denis-medical-2024-s1"
+            ],
+            "status": "sourced_snapshot"
+          }
+        ],
+        "review_required": false,
+        "rule_version": "1.0"
+      },
+      "derived": {
+        "premiere_decade": "2020s",
+        "recorded_award_wins": 0,
+        "cross_checked_award_wins": 0
+      }
+    },
+    {
+      "id": "the-fall-and-rise-of-reggie-dinkins-2026",
+      "title": "The Fall and Rise of Reggie Dinkins",
+      "added_on": "2026-12-20",
+      "alternate_titles": [],
+      "legacy_ids": [],
+      "external_ids": {
+        "imdb": null,
+        "tvmaze": null,
+        "thetvdb": null
+      },
+      "kind": "sitcom",
+      "medium": "live-action",
+      "country": [
+        "US"
+      ],
+      "language": "en",
+      "years": {
+        "start": 2026,
+        "end": null
+      },
+      "premiere_date": "2026-01-18",
+      "status": "running",
+      "networks": [
+        "NBC"
+      ],
+      "seasons": null,
+      "awards": [],
+      "tags": {
+        "format": "single-cam",
+        "structure": "mixed",
+        "content": "mild",
+        "devices": [
+          "mockumentary"
+        ],
+        "setting": [
+          "sports-world",
+          "home"
+        ],
+        "themes": [
+          "sports",
+          "family",
+          "odd-couple"
+        ],
+        "audience": [
+          "adult"
+        ],
+        "cast": [
+          "star-vehicle"
+        ],
+        "humor": [
+          "witty-banter",
+          "satire"
+        ],
+        "tone": [
+          "zany"
+        ]
+      },
+      "source_ids": [
+        "rt-the-fall-and-rise-of-reggie-dinkins-2026-s1"
+      ],
+      "field_provenance": {
+        "years": [
+          "rt-the-fall-and-rise-of-reggie-dinkins-2026-s1"
+        ],
+        "editorial_fields": "Manual classification from premise and genre. Tags are editorial judgments."
+      },
+      "qualification": {
+        "status": "sourced_recognition_snapshot",
+        "is_universally_well_regarded": null,
+        "curation_reasons": [
+          "curated-newer"
+        ],
+        "evidence": [
+          {
+            "type": "rotten_tomatoes_critics",
+            "season": 1,
+            "percent": 97,
+            "review_count": 39,
+            "as_of": "2026-12-20",
+            "source_ids": [
+              "rt-the-fall-and-rise-of-reggie-dinkins-2026-s1"
+            ],
+            "status": "sourced_snapshot"
+          }
+        ],
+        "review_required": false,
+        "rule_version": "1.0"
+      },
+      "derived": {
+        "premiere_decade": "2020s",
+        "recorded_award_wins": 0,
+        "cross_checked_award_wins": 0
+      }
+    },
+    {
+      "id": "margos-got-money-troubles-2026",
+      "title": "Margo's Got Money Troubles",
+      "added_on": "2026-12-20",
+      "alternate_titles": [
+        "Margo’s Got Money Troubles",
+        "Margos Got Money Troubles"
+      ],
+      "legacy_ids": [],
+      "external_ids": {
+        "imdb": null,
+        "tvmaze": null,
+        "thetvdb": null
+      },
+      "kind": "dramedy",
+      "medium": "live-action",
+      "country": [
+        "US"
+      ],
+      "language": "en",
+      "years": {
+        "start": 2026,
+        "end": null
+      },
+      "premiere_date": "2026-04-15",
+      "status": "running",
+      "networks": [
+        "Apple TV+"
+      ],
+      "seasons": null,
+      "awards": [],
+      "tags": {
+        "format": "single-cam",
+        "structure": "serialized",
+        "content": "mature",
+        "devices": [],
+        "setting": [
+          "home"
+        ],
+        "themes": [
+          "parenting",
+          "single-parent",
+          "family"
+        ],
+        "audience": [
+          "adult"
+        ],
+        "cast": [
+          "female-led"
+        ],
+        "humor": [
+          "dark",
+          "character-driven"
+        ],
+        "tone": [
+          "heartfelt"
+        ]
+      },
+      "source_ids": [
+        "rt-margos-got-money-troubles-2026-s1"
+      ],
+      "field_provenance": {
+        "years": [
+          "rt-margos-got-money-troubles-2026-s1"
+        ],
+        "editorial_fields": "Manual classification from premise and genre. Tags are editorial judgments."
+      },
+      "qualification": {
+        "status": "sourced_recognition_snapshot",
+        "is_universally_well_regarded": null,
+        "curation_reasons": [
+          "curated-newer"
+        ],
+        "evidence": [
+          {
+            "type": "rotten_tomatoes_critics",
+            "season": 1,
+            "percent": 96,
+            "review_count": 75,
+            "as_of": "2026-12-20",
+            "source_ids": [
+              "rt-margos-got-money-troubles-2026-s1"
+            ],
+            "status": "sourced_snapshot"
+          }
+        ],
+        "review_required": false,
+        "rule_version": "1.0"
+      },
+      "derived": {
+        "premiere_decade": "2020s",
+        "recorded_award_wins": 0,
+        "cross_checked_award_wins": 0
+      }
     }
   ],
   "normalization_log": [
@@ -141453,14 +141769,14 @@
     }
   ],
   "quality_report": {
-    "generated_on": "2026-10-26",
+    "generated_on": "2026-12-20",
     "structural_validation": "pending",
-    "show_count": 304,
+    "show_count": 307,
     "provider_identity_matches": 304,
     "qualification_status_counts": {
       "needs_reputation_evidence": 139,
       "documented_award_recognition": 141,
-      "sourced_recognition_snapshot": 9,
+      "sourced_recognition_snapshot": 12,
       "audience_snapshot_threshold": 15
     },
     "reputation_evidence_needed_count": 139,
@@ -141776,9 +142092,12 @@
         "that-90s-show-2023",
         "nobody-wants-this-2024",
         "the-studio-2025",
-        "widow-s-bay-2026"
+        "widow-s-bay-2026",
+        "st-denis-medical-2024",
+        "the-fall-and-rise-of-reggie-dinkins-2026",
+        "margos-got-money-troubles-2026"
       ],
-      "count": 304
+      "count": 307
     },
     "documented_selection": {
       "purpose": "Default recommendation candidates with at least one explicit award/recognition signal or the stated historical audience-score threshold. These signals are not universal quality judgments.",
@@ -141947,9 +142266,12 @@
         "shrinking-2023",
         "nobody-wants-this-2024",
         "the-studio-2025",
-        "widow-s-bay-2026"
+        "widow-s-bay-2026",
+        "st-denis-medical-2024",
+        "the-fall-and-rise-of-reggie-dinkins-2026",
+        "margos-got-money-troubles-2026"
       ],
-      "count": 165
+      "count": 168
     },
     "reputation_review_candidates": {
       "purpose": "Retained records needing stronger reputation evidence before entering the default recommendation pool.",
