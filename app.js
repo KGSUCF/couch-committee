@@ -149,6 +149,7 @@ function featureLabel(key) {
   return `${value.replaceAll("-", " ")} (${group})`;
 }
 function renderRecommendations() {
+  $("eligible-count").textContent = catalog.views.documented_selection.show_ids.length;
   const ranked = rankShows(catalog, profile, {
     includeUnknown: $("include-unknown").checked,
     includeCandidates: $("include-candidates").checked,
@@ -175,7 +176,7 @@ function renderRecommendations() {
     '<p class="empty">No eligible shows match these viewing statuses. Mark some shows Not seen, or explicitly include Unknown shows below.</p>';
 }
 $("later-sections").innerHTML =
-  '<section class="panel" aria-labelledby="recommend-title"><p class="eyebrow">NEXT ON YOUR TV</p><h2 id="recommend-title">A few possibilities</h2><p>By default, recommendations use the catalog’s 165 documented-selection records and only shows you marked Not seen. Recognition determines eligibility, never your personal score.</p><label><input type="checkbox" id="include-unknown"> Include Unknown viewing status (these may already be familiar)</label><label><input type="checkbox" id="include-candidates"> Also include the 139 candidates needing reputation evidence</label><label><input type="checkbox" id="discovery"> Broader discovery list: up to 50, ranked from the full eligible pool</label><p id="rec-summary" role="status"></p><div id="recommendations" class="cards"></div><p class="meta">Use the same Seen/rating controls here. Results refresh immediately; Undo above restores recent changes. Negative scores can still appear when all options fit poorly. No score is a match percentage.</p></section>';
+  '<section class="panel" aria-labelledby="recommend-title"><p class="eyebrow">NEXT ON YOUR TV</p><h2 id="recommend-title">A few possibilities</h2><p><span id="eligible-count"></span> shows meet the catalog’s recognition criteria. By default, we recommend only those you’ve marked Not seen. Recognition determines eligibility, never your personal score.</p><label><input type="checkbox" id="include-unknown"> Include Unknown viewing status (these may already be familiar)</label><label><input type="checkbox" id="include-candidates"> Also include the 139 candidates needing reputation evidence</label><label><input type="checkbox" id="discovery"> Broader discovery list: up to 50, ranked from the full eligible pool</label><p id="rec-summary" role="status"></p><div id="recommendations" class="cards"></div><p class="meta">Use the same Seen/rating controls here. Results refresh immediately; Undo above restores recent changes. Negative scores can still appear when all options fit poorly. No score is a match percentage.</p></section>';
 for (const id of ["include-unknown", "include-candidates", "discovery"])
   $(id).onchange = () => {renderRecommendations(); lock(locked);};
 function renderSurvey() {
