@@ -1,9 +1,9 @@
 {
   "meta": {
     "title": "Sitcoms and related English-language comedies, around 1970 onward",
-    "version": "3.1.0",
+    "version": "3.2.0",
     "built_on": "2026-12-20",
-    "show_count": 307,
+    "show_count": 357,
     "scope": {
       "language": "English or predominantly English",
       "countries": "Any; production country claims remain attributed where not independently checked.",
@@ -114,6 +114,13 @@
         "date": "2026-12-20",
         "changes": [
           "Added three comedies with first-season critic snapshots. added_on records the catalog addition date for the 90-day filter."
+        ]
+      },
+      {
+        "version": "3.2.0",
+        "date": "2026-12-20",
+        "changes": [
+          "Added Canadian and Australian scripted comedies with series award evidence. End dates and seasons left open where not reviewed."
         ]
       }
     ],
@@ -16658,6 +16665,433 @@
       "url": "https://www.rottentomatoes.com/tv/margos_got_money_troubles/s01",
       "accessed_on": "2026-12-20",
       "note": "Rotten Tomatoes first-season critic snapshot."
+    },
+    "award-children-ruin-everything-2022": {
+      "id": "award-children-ruin-everything-2022",
+      "title": "Canadian comedy series recognition",
+      "kind": "award_reference",
+      "url": "https://www.academy.ca/2025/2025-canadian-screen-award-winners-announced/",
+      "accessed_on": "2026-12-20"
+    },
+    "title-children-ruin-everything-2022": {
+      "id": "title-children-ruin-everything-2022",
+      "title": "Children Ruin Everything — series reference",
+      "kind": "series_reference",
+      "url": "https://www.bellmedia.ca/the-lede/press/oh-baby-season-2-of-ctv-original-comedy-children-ruin-everything-premieres-sept-19/",
+      "accessed_on": "2026-12-20"
+    },
+    "award-north-of-north-2025": {
+      "id": "award-north-of-north-2025",
+      "title": "Canadian comedy series recognition",
+      "kind": "award_reference",
+      "url": "https://www.academy.ca/2026/north-of-north/",
+      "accessed_on": "2026-12-20"
+    },
+    "title-north-of-north-2025": {
+      "id": "title-north-of-north-2025",
+      "title": "North of North — series reference",
+      "kind": "series_reference",
+      "url": "https://www.youtube.com/watch?v=--ehiACRZ-0",
+      "accessed_on": "2026-12-20"
+    },
+    "award-son-of-a-critch-2022": {
+      "id": "award-son-of-a-critch-2022",
+      "title": "Canadian comedy series recognition",
+      "kind": "award_reference",
+      "url": "https://www.academy.ca/2026/son-of-a-critch-2/",
+      "accessed_on": "2026-12-20"
+    },
+    "title-son-of-a-critch-2022": {
+      "id": "title-son-of-a-critch-2022",
+      "title": "Son of a Critch — series reference",
+      "kind": "series_reference",
+      "url": "https://www.torontofilmschool.ca/blog/andrew-barnsley-charts-another-hit-comedy-with-cbcs-son-of-a-critch/",
+      "accessed_on": "2026-12-20"
+    },
+    "award-the-trades-2024": {
+      "id": "award-the-trades-2024",
+      "title": "Canadian comedy series recognition",
+      "kind": "award_reference",
+      "url": "https://www.academy.ca/2026/the-trades/",
+      "accessed_on": "2026-12-20"
+    },
+    "title-the-trades-2024": {
+      "id": "title-the-trades-2024",
+      "title": "The Trades — series reference",
+      "kind": "series_reference",
+      "url": "https://www.bellmedia.ca/the-lede/press/from-the-producers-of-trailer-park-boys-the-well-oiled-and-witty-new-crave-original-comedy-the-trades-premieres-march-22/",
+      "accessed_on": "2026-12-20"
+    },
+    "canadian-comedy-awards": {
+      "id": "canadian-comedy-awards",
+      "title": "Canadian comedy series recognition",
+      "kind": "award_reference",
+      "url": "https://en.wikipedia.org/wiki/Canadian_Screen_Award_for_Best_Comedy_Series",
+      "accessed_on": "2026-12-20"
+    },
+    "title-late-bloomer-2024": {
+      "id": "title-late-bloomer-2024",
+      "title": "Late Bloomer — series reference",
+      "kind": "series_reference",
+      "url": "https://tv.apple.com/ca/show/late-bloomer/umc.cmc.1ajj2obmacsaeb709z449uavl",
+      "accessed_on": "2026-12-20"
+    },
+    "title-workin-moms-2017": {
+      "id": "title-workin-moms-2017",
+      "title": "Workin' Moms — series reference",
+      "kind": "series_reference",
+      "url": "https://broadcasting-history.ca/workin-moms/",
+      "accessed_on": "2026-12-20"
+    },
+    "title-shelved-2023": {
+      "id": "title-shelved-2023",
+      "title": "Shelved — series reference",
+      "kind": "series_reference",
+      "url": "https://en.wikipedia.org/wiki/Shelved",
+      "accessed_on": "2026-12-20"
+    },
+    "award-bria-mack-gets-a-life-2023": {
+      "id": "award-bria-mack-gets-a-life-2023",
+      "title": "Canadian comedy series recognition",
+      "kind": "award_reference",
+      "url": "https://www.academy.ca/2024/bria-mack-gets-a-life/",
+      "accessed_on": "2026-12-20"
+    },
+    "title-bria-mack-gets-a-life-2023": {
+      "id": "title-bria-mack-gets-a-life-2023",
+      "title": "Bria Mack Gets a Life — series reference",
+      "kind": "series_reference",
+      "url": "https://www.bellmedia.ca/the-lede/press/fantastical-new-crave-original-comedy-series-bria-mack-gets-a-life-from-sasha-leigh-henry-gets-a-premiere-date-october-13//",
+      "accessed_on": "2026-12-20"
+    },
+    "title-dont-even-2024": {
+      "id": "title-dont-even-2024",
+      "title": "Don't Even — series reference",
+      "kind": "series_reference",
+      "url": "https://www.tv-eh.com/tag/dont-even/",
+      "accessed_on": "2026-12-20"
+    },
+    "title-the-office-movers-2024": {
+      "id": "title-the-office-movers-2024",
+      "title": "The Office Movers — series reference",
+      "kind": "series_reference",
+      "url": "https://www.bellmedia.ca/the-lede/press/its-moving-day-from-jae-and-trey-richards-the-new-crave-original-comedy-the-office-movers-premieres-october-11//",
+      "accessed_on": "2026-12-20"
+    },
+    "title-one-more-time-2024": {
+      "id": "title-one-more-time-2024",
+      "title": "One More Time — series reference",
+      "kind": "series_reference",
+      "url": "https://www.tv-eh.com/2023/12/04/cbc-unveils-winter-2024-streaming-and-broadcast-slate-featuring-more-than-20-series-from-canadian-storytellers/",
+      "accessed_on": "2026-12-20"
+    },
+    "title-sort-of-2021": {
+      "id": "title-sort-of-2021",
+      "title": "Sort Of — series reference",
+      "kind": "series_reference",
+      "url": "https://www.youtube.com/watch?v=NJHVEwILuDI",
+      "accessed_on": "2026-12-20"
+    },
+    "title-astrid-and-lilly-save-the-world-2022": {
+      "id": "title-astrid-and-lilly-save-the-world-2022",
+      "title": "Astrid and Lilly Save the World — series reference",
+      "kind": "series_reference",
+      "url": "https://en.wikipedia.org/wiki/Astrid_%26_Lilly_Save_the_World",
+      "accessed_on": "2026-12-20"
+    },
+    "title-fakes-2022": {
+      "id": "title-fakes-2022",
+      "title": "Fakes — series reference",
+      "kind": "series_reference",
+      "url": "https://www.youtube.com/watch?v=rCUCscTaKZc",
+      "accessed_on": "2026-12-20"
+    },
+    "title-jann-2019": {
+      "id": "title-jann-2019",
+      "title": "Jann — series reference",
+      "kind": "series_reference",
+      "url": "https://www.jannarden.com/1054-2/",
+      "accessed_on": "2026-12-20"
+    },
+    "title-strays-2021": {
+      "id": "title-strays-2021",
+      "title": "Strays — series reference",
+      "kind": "series_reference",
+      "url": "https://www.youtube.com/watch?v=aj8P94_j8Gw",
+      "accessed_on": "2026-12-20"
+    },
+    "fisk-win": {
+      "id": "fisk-win",
+      "title": "Australian comedy awards",
+      "kind": "award_reference",
+      "url": "https://www.aacta.org/our-news/media-room/aacta-announce-the-winners-for-the-2021-aacta-industry-awards-presented-by-foxtel-group/",
+      "accessed_on": "2026-12-20"
+    },
+    "title-fisk-2021": {
+      "id": "title-fisk-2021",
+      "title": "Fisk — series reference",
+      "kind": "series_reference",
+      "url": "https://www.screenaustralia.gov.au/screen-guide/fisk-series-1-38635/",
+      "accessed_on": "2026-12-20"
+    },
+    "aacta-2024": {
+      "id": "aacta-2024",
+      "title": "Australian comedy awards",
+      "kind": "award_reference",
+      "url": "https://www.aacta.org/aacta-awards/awards-history/2024-aacta-awards/",
+      "accessed_on": "2026-12-20"
+    },
+    "title-colin-from-accounts-2022": {
+      "id": "title-colin-from-accounts-2022",
+      "title": "Colin from Accounts — series reference",
+      "kind": "series_reference",
+      "url": "https://foxtelgroup.com.au/newsroom/stars-help-launch-new-binge-australian-original-colin-from-accounts-at-the-world-premiere",
+      "accessed_on": "2026-12-20"
+    },
+    "title-deadloch-2023": {
+      "id": "title-deadloch-2023",
+      "title": "Deadloch — series reference",
+      "kind": "series_reference",
+      "url": "https://www.youtube.com/watch?v=1f1lYUZ0WTw",
+      "accessed_on": "2026-12-20"
+    },
+    "title-utopia-australia-2014": {
+      "id": "title-utopia-australia-2014",
+      "title": "Utopia (Australia) — series reference",
+      "kind": "series_reference",
+      "url": "https://tvblackbox.com.au/page/2014/08/12/2014-8-13-new-working-dog-comedy-utopia-premieres-tonight-on-abctv/",
+      "accessed_on": "2026-12-20"
+    },
+    "title-upright-2019": {
+      "id": "title-upright-2019",
+      "title": "Upright — series reference",
+      "kind": "series_reference",
+      "url": "https://www.screenaustralia.gov.au/screen-guide/upright-series-1-36625/",
+      "accessed_on": "2026-12-20"
+    },
+    "title-gold-diggers-2023": {
+      "id": "title-gold-diggers-2023",
+      "title": "Gold Diggers — series reference",
+      "kind": "series_reference",
+      "url": "https://www.screenaustralia.gov.au/screen-guide/gold-diggers-36550/",
+      "accessed_on": "2026-12-20"
+    },
+    "aacta-2025": {
+      "id": "aacta-2025",
+      "title": "Australian comedy awards",
+      "kind": "award_reference",
+      "url": "https://www.aacta.org/aacta-awards/awards-history/2025-aacta-awards/",
+      "accessed_on": "2026-12-20"
+    },
+    "title-austin-2024": {
+      "id": "title-austin-2024",
+      "title": "Austin — series reference",
+      "kind": "series_reference",
+      "url": "https://www.screenaustralia.gov.au/screen-guide/austin-series-1-41718/",
+      "accessed_on": "2026-12-20"
+    },
+    "title-bump-2021": {
+      "id": "title-bump-2021",
+      "title": "Bump — series reference",
+      "kind": "series_reference",
+      "url": "https://two4cove.com/show/bump/",
+      "accessed_on": "2026-12-20"
+    },
+    "title-strife-2023": {
+      "id": "title-strife-2023",
+      "title": "Strife — series reference",
+      "kind": "series_reference",
+      "url": "https://foxtelgroup.com.au/newsroom/stars-help-launch-new-binge-australian-original-strife-at-the-world-premiere",
+      "accessed_on": "2026-12-20"
+    },
+    "title-the-office-australia-2024": {
+      "id": "title-the-office-australia-2024",
+      "title": "The Office (Australia) — series reference",
+      "kind": "series_reference",
+      "url": "https://www.aboutamazon.com.au/news/entertainment/prime-video-releases-the-official-trailer-australian-amazon-original-series-the-office",
+      "accessed_on": "2026-12-20"
+    },
+    "aacta-2026": {
+      "id": "aacta-2026",
+      "title": "Australian comedy awards",
+      "kind": "award_reference",
+      "url": "https://www.aacta.org/aacta-awards/awards-history/2026-aacta-awards/",
+      "accessed_on": "2026-12-20"
+    },
+    "title-ghosts-australia-2025": {
+      "id": "title-ghosts-australia-2025",
+      "title": "Ghosts (Australia) — series reference",
+      "kind": "series_reference",
+      "url": "https://www.paramountanz.com.au/news/ghosts-just-wanna-have-fun/",
+      "accessed_on": "2026-12-20"
+    },
+    "title-mother-and-son-2023": {
+      "id": "title-mother-and-son-2023",
+      "title": "Mother and Son (2023) — series reference",
+      "kind": "series_reference",
+      "url": "https://www.youtube.com/watch?v=qiqFlu3StiE",
+      "accessed_on": "2026-12-20"
+    },
+    "title-top-end-bub-2025": {
+      "id": "title-top-end-bub-2025",
+      "title": "Top End Bub — series reference",
+      "kind": "series_reference",
+      "url": "https://www.screenaustralia.gov.au/screen-guide/top-end-bub-38954/",
+      "accessed_on": "2026-12-20"
+    },
+    "aacta-comedy-history": {
+      "id": "aacta-comedy-history",
+      "title": "Australian comedy awards",
+      "kind": "award_reference",
+      "url": "https://en.wikipedia.org/wiki/AACTA_Award_for_Best_Television_Comedy_Series",
+      "accessed_on": "2026-12-20"
+    },
+    "title-rosehaven-2016": {
+      "id": "title-rosehaven-2016",
+      "title": "Rosehaven — series reference",
+      "kind": "series_reference",
+      "url": "https://www.screenaustralia.gov.au/screen-guide/rosehaven-series-1-34032/",
+      "accessed_on": "2026-12-20"
+    },
+    "title-aftertaste-2021": {
+      "id": "title-aftertaste-2021",
+      "title": "Aftertaste — series reference",
+      "kind": "series_reference",
+      "url": "https://www.abc.net.au/about/media-centre/publicity-media-room/delicious-new-comedy-drama-aftertaste-launches-in-february/103725242",
+      "accessed_on": "2026-12-20"
+    },
+    "title-frayed-2019": {
+      "id": "title-frayed-2019",
+      "title": "Frayed — series reference",
+      "kind": "series_reference",
+      "url": "https://www.screenaustralia.gov.au/screen-guide/frayed-series-1-37647/",
+      "accessed_on": "2026-12-20"
+    },
+    "title-preppers-2021": {
+      "id": "title-preppers-2021",
+      "title": "Preppers — series reference",
+      "kind": "series_reference",
+      "url": "https://www.screenaustralia.gov.au/screen-guide/preppers-36599/",
+      "accessed_on": "2026-12-20"
+    },
+    "title-the-letdown-2017": {
+      "id": "title-the-letdown-2017",
+      "title": "The Letdown — series reference",
+      "kind": "series_reference",
+      "url": "https://www.screenaustralia.gov.au/screen-guide/letdown-the-series-1-36006/",
+      "accessed_on": "2026-12-20"
+    },
+    "title-no-activity-australia-2015": {
+      "id": "title-no-activity-australia-2015",
+      "title": "No Activity (Australia) — series reference",
+      "kind": "series_reference",
+      "url": "https://www.stan.com.au/watch/no-activity/season-1",
+      "accessed_on": "2026-12-20"
+    },
+    "title-the-other-guy-2017": {
+      "id": "title-the-other-guy-2017",
+      "title": "The Other Guy — series reference",
+      "kind": "series_reference",
+      "url": "https://www.youtube.com/watch?v=4pSChPGBFD4",
+      "accessed_on": "2026-12-20"
+    },
+    "title-five-bedrooms-2019": {
+      "id": "title-five-bedrooms-2019",
+      "title": "Five Bedrooms — series reference",
+      "kind": "series_reference",
+      "url": "https://en.wikipedia.org/wiki/Five_Bedrooms",
+      "accessed_on": "2026-12-20"
+    },
+    "title-summer-love-2022": {
+      "id": "title-summer-love-2022",
+      "title": "Summer Love — series reference",
+      "kind": "series_reference",
+      "url": "https://www.abc.net.au/about/media-centre/publicity-media-room/one-holiday-house-eight-love-stories-new-comedy-summer-love-chec/103713700",
+      "accessed_on": "2026-12-20"
+    },
+    "title-trailer-park-boys-2001": {
+      "id": "title-trailer-park-boys-2001",
+      "title": "Trailer Park Boys — series reference",
+      "kind": "series_reference",
+      "url": "https://tv.apple.com/us/show/trailer-park-boys/umc.cmc.794r1tonu3p6liyjm6d3evtfu",
+      "accessed_on": "2026-12-20"
+    },
+    "title-little-mosque-on-the-prairie-2007": {
+      "id": "title-little-mosque-on-the-prairie-2007",
+      "title": "Little Mosque on the Prairie — series reference",
+      "kind": "series_reference",
+      "url": "https://www.tv-eh.com/2006/12/15/cbcs-2007-programs/",
+      "accessed_on": "2026-12-20"
+    },
+    "title-mr-d-2012": {
+      "id": "title-mr-d-2012",
+      "title": "Mr. D — series reference",
+      "kind": "series_reference",
+      "url": "https://tv.apple.com/us/show/mr-d/umc.cmc.50ubbps04c7lo9n6tf4zgaa8l",
+      "accessed_on": "2026-12-20"
+    },
+    "title-less-than-kind-2008": {
+      "id": "title-less-than-kind-2008",
+      "title": "Less Than Kind — series reference",
+      "kind": "series_reference",
+      "url": "https://toronto.citynews.ca/2008/10/10/winnipeg-gets-its-closeup-in-new-comedy-series-less-than-kind/",
+      "accessed_on": "2026-12-20"
+    },
+    "title-call-me-fitz-2010": {
+      "id": "title-call-me-fitz-2010",
+      "title": "Call Me Fitz — series reference",
+      "kind": "series_reference",
+      "url": "https://www.newswire.ca/news-releases/jason-priestley-stars-as-an-unsavoury-car-salesman-with-a-conscience-in-callme-fitz-a-new-canadian-original-comedy-on-hbo-canada-545074232.html",
+      "accessed_on": "2026-12-20"
+    },
+    "title-dan-for-mayor-2010": {
+      "id": "title-dan-for-mayor-2010",
+      "title": "Dan for Mayor — series reference",
+      "kind": "series_reference",
+      "url": "https://broadcasting-history.ca/bridge-the/",
+      "accessed_on": "2026-12-20"
+    },
+    "title-mohawk-girls-2014": {
+      "id": "title-mohawk-girls-2014",
+      "title": "Mohawk Girls — series reference",
+      "kind": "series_reference",
+      "url": "https://www.aptntv.ca/pdf/en/Communique2015_E.pdf#page=36",
+      "accessed_on": "2026-12-20"
+    },
+    "title-seed-2013": {
+      "id": "title-seed-2013",
+      "title": "Seed — series reference",
+      "kind": "series_reference",
+      "url": "https://globalnews.ca/news/387102/adam-korson-is-dna-dad-to-many-in-edgy-new-city-comedy-seed-premiering-monday/",
+      "accessed_on": "2026-12-20"
+    },
+    "title-second-jen-2016": {
+      "id": "title-second-jen-2016",
+      "title": "Second Jen — series reference",
+      "kind": "series_reference",
+      "url": "https://www.youtube.com/watch?v=YoPcY-HTAas",
+      "accessed_on": "2026-12-20"
+    },
+    "title-upper-middle-bogan-2013": {
+      "id": "title-upper-middle-bogan-2013",
+      "title": "Upper Middle Bogan — series reference",
+      "kind": "series_reference",
+      "url": "https://www.screenaustralia.gov.au/screen-guide/upper-middle-bogan-series-1-31312/",
+      "accessed_on": "2026-12-20"
+    },
+    "title-the-family-law-2016": {
+      "id": "title-the-family-law-2016",
+      "title": "The Family Law — series reference",
+      "kind": "series_reference",
+      "url": "https://www.sbs.com.au/news/article/the-family-law-to-debut-on-sbs/t097mrniz",
+      "accessed_on": "2026-12-20"
+    },
+    "title-danger-5-2012": {
+      "id": "title-danger-5-2012",
+      "title": "Danger 5 — series reference",
+      "kind": "series_reference",
+      "url": "https://en.wikipedia.org/wiki/Danger_5",
+      "accessed_on": "2026-12-20"
     }
   },
   "id_aliases": {
@@ -141386,6 +141820,5045 @@
         "recorded_award_wins": 0,
         "cross_checked_award_wins": 0
       }
+    },
+    {
+      "id": "children-ruin-everything-2022",
+      "title": "Children Ruin Everything",
+      "added_on": "2026-12-20",
+      "alternate_titles": [],
+      "legacy_ids": [],
+      "external_ids": {
+        "imdb": null,
+        "tvmaze": null,
+        "thetvdb": null
+      },
+      "kind": "sitcom",
+      "medium": "live-action",
+      "country": [
+        "CA"
+      ],
+      "language": "en",
+      "years": {
+        "start": 2022,
+        "end": null
+      },
+      "status": "unknown",
+      "seasons": null,
+      "awards": [
+        {
+          "organization": "Canadian Screen Awards",
+          "category": "Best Comedy Series",
+          "year": 2025,
+          "year_basis": "ceremony_year",
+          "result": "winner",
+          "source_ids": [
+            "award-children-ruin-everything-2022"
+          ],
+          "verification_status": "primary_award_record",
+          "credited_program": "Children Ruin Everything"
+        }
+      ],
+      "tags": {
+        "format": "single-cam",
+        "structure": "mixed",
+        "content": null,
+        "devices": [],
+        "setting": [
+          "home",
+          "big-city"
+        ],
+        "themes": [
+          "parenting",
+          "family",
+          "marriage"
+        ],
+        "audience": [],
+        "cast": [],
+        "humor": [
+          "observational"
+        ],
+        "tone": [
+          "warm"
+        ]
+      },
+      "source_ids": [
+        "title-children-ruin-everything-2022",
+        "award-children-ruin-everything-2022"
+      ],
+      "field_provenance": {
+        "years": [
+          "title-children-ruin-everything-2022"
+        ],
+        "awards": [
+          "award-children-ruin-everything-2022"
+        ],
+        "editorial_fields": "Classification and tags are editorial interpretations. Only a qualifying award example is recorded."
+      },
+      "qualification": {
+        "status": "documented_award_recognition",
+        "is_universally_well_regarded": null,
+        "curation_reasons": [
+          "comedy-series-recognition"
+        ],
+        "evidence": [
+          {
+            "type": "award_recognition",
+            "organization": "Canadian Screen Awards",
+            "category": "Best Comedy Series",
+            "year": 2025,
+            "year_basis": "ceremony_year",
+            "result": "winner",
+            "source_ids": [
+              "award-children-ruin-everything-2022"
+            ],
+            "status": "primary_award_record"
+          }
+        ],
+        "review_required": false,
+        "rule_version": "1.0"
+      },
+      "derived": {
+        "premiere_decade": "2020s",
+        "recorded_award_wins": 1,
+        "cross_checked_award_wins": 1
+      }
+    },
+    {
+      "id": "north-of-north-2025",
+      "title": "North of North",
+      "added_on": "2026-12-20",
+      "alternate_titles": [],
+      "legacy_ids": [],
+      "external_ids": {
+        "imdb": null,
+        "tvmaze": null,
+        "thetvdb": null
+      },
+      "kind": "dramedy",
+      "medium": "live-action",
+      "country": [
+        "CA"
+      ],
+      "language": "en",
+      "years": {
+        "start": 2025,
+        "end": null
+      },
+      "status": "unknown",
+      "seasons": null,
+      "awards": [
+        {
+          "organization": "Canadian Screen Awards",
+          "category": "Best Comedy Series",
+          "year": 2026,
+          "year_basis": "ceremony_year",
+          "result": "winner",
+          "source_ids": [
+            "award-north-of-north-2025"
+          ],
+          "verification_status": "primary_award_record",
+          "credited_program": "North of North"
+        }
+      ],
+      "tags": {
+        "format": "single-cam",
+        "structure": "serialized",
+        "content": null,
+        "devices": [],
+        "setting": [
+          "small-town",
+          "workplace"
+        ],
+        "themes": [
+          "community",
+          "single-parent"
+        ],
+        "audience": [],
+        "cast": [],
+        "humor": [
+          "character-driven"
+        ],
+        "tone": [
+          "heartfelt"
+        ]
+      },
+      "source_ids": [
+        "title-north-of-north-2025",
+        "award-north-of-north-2025"
+      ],
+      "field_provenance": {
+        "years": [
+          "title-north-of-north-2025"
+        ],
+        "awards": [
+          "award-north-of-north-2025"
+        ],
+        "editorial_fields": "Classification and tags are editorial interpretations. Only a qualifying award example is recorded."
+      },
+      "qualification": {
+        "status": "documented_award_recognition",
+        "is_universally_well_regarded": null,
+        "curation_reasons": [
+          "comedy-series-recognition"
+        ],
+        "evidence": [
+          {
+            "type": "award_recognition",
+            "organization": "Canadian Screen Awards",
+            "category": "Best Comedy Series",
+            "year": 2026,
+            "year_basis": "ceremony_year",
+            "result": "winner",
+            "source_ids": [
+              "award-north-of-north-2025"
+            ],
+            "status": "primary_award_record"
+          }
+        ],
+        "review_required": false,
+        "rule_version": "1.0"
+      },
+      "derived": {
+        "premiere_decade": "2020s",
+        "recorded_award_wins": 1,
+        "cross_checked_award_wins": 1
+      }
+    },
+    {
+      "id": "son-of-a-critch-2022",
+      "title": "Son of a Critch",
+      "added_on": "2026-12-20",
+      "alternate_titles": [],
+      "legacy_ids": [],
+      "external_ids": {
+        "imdb": null,
+        "tvmaze": null,
+        "thetvdb": null
+      },
+      "kind": "sitcom",
+      "medium": "live-action",
+      "country": [
+        "CA"
+      ],
+      "language": "en",
+      "years": {
+        "start": 2022,
+        "end": null
+      },
+      "status": "unknown",
+      "seasons": null,
+      "awards": [
+        {
+          "organization": "Canadian Screen Awards",
+          "category": "Best Comedy Series",
+          "year": 2026,
+          "year_basis": "ceremony_year",
+          "result": "nominee",
+          "source_ids": [
+            "award-son-of-a-critch-2022"
+          ],
+          "verification_status": "primary_award_record",
+          "credited_program": "Son of a Critch"
+        }
+      ],
+      "tags": {
+        "format": "single-cam",
+        "structure": "mixed",
+        "content": null,
+        "devices": [],
+        "setting": [
+          "home",
+          "school-middle"
+        ],
+        "themes": [
+          "coming-of-age",
+          "family"
+        ],
+        "audience": [],
+        "cast": [],
+        "humor": [
+          "observational"
+        ],
+        "tone": [
+          "nostalgic"
+        ]
+      },
+      "source_ids": [
+        "title-son-of-a-critch-2022",
+        "award-son-of-a-critch-2022"
+      ],
+      "field_provenance": {
+        "years": [
+          "title-son-of-a-critch-2022"
+        ],
+        "awards": [
+          "award-son-of-a-critch-2022"
+        ],
+        "editorial_fields": "Classification and tags are editorial interpretations. Only a qualifying award example is recorded."
+      },
+      "qualification": {
+        "status": "documented_award_recognition",
+        "is_universally_well_regarded": null,
+        "curation_reasons": [
+          "comedy-series-recognition"
+        ],
+        "evidence": [
+          {
+            "type": "award_recognition",
+            "organization": "Canadian Screen Awards",
+            "category": "Best Comedy Series",
+            "year": 2026,
+            "year_basis": "ceremony_year",
+            "result": "nominee",
+            "source_ids": [
+              "award-son-of-a-critch-2022"
+            ],
+            "status": "primary_award_record"
+          }
+        ],
+        "review_required": false,
+        "rule_version": "1.0"
+      },
+      "derived": {
+        "premiere_decade": "2020s",
+        "recorded_award_wins": 0,
+        "cross_checked_award_wins": 0
+      }
+    },
+    {
+      "id": "the-trades-2024",
+      "title": "The Trades",
+      "added_on": "2026-12-20",
+      "alternate_titles": [],
+      "legacy_ids": [],
+      "external_ids": {
+        "imdb": null,
+        "tvmaze": null,
+        "thetvdb": null
+      },
+      "kind": "sitcom",
+      "medium": "live-action",
+      "country": [
+        "CA"
+      ],
+      "language": "en",
+      "years": {
+        "start": 2024,
+        "end": null
+      },
+      "status": "unknown",
+      "seasons": null,
+      "awards": [
+        {
+          "organization": "Canadian Screen Awards",
+          "category": "Best Comedy Series",
+          "year": 2026,
+          "year_basis": "ceremony_year",
+          "result": "nominee",
+          "source_ids": [
+            "award-the-trades-2024"
+          ],
+          "verification_status": "primary_award_record",
+          "credited_program": "The Trades"
+        }
+      ],
+      "tags": {
+        "format": "single-cam",
+        "structure": "mixed",
+        "content": null,
+        "devices": [],
+        "setting": [
+          "workplace"
+        ],
+        "themes": [
+          "coworkers",
+          "working-class"
+        ],
+        "audience": [],
+        "cast": [],
+        "humor": [
+          "witty-banter"
+        ],
+        "tone": [
+          "edgy"
+        ]
+      },
+      "source_ids": [
+        "title-the-trades-2024",
+        "award-the-trades-2024"
+      ],
+      "field_provenance": {
+        "years": [
+          "title-the-trades-2024"
+        ],
+        "awards": [
+          "award-the-trades-2024"
+        ],
+        "editorial_fields": "Classification and tags are editorial interpretations. Only a qualifying award example is recorded."
+      },
+      "qualification": {
+        "status": "documented_award_recognition",
+        "is_universally_well_regarded": null,
+        "curation_reasons": [
+          "comedy-series-recognition"
+        ],
+        "evidence": [
+          {
+            "type": "award_recognition",
+            "organization": "Canadian Screen Awards",
+            "category": "Best Comedy Series",
+            "year": 2026,
+            "year_basis": "ceremony_year",
+            "result": "nominee",
+            "source_ids": [
+              "award-the-trades-2024"
+            ],
+            "status": "primary_award_record"
+          }
+        ],
+        "review_required": false,
+        "rule_version": "1.0"
+      },
+      "derived": {
+        "premiere_decade": "2020s",
+        "recorded_award_wins": 0,
+        "cross_checked_award_wins": 0
+      }
+    },
+    {
+      "id": "late-bloomer-2024",
+      "title": "Late Bloomer",
+      "added_on": "2026-12-20",
+      "alternate_titles": [],
+      "legacy_ids": [],
+      "external_ids": {
+        "imdb": null,
+        "tvmaze": null,
+        "thetvdb": null
+      },
+      "kind": "sitcom",
+      "medium": "live-action",
+      "country": [
+        "CA"
+      ],
+      "language": "en",
+      "years": {
+        "start": 2024,
+        "end": null
+      },
+      "status": "unknown",
+      "seasons": null,
+      "awards": [
+        {
+          "organization": "Canadian Screen Awards",
+          "category": "Best Comedy Series",
+          "year": 2026,
+          "year_basis": "ceremony_year",
+          "result": "nominee",
+          "source_ids": [
+            "canadian-comedy-awards"
+          ],
+          "verification_status": "cross_checked_secondary_reference",
+          "credited_program": "Late Bloomer"
+        }
+      ],
+      "tags": {
+        "format": "single-cam",
+        "structure": "mixed",
+        "content": null,
+        "devices": [],
+        "setting": [
+          "home",
+          "media"
+        ],
+        "themes": [
+          "family",
+          "race-culture"
+        ],
+        "audience": [],
+        "cast": [],
+        "humor": [
+          "observational"
+        ],
+        "tone": [
+          "heartfelt"
+        ]
+      },
+      "source_ids": [
+        "title-late-bloomer-2024",
+        "canadian-comedy-awards"
+      ],
+      "field_provenance": {
+        "years": [
+          "title-late-bloomer-2024"
+        ],
+        "awards": [
+          "canadian-comedy-awards"
+        ],
+        "editorial_fields": "Classification and tags are editorial interpretations. Only a qualifying award example is recorded."
+      },
+      "qualification": {
+        "status": "documented_award_recognition",
+        "is_universally_well_regarded": null,
+        "curation_reasons": [
+          "comedy-series-recognition"
+        ],
+        "evidence": [
+          {
+            "type": "award_recognition",
+            "organization": "Canadian Screen Awards",
+            "category": "Best Comedy Series",
+            "year": 2026,
+            "year_basis": "ceremony_year",
+            "result": "nominee",
+            "source_ids": [
+              "canadian-comedy-awards"
+            ],
+            "status": "cross_checked_secondary_reference"
+          }
+        ],
+        "review_required": false,
+        "rule_version": "1.0"
+      },
+      "derived": {
+        "premiere_decade": "2020s",
+        "recorded_award_wins": 0,
+        "cross_checked_award_wins": 0
+      }
+    },
+    {
+      "id": "workin-moms-2017",
+      "title": "Workin' Moms",
+      "added_on": "2026-12-20",
+      "alternate_titles": [
+        "Workin’ Moms",
+        "Workin Moms"
+      ],
+      "legacy_ids": [],
+      "external_ids": {
+        "imdb": null,
+        "tvmaze": null,
+        "thetvdb": null
+      },
+      "kind": "sitcom",
+      "medium": "live-action",
+      "country": [
+        "CA"
+      ],
+      "language": "en",
+      "years": {
+        "start": 2017,
+        "end": null
+      },
+      "status": "unknown",
+      "seasons": null,
+      "awards": [
+        {
+          "organization": "Canadian Screen Awards",
+          "category": "Best Comedy Series",
+          "year": 2024,
+          "year_basis": "ceremony_year",
+          "result": "nominee",
+          "source_ids": [
+            "canadian-comedy-awards"
+          ],
+          "verification_status": "cross_checked_secondary_reference",
+          "credited_program": "Workin' Moms"
+        }
+      ],
+      "tags": {
+        "format": "single-cam",
+        "structure": "mixed",
+        "content": null,
+        "devices": [],
+        "setting": [
+          "workplace",
+          "home"
+        ],
+        "themes": [
+          "parenting",
+          "career-woman"
+        ],
+        "audience": [],
+        "cast": [],
+        "humor": [
+          "sarcasm"
+        ],
+        "tone": [
+          "edgy"
+        ]
+      },
+      "source_ids": [
+        "title-workin-moms-2017",
+        "canadian-comedy-awards"
+      ],
+      "field_provenance": {
+        "years": [
+          "title-workin-moms-2017"
+        ],
+        "awards": [
+          "canadian-comedy-awards"
+        ],
+        "editorial_fields": "Classification and tags are editorial interpretations. Only a qualifying award example is recorded."
+      },
+      "qualification": {
+        "status": "documented_award_recognition",
+        "is_universally_well_regarded": null,
+        "curation_reasons": [
+          "comedy-series-recognition"
+        ],
+        "evidence": [
+          {
+            "type": "award_recognition",
+            "organization": "Canadian Screen Awards",
+            "category": "Best Comedy Series",
+            "year": 2024,
+            "year_basis": "ceremony_year",
+            "result": "nominee",
+            "source_ids": [
+              "canadian-comedy-awards"
+            ],
+            "status": "cross_checked_secondary_reference"
+          }
+        ],
+        "review_required": false,
+        "rule_version": "1.0"
+      },
+      "derived": {
+        "premiere_decade": "2010s",
+        "recorded_award_wins": 0,
+        "cross_checked_award_wins": 0
+      }
+    },
+    {
+      "id": "shelved-2023",
+      "title": "Shelved",
+      "added_on": "2026-12-20",
+      "alternate_titles": [],
+      "legacy_ids": [],
+      "external_ids": {
+        "imdb": null,
+        "tvmaze": null,
+        "thetvdb": null
+      },
+      "kind": "sitcom",
+      "medium": "live-action",
+      "country": [
+        "CA"
+      ],
+      "language": "en",
+      "years": {
+        "start": 2023,
+        "end": null
+      },
+      "status": "unknown",
+      "seasons": null,
+      "awards": [
+        {
+          "organization": "Canadian Screen Awards",
+          "category": "Best Comedy Series",
+          "year": 2024,
+          "year_basis": "ceremony_year",
+          "result": "nominee",
+          "source_ids": [
+            "canadian-comedy-awards"
+          ],
+          "verification_status": "cross_checked_secondary_reference",
+          "credited_program": "Shelved"
+        }
+      ],
+      "tags": {
+        "format": "single-cam",
+        "structure": "mixed",
+        "content": null,
+        "devices": [],
+        "setting": [
+          "workplace"
+        ],
+        "themes": [
+          "community",
+          "coworkers"
+        ],
+        "audience": [],
+        "cast": [],
+        "humor": [
+          "deadpan"
+        ],
+        "tone": [
+          "warm"
+        ]
+      },
+      "source_ids": [
+        "title-shelved-2023",
+        "canadian-comedy-awards"
+      ],
+      "field_provenance": {
+        "years": [
+          "title-shelved-2023"
+        ],
+        "awards": [
+          "canadian-comedy-awards"
+        ],
+        "editorial_fields": "Classification and tags are editorial interpretations. Only a qualifying award example is recorded."
+      },
+      "qualification": {
+        "status": "documented_award_recognition",
+        "is_universally_well_regarded": null,
+        "curation_reasons": [
+          "comedy-series-recognition"
+        ],
+        "evidence": [
+          {
+            "type": "award_recognition",
+            "organization": "Canadian Screen Awards",
+            "category": "Best Comedy Series",
+            "year": 2024,
+            "year_basis": "ceremony_year",
+            "result": "nominee",
+            "source_ids": [
+              "canadian-comedy-awards"
+            ],
+            "status": "cross_checked_secondary_reference"
+          }
+        ],
+        "review_required": false,
+        "rule_version": "1.0"
+      },
+      "derived": {
+        "premiere_decade": "2020s",
+        "recorded_award_wins": 0,
+        "cross_checked_award_wins": 0
+      }
+    },
+    {
+      "id": "bria-mack-gets-a-life-2023",
+      "title": "Bria Mack Gets a Life",
+      "added_on": "2026-12-20",
+      "alternate_titles": [],
+      "legacy_ids": [],
+      "external_ids": {
+        "imdb": null,
+        "tvmaze": null,
+        "thetvdb": null
+      },
+      "kind": "dramedy",
+      "medium": "live-action",
+      "country": [
+        "CA"
+      ],
+      "language": "en",
+      "years": {
+        "start": 2023,
+        "end": null
+      },
+      "status": "unknown",
+      "seasons": null,
+      "awards": [
+        {
+          "organization": "Canadian Screen Awards",
+          "category": "Best Comedy Series",
+          "year": 2024,
+          "year_basis": "ceremony_year",
+          "result": "winner",
+          "source_ids": [
+            "award-bria-mack-gets-a-life-2023"
+          ],
+          "verification_status": "primary_award_record",
+          "credited_program": "Bria Mack Gets a Life"
+        }
+      ],
+      "tags": {
+        "format": "single-cam",
+        "structure": "serialized",
+        "content": null,
+        "devices": [],
+        "setting": [
+          "workplace",
+          "home"
+        ],
+        "themes": [
+          "race-culture",
+          "coming-of-age"
+        ],
+        "audience": [],
+        "cast": [],
+        "humor": [
+          "satire"
+        ],
+        "tone": [
+          "edgy"
+        ]
+      },
+      "source_ids": [
+        "title-bria-mack-gets-a-life-2023",
+        "award-bria-mack-gets-a-life-2023"
+      ],
+      "field_provenance": {
+        "years": [
+          "title-bria-mack-gets-a-life-2023"
+        ],
+        "awards": [
+          "award-bria-mack-gets-a-life-2023"
+        ],
+        "editorial_fields": "Classification and tags are editorial interpretations. Only a qualifying award example is recorded."
+      },
+      "qualification": {
+        "status": "documented_award_recognition",
+        "is_universally_well_regarded": null,
+        "curation_reasons": [
+          "comedy-series-recognition"
+        ],
+        "evidence": [
+          {
+            "type": "award_recognition",
+            "organization": "Canadian Screen Awards",
+            "category": "Best Comedy Series",
+            "year": 2024,
+            "year_basis": "ceremony_year",
+            "result": "winner",
+            "source_ids": [
+              "award-bria-mack-gets-a-life-2023"
+            ],
+            "status": "primary_award_record"
+          }
+        ],
+        "review_required": false,
+        "rule_version": "1.0"
+      },
+      "derived": {
+        "premiere_decade": "2020s",
+        "recorded_award_wins": 1,
+        "cross_checked_award_wins": 1
+      }
+    },
+    {
+      "id": "dont-even-2024",
+      "title": "Don't Even",
+      "added_on": "2026-12-20",
+      "alternate_titles": [
+        "Don’t Even",
+        "Dont Even"
+      ],
+      "legacy_ids": [],
+      "external_ids": {
+        "imdb": null,
+        "tvmaze": null,
+        "thetvdb": null
+      },
+      "kind": "sitcom",
+      "medium": "live-action",
+      "country": [
+        "CA"
+      ],
+      "language": "en",
+      "years": {
+        "start": 2024,
+        "end": null
+      },
+      "status": "unknown",
+      "seasons": null,
+      "awards": [
+        {
+          "organization": "Canadian Screen Awards",
+          "category": "Best Comedy Series",
+          "year": 2025,
+          "year_basis": "ceremony_year",
+          "result": "nominee",
+          "source_ids": [
+            "canadian-comedy-awards"
+          ],
+          "verification_status": "cross_checked_secondary_reference",
+          "credited_program": "Don't Even"
+        }
+      ],
+      "tags": {
+        "format": "single-cam",
+        "structure": "mixed",
+        "content": null,
+        "devices": [],
+        "setting": [
+          "big-city",
+          "period-90s"
+        ],
+        "themes": [
+          "coming-of-age",
+          "friends-hangout"
+        ],
+        "audience": [],
+        "cast": [],
+        "humor": [
+          "character-driven"
+        ],
+        "tone": [
+          "nostalgic"
+        ]
+      },
+      "source_ids": [
+        "title-dont-even-2024",
+        "canadian-comedy-awards"
+      ],
+      "field_provenance": {
+        "years": [
+          "title-dont-even-2024"
+        ],
+        "awards": [
+          "canadian-comedy-awards"
+        ],
+        "editorial_fields": "Classification and tags are editorial interpretations. Only a qualifying award example is recorded."
+      },
+      "qualification": {
+        "status": "documented_award_recognition",
+        "is_universally_well_regarded": null,
+        "curation_reasons": [
+          "comedy-series-recognition"
+        ],
+        "evidence": [
+          {
+            "type": "award_recognition",
+            "organization": "Canadian Screen Awards",
+            "category": "Best Comedy Series",
+            "year": 2025,
+            "year_basis": "ceremony_year",
+            "result": "nominee",
+            "source_ids": [
+              "canadian-comedy-awards"
+            ],
+            "status": "cross_checked_secondary_reference"
+          }
+        ],
+        "review_required": false,
+        "rule_version": "1.0"
+      },
+      "derived": {
+        "premiere_decade": "2020s",
+        "recorded_award_wins": 0,
+        "cross_checked_award_wins": 0
+      }
+    },
+    {
+      "id": "the-office-movers-2024",
+      "title": "The Office Movers",
+      "added_on": "2026-12-20",
+      "alternate_titles": [],
+      "legacy_ids": [],
+      "external_ids": {
+        "imdb": null,
+        "tvmaze": null,
+        "thetvdb": null
+      },
+      "kind": "sitcom",
+      "medium": "live-action",
+      "country": [
+        "CA"
+      ],
+      "language": "en",
+      "years": {
+        "start": 2024,
+        "end": null
+      },
+      "status": "unknown",
+      "seasons": null,
+      "awards": [
+        {
+          "organization": "Canadian Screen Awards",
+          "category": "Best Comedy Series",
+          "year": 2025,
+          "year_basis": "ceremony_year",
+          "result": "nominee",
+          "source_ids": [
+            "canadian-comedy-awards"
+          ],
+          "verification_status": "cross_checked_secondary_reference",
+          "credited_program": "The Office Movers"
+        }
+      ],
+      "tags": {
+        "format": "single-cam",
+        "structure": "mixed",
+        "content": null,
+        "devices": [],
+        "setting": [
+          "workplace"
+        ],
+        "themes": [
+          "sibling-rivalry",
+          "working-class"
+        ],
+        "audience": [],
+        "cast": [],
+        "humor": [
+          "absurdist"
+        ],
+        "tone": [
+          "zany"
+        ]
+      },
+      "source_ids": [
+        "title-the-office-movers-2024",
+        "canadian-comedy-awards"
+      ],
+      "field_provenance": {
+        "years": [
+          "title-the-office-movers-2024"
+        ],
+        "awards": [
+          "canadian-comedy-awards"
+        ],
+        "editorial_fields": "Classification and tags are editorial interpretations. Only a qualifying award example is recorded."
+      },
+      "qualification": {
+        "status": "documented_award_recognition",
+        "is_universally_well_regarded": null,
+        "curation_reasons": [
+          "comedy-series-recognition"
+        ],
+        "evidence": [
+          {
+            "type": "award_recognition",
+            "organization": "Canadian Screen Awards",
+            "category": "Best Comedy Series",
+            "year": 2025,
+            "year_basis": "ceremony_year",
+            "result": "nominee",
+            "source_ids": [
+              "canadian-comedy-awards"
+            ],
+            "status": "cross_checked_secondary_reference"
+          }
+        ],
+        "review_required": false,
+        "rule_version": "1.0"
+      },
+      "derived": {
+        "premiere_decade": "2020s",
+        "recorded_award_wins": 0,
+        "cross_checked_award_wins": 0
+      }
+    },
+    {
+      "id": "one-more-time-2024",
+      "title": "One More Time",
+      "added_on": "2026-12-20",
+      "alternate_titles": [],
+      "legacy_ids": [],
+      "external_ids": {
+        "imdb": null,
+        "tvmaze": null,
+        "thetvdb": null
+      },
+      "kind": "sitcom",
+      "medium": "live-action",
+      "country": [
+        "CA"
+      ],
+      "language": "en",
+      "years": {
+        "start": 2024,
+        "end": null
+      },
+      "status": "unknown",
+      "seasons": null,
+      "awards": [
+        {
+          "organization": "Canadian Screen Awards",
+          "category": "Best Comedy Series",
+          "year": 2025,
+          "year_basis": "ceremony_year",
+          "result": "nominee",
+          "source_ids": [
+            "canadian-comedy-awards"
+          ],
+          "verification_status": "cross_checked_secondary_reference",
+          "credited_program": "One More Time"
+        }
+      ],
+      "tags": {
+        "format": "single-cam",
+        "structure": "mixed",
+        "content": null,
+        "devices": [],
+        "setting": [
+          "retail",
+          "workplace"
+        ],
+        "themes": [
+          "coworkers"
+        ],
+        "audience": [],
+        "cast": [],
+        "humor": [
+          "character-driven"
+        ],
+        "tone": [
+          "warm"
+        ]
+      },
+      "source_ids": [
+        "title-one-more-time-2024",
+        "canadian-comedy-awards"
+      ],
+      "field_provenance": {
+        "years": [
+          "title-one-more-time-2024"
+        ],
+        "awards": [
+          "canadian-comedy-awards"
+        ],
+        "editorial_fields": "Classification and tags are editorial interpretations. Only a qualifying award example is recorded."
+      },
+      "qualification": {
+        "status": "documented_award_recognition",
+        "is_universally_well_regarded": null,
+        "curation_reasons": [
+          "comedy-series-recognition"
+        ],
+        "evidence": [
+          {
+            "type": "award_recognition",
+            "organization": "Canadian Screen Awards",
+            "category": "Best Comedy Series",
+            "year": 2025,
+            "year_basis": "ceremony_year",
+            "result": "nominee",
+            "source_ids": [
+              "canadian-comedy-awards"
+            ],
+            "status": "cross_checked_secondary_reference"
+          }
+        ],
+        "review_required": false,
+        "rule_version": "1.0"
+      },
+      "derived": {
+        "premiere_decade": "2020s",
+        "recorded_award_wins": 0,
+        "cross_checked_award_wins": 0
+      }
+    },
+    {
+      "id": "sort-of-2021",
+      "title": "Sort Of",
+      "added_on": "2026-12-20",
+      "alternate_titles": [],
+      "legacy_ids": [],
+      "external_ids": {
+        "imdb": null,
+        "tvmaze": null,
+        "thetvdb": null
+      },
+      "kind": "dramedy",
+      "medium": "live-action",
+      "country": [
+        "CA"
+      ],
+      "language": "en",
+      "years": {
+        "start": 2021,
+        "end": null
+      },
+      "status": "unknown",
+      "seasons": null,
+      "awards": [
+        {
+          "organization": "Canadian Screen Awards",
+          "category": "Best Comedy Series",
+          "year": 2023,
+          "year_basis": "ceremony_year",
+          "result": "winner",
+          "source_ids": [
+            "canadian-comedy-awards"
+          ],
+          "verification_status": "cross_checked_secondary_reference",
+          "credited_program": "Sort Of"
+        }
+      ],
+      "tags": {
+        "format": "single-cam",
+        "structure": "serialized",
+        "content": null,
+        "devices": [],
+        "setting": [
+          "home",
+          "big-city"
+        ],
+        "themes": [
+          "lgbtq",
+          "family"
+        ],
+        "audience": [],
+        "cast": [],
+        "humor": [
+          "deadpan"
+        ],
+        "tone": [
+          "bittersweet"
+        ]
+      },
+      "source_ids": [
+        "title-sort-of-2021",
+        "canadian-comedy-awards"
+      ],
+      "field_provenance": {
+        "years": [
+          "title-sort-of-2021"
+        ],
+        "awards": [
+          "canadian-comedy-awards"
+        ],
+        "editorial_fields": "Classification and tags are editorial interpretations. Only a qualifying award example is recorded."
+      },
+      "qualification": {
+        "status": "documented_award_recognition",
+        "is_universally_well_regarded": null,
+        "curation_reasons": [
+          "comedy-series-recognition"
+        ],
+        "evidence": [
+          {
+            "type": "award_recognition",
+            "organization": "Canadian Screen Awards",
+            "category": "Best Comedy Series",
+            "year": 2023,
+            "year_basis": "ceremony_year",
+            "result": "winner",
+            "source_ids": [
+              "canadian-comedy-awards"
+            ],
+            "status": "cross_checked_secondary_reference"
+          }
+        ],
+        "review_required": false,
+        "rule_version": "1.0"
+      },
+      "derived": {
+        "premiere_decade": "2020s",
+        "recorded_award_wins": 1,
+        "cross_checked_award_wins": 1
+      }
+    },
+    {
+      "id": "astrid-and-lilly-save-the-world-2022",
+      "title": "Astrid and Lilly Save the World",
+      "added_on": "2026-12-20",
+      "alternate_titles": [
+        "Astrid & Lilly Save the World"
+      ],
+      "legacy_ids": [],
+      "external_ids": {
+        "imdb": null,
+        "tvmaze": null,
+        "thetvdb": null
+      },
+      "kind": "sitcom",
+      "medium": "live-action",
+      "country": [
+        "CA"
+      ],
+      "language": "en",
+      "years": {
+        "start": 2022,
+        "end": null
+      },
+      "status": "unknown",
+      "seasons": null,
+      "awards": [
+        {
+          "organization": "Canadian Screen Awards",
+          "category": "Best Comedy Series",
+          "year": 2023,
+          "year_basis": "ceremony_year",
+          "result": "nominee",
+          "source_ids": [
+            "canadian-comedy-awards"
+          ],
+          "verification_status": "cross_checked_secondary_reference",
+          "credited_program": "Astrid and Lilly Save the World"
+        }
+      ],
+      "tags": {
+        "format": "single-cam",
+        "structure": "mixed",
+        "content": null,
+        "devices": [],
+        "setting": [
+          "school-high"
+        ],
+        "themes": [
+          "supernatural",
+          "coming-of-age"
+        ],
+        "audience": [],
+        "cast": [],
+        "humor": [
+          "absurdist"
+        ],
+        "tone": [
+          "zany"
+        ]
+      },
+      "source_ids": [
+        "title-astrid-and-lilly-save-the-world-2022",
+        "canadian-comedy-awards"
+      ],
+      "field_provenance": {
+        "years": [
+          "title-astrid-and-lilly-save-the-world-2022"
+        ],
+        "awards": [
+          "canadian-comedy-awards"
+        ],
+        "editorial_fields": "Classification and tags are editorial interpretations. Only a qualifying award example is recorded."
+      },
+      "qualification": {
+        "status": "documented_award_recognition",
+        "is_universally_well_regarded": null,
+        "curation_reasons": [
+          "comedy-series-recognition"
+        ],
+        "evidence": [
+          {
+            "type": "award_recognition",
+            "organization": "Canadian Screen Awards",
+            "category": "Best Comedy Series",
+            "year": 2023,
+            "year_basis": "ceremony_year",
+            "result": "nominee",
+            "source_ids": [
+              "canadian-comedy-awards"
+            ],
+            "status": "cross_checked_secondary_reference"
+          }
+        ],
+        "review_required": false,
+        "rule_version": "1.0"
+      },
+      "derived": {
+        "premiere_decade": "2020s",
+        "recorded_award_wins": 0,
+        "cross_checked_award_wins": 0
+      }
+    },
+    {
+      "id": "fakes-2022",
+      "title": "Fakes",
+      "added_on": "2026-12-20",
+      "alternate_titles": [],
+      "legacy_ids": [],
+      "external_ids": {
+        "imdb": null,
+        "tvmaze": null,
+        "thetvdb": null
+      },
+      "kind": "dramedy",
+      "medium": "live-action",
+      "country": [
+        "CA"
+      ],
+      "language": "en",
+      "years": {
+        "start": 2022,
+        "end": null
+      },
+      "status": "unknown",
+      "seasons": null,
+      "awards": [
+        {
+          "organization": "Canadian Screen Awards",
+          "category": "Best Comedy Series",
+          "year": 2023,
+          "year_basis": "ceremony_year",
+          "result": "nominee",
+          "source_ids": [
+            "canadian-comedy-awards"
+          ],
+          "verification_status": "cross_checked_secondary_reference",
+          "credited_program": "Fakes"
+        }
+      ],
+      "tags": {
+        "format": "single-cam",
+        "structure": "serialized",
+        "content": null,
+        "devices": [],
+        "setting": [
+          "school-high"
+        ],
+        "themes": [
+          "crime",
+          "coming-of-age"
+        ],
+        "audience": [],
+        "cast": [],
+        "humor": [
+          "dark"
+        ],
+        "tone": [
+          "edgy"
+        ]
+      },
+      "source_ids": [
+        "title-fakes-2022",
+        "canadian-comedy-awards"
+      ],
+      "field_provenance": {
+        "years": [
+          "title-fakes-2022"
+        ],
+        "awards": [
+          "canadian-comedy-awards"
+        ],
+        "editorial_fields": "Classification and tags are editorial interpretations. Only a qualifying award example is recorded."
+      },
+      "qualification": {
+        "status": "documented_award_recognition",
+        "is_universally_well_regarded": null,
+        "curation_reasons": [
+          "comedy-series-recognition"
+        ],
+        "evidence": [
+          {
+            "type": "award_recognition",
+            "organization": "Canadian Screen Awards",
+            "category": "Best Comedy Series",
+            "year": 2023,
+            "year_basis": "ceremony_year",
+            "result": "nominee",
+            "source_ids": [
+              "canadian-comedy-awards"
+            ],
+            "status": "cross_checked_secondary_reference"
+          }
+        ],
+        "review_required": false,
+        "rule_version": "1.0"
+      },
+      "derived": {
+        "premiere_decade": "2020s",
+        "recorded_award_wins": 0,
+        "cross_checked_award_wins": 0
+      }
+    },
+    {
+      "id": "jann-2019",
+      "title": "Jann",
+      "added_on": "2026-12-20",
+      "alternate_titles": [],
+      "legacy_ids": [],
+      "external_ids": {
+        "imdb": null,
+        "tvmaze": null,
+        "thetvdb": null
+      },
+      "kind": "sitcom",
+      "medium": "live-action",
+      "country": [
+        "CA"
+      ],
+      "language": "en",
+      "years": {
+        "start": 2019,
+        "end": null
+      },
+      "status": "unknown",
+      "seasons": null,
+      "awards": [
+        {
+          "organization": "Canadian Screen Awards",
+          "category": "Best Comedy Series",
+          "year": 2022,
+          "year_basis": "ceremony_year",
+          "result": "nominee",
+          "source_ids": [
+            "canadian-comedy-awards"
+          ],
+          "verification_status": "cross_checked_secondary_reference",
+          "credited_program": "Jann"
+        }
+      ],
+      "tags": {
+        "format": "single-cam",
+        "structure": "mixed",
+        "content": null,
+        "devices": [],
+        "setting": [
+          "home"
+        ],
+        "themes": [
+          "family",
+          "music"
+        ],
+        "audience": [],
+        "cast": [],
+        "humor": [
+          "cringe"
+        ],
+        "tone": [
+          "edgy"
+        ]
+      },
+      "source_ids": [
+        "title-jann-2019",
+        "canadian-comedy-awards"
+      ],
+      "field_provenance": {
+        "years": [
+          "title-jann-2019"
+        ],
+        "awards": [
+          "canadian-comedy-awards"
+        ],
+        "editorial_fields": "Classification and tags are editorial interpretations. Only a qualifying award example is recorded."
+      },
+      "qualification": {
+        "status": "documented_award_recognition",
+        "is_universally_well_regarded": null,
+        "curation_reasons": [
+          "comedy-series-recognition"
+        ],
+        "evidence": [
+          {
+            "type": "award_recognition",
+            "organization": "Canadian Screen Awards",
+            "category": "Best Comedy Series",
+            "year": 2022,
+            "year_basis": "ceremony_year",
+            "result": "nominee",
+            "source_ids": [
+              "canadian-comedy-awards"
+            ],
+            "status": "cross_checked_secondary_reference"
+          }
+        ],
+        "review_required": false,
+        "rule_version": "1.0"
+      },
+      "derived": {
+        "premiere_decade": "2010s",
+        "recorded_award_wins": 0,
+        "cross_checked_award_wins": 0
+      }
+    },
+    {
+      "id": "strays-2021",
+      "title": "Strays",
+      "added_on": "2026-12-20",
+      "alternate_titles": [],
+      "legacy_ids": [],
+      "external_ids": {
+        "imdb": null,
+        "tvmaze": null,
+        "thetvdb": null
+      },
+      "kind": "sitcom",
+      "medium": "live-action",
+      "country": [
+        "CA"
+      ],
+      "language": "en",
+      "years": {
+        "start": 2021,
+        "end": null
+      },
+      "status": "unknown",
+      "seasons": null,
+      "awards": [
+        {
+          "organization": "Canadian Screen Awards",
+          "category": "Best Comedy Series",
+          "year": 2022,
+          "year_basis": "ceremony_year",
+          "result": "nominee",
+          "source_ids": [
+            "canadian-comedy-awards"
+          ],
+          "verification_status": "cross_checked_secondary_reference",
+          "credited_program": "Strays"
+        }
+      ],
+      "tags": {
+        "format": "single-cam",
+        "structure": "mixed",
+        "content": null,
+        "devices": [],
+        "setting": [
+          "workplace"
+        ],
+        "themes": [
+          "coworkers"
+        ],
+        "audience": [],
+        "cast": [],
+        "humor": [
+          "character-driven"
+        ],
+        "tone": [
+          "warm"
+        ]
+      },
+      "source_ids": [
+        "title-strays-2021",
+        "canadian-comedy-awards"
+      ],
+      "field_provenance": {
+        "years": [
+          "title-strays-2021"
+        ],
+        "awards": [
+          "canadian-comedy-awards"
+        ],
+        "editorial_fields": "Classification and tags are editorial interpretations. Only a qualifying award example is recorded."
+      },
+      "qualification": {
+        "status": "documented_award_recognition",
+        "is_universally_well_regarded": null,
+        "curation_reasons": [
+          "comedy-series-recognition"
+        ],
+        "evidence": [
+          {
+            "type": "award_recognition",
+            "organization": "Canadian Screen Awards",
+            "category": "Best Comedy Series",
+            "year": 2022,
+            "year_basis": "ceremony_year",
+            "result": "nominee",
+            "source_ids": [
+              "canadian-comedy-awards"
+            ],
+            "status": "cross_checked_secondary_reference"
+          }
+        ],
+        "review_required": false,
+        "rule_version": "1.0"
+      },
+      "derived": {
+        "premiere_decade": "2020s",
+        "recorded_award_wins": 0,
+        "cross_checked_award_wins": 0
+      }
+    },
+    {
+      "id": "fisk-2021",
+      "title": "Fisk",
+      "added_on": "2026-12-20",
+      "alternate_titles": [],
+      "legacy_ids": [],
+      "external_ids": {
+        "imdb": null,
+        "tvmaze": null,
+        "thetvdb": null
+      },
+      "kind": "sitcom",
+      "medium": "live-action",
+      "country": [
+        "AU"
+      ],
+      "language": "en",
+      "years": {
+        "start": 2021,
+        "end": null
+      },
+      "status": "unknown",
+      "seasons": null,
+      "awards": [
+        {
+          "organization": "AACTA Awards",
+          "category": "Best Narrative Comedy Series",
+          "year": 2021,
+          "year_basis": "ceremony_year",
+          "result": "winner",
+          "source_ids": [
+            "fisk-win"
+          ],
+          "verification_status": "primary_award_record",
+          "credited_program": "Fisk"
+        }
+      ],
+      "tags": {
+        "format": "single-cam",
+        "structure": "mixed",
+        "content": null,
+        "devices": [],
+        "setting": [
+          "workplace",
+          "office",
+          "police-legal"
+        ],
+        "themes": [
+          "coworkers",
+          "fish-out-of-water"
+        ],
+        "audience": [],
+        "cast": [],
+        "humor": [
+          "deadpan"
+        ],
+        "tone": [
+          "warm"
+        ]
+      },
+      "source_ids": [
+        "title-fisk-2021",
+        "fisk-win"
+      ],
+      "field_provenance": {
+        "years": [
+          "title-fisk-2021"
+        ],
+        "awards": [
+          "fisk-win"
+        ],
+        "editorial_fields": "Classification and tags are editorial interpretations. Only a qualifying award example is recorded."
+      },
+      "qualification": {
+        "status": "documented_award_recognition",
+        "is_universally_well_regarded": null,
+        "curation_reasons": [
+          "comedy-series-recognition"
+        ],
+        "evidence": [
+          {
+            "type": "award_recognition",
+            "organization": "AACTA Awards",
+            "category": "Best Narrative Comedy Series",
+            "year": 2021,
+            "year_basis": "ceremony_year",
+            "result": "winner",
+            "source_ids": [
+              "fisk-win"
+            ],
+            "status": "primary_award_record"
+          }
+        ],
+        "review_required": false,
+        "rule_version": "1.0"
+      },
+      "derived": {
+        "premiere_decade": "2020s",
+        "recorded_award_wins": 1,
+        "cross_checked_award_wins": 1
+      }
+    },
+    {
+      "id": "colin-from-accounts-2022",
+      "title": "Colin from Accounts",
+      "added_on": "2026-12-20",
+      "alternate_titles": [],
+      "legacy_ids": [],
+      "external_ids": {
+        "imdb": null,
+        "tvmaze": null,
+        "thetvdb": null
+      },
+      "kind": "sitcom",
+      "medium": "live-action",
+      "country": [
+        "AU"
+      ],
+      "language": "en",
+      "years": {
+        "start": 2022,
+        "end": null
+      },
+      "status": "unknown",
+      "seasons": null,
+      "awards": [
+        {
+          "organization": "AACTA Awards",
+          "category": "Best Narrative Comedy Series",
+          "year": 2024,
+          "year_basis": "ceremony_year",
+          "result": "winner",
+          "source_ids": [
+            "aacta-2024"
+          ],
+          "verification_status": "primary_award_record",
+          "credited_program": "Colin from Accounts"
+        }
+      ],
+      "tags": {
+        "format": "single-cam",
+        "structure": "mixed",
+        "content": null,
+        "devices": [],
+        "setting": [
+          "big-city",
+          "home"
+        ],
+        "themes": [
+          "dating",
+          "odd-couple"
+        ],
+        "audience": [],
+        "cast": [],
+        "humor": [
+          "cringe"
+        ],
+        "tone": [
+          "heartfelt"
+        ]
+      },
+      "source_ids": [
+        "title-colin-from-accounts-2022",
+        "aacta-2024"
+      ],
+      "field_provenance": {
+        "years": [
+          "title-colin-from-accounts-2022"
+        ],
+        "awards": [
+          "aacta-2024"
+        ],
+        "editorial_fields": "Classification and tags are editorial interpretations. Only a qualifying award example is recorded."
+      },
+      "qualification": {
+        "status": "documented_award_recognition",
+        "is_universally_well_regarded": null,
+        "curation_reasons": [
+          "comedy-series-recognition"
+        ],
+        "evidence": [
+          {
+            "type": "award_recognition",
+            "organization": "AACTA Awards",
+            "category": "Best Narrative Comedy Series",
+            "year": 2024,
+            "year_basis": "ceremony_year",
+            "result": "winner",
+            "source_ids": [
+              "aacta-2024"
+            ],
+            "status": "primary_award_record"
+          }
+        ],
+        "review_required": false,
+        "rule_version": "1.0"
+      },
+      "derived": {
+        "premiere_decade": "2020s",
+        "recorded_award_wins": 1,
+        "cross_checked_award_wins": 1
+      }
+    },
+    {
+      "id": "deadloch-2023",
+      "title": "Deadloch",
+      "added_on": "2026-12-20",
+      "alternate_titles": [],
+      "legacy_ids": [],
+      "external_ids": {
+        "imdb": null,
+        "tvmaze": null,
+        "thetvdb": null
+      },
+      "kind": "dramedy",
+      "medium": "live-action",
+      "country": [
+        "AU"
+      ],
+      "language": "en",
+      "years": {
+        "start": 2023,
+        "end": null
+      },
+      "status": "unknown",
+      "seasons": null,
+      "awards": [
+        {
+          "organization": "AACTA Awards",
+          "category": "Best Narrative Comedy Series",
+          "year": 2024,
+          "year_basis": "ceremony_year",
+          "result": "nominee",
+          "source_ids": [
+            "aacta-2024"
+          ],
+          "verification_status": "primary_award_record",
+          "credited_program": "Deadloch"
+        }
+      ],
+      "tags": {
+        "format": "single-cam",
+        "structure": "serialized",
+        "content": null,
+        "devices": [],
+        "setting": [
+          "small-town",
+          "police-legal"
+        ],
+        "themes": [
+          "crime",
+          "mystery"
+        ],
+        "audience": [],
+        "cast": [],
+        "humor": [
+          "dark"
+        ],
+        "tone": [
+          "edgy"
+        ]
+      },
+      "source_ids": [
+        "title-deadloch-2023",
+        "aacta-2024"
+      ],
+      "field_provenance": {
+        "years": [
+          "title-deadloch-2023"
+        ],
+        "awards": [
+          "aacta-2024"
+        ],
+        "editorial_fields": "Classification and tags are editorial interpretations. Only a qualifying award example is recorded."
+      },
+      "qualification": {
+        "status": "documented_award_recognition",
+        "is_universally_well_regarded": null,
+        "curation_reasons": [
+          "comedy-series-recognition"
+        ],
+        "evidence": [
+          {
+            "type": "award_recognition",
+            "organization": "AACTA Awards",
+            "category": "Best Narrative Comedy Series",
+            "year": 2024,
+            "year_basis": "ceremony_year",
+            "result": "nominee",
+            "source_ids": [
+              "aacta-2024"
+            ],
+            "status": "primary_award_record"
+          }
+        ],
+        "review_required": false,
+        "rule_version": "1.0"
+      },
+      "derived": {
+        "premiere_decade": "2020s",
+        "recorded_award_wins": 0,
+        "cross_checked_award_wins": 0
+      }
+    },
+    {
+      "id": "utopia-australia-2014",
+      "title": "Utopia (Australia)",
+      "added_on": "2026-12-20",
+      "alternate_titles": [
+        "Dreamland",
+        "Utopia (AU)"
+      ],
+      "legacy_ids": [],
+      "external_ids": {
+        "imdb": null,
+        "tvmaze": null,
+        "thetvdb": null
+      },
+      "kind": "sitcom",
+      "medium": "live-action",
+      "country": [
+        "AU"
+      ],
+      "language": "en",
+      "years": {
+        "start": 2014,
+        "end": null
+      },
+      "status": "unknown",
+      "seasons": null,
+      "awards": [
+        {
+          "organization": "AACTA Awards",
+          "category": "Best Narrative Comedy Series",
+          "year": 2024,
+          "year_basis": "ceremony_year",
+          "result": "nominee",
+          "source_ids": [
+            "aacta-2024"
+          ],
+          "verification_status": "primary_award_record",
+          "credited_program": "Utopia (Australia)"
+        }
+      ],
+      "tags": {
+        "format": "single-cam",
+        "structure": "mixed",
+        "content": null,
+        "devices": [],
+        "setting": [
+          "government-politics",
+          "office"
+        ],
+        "themes": [
+          "coworkers",
+          "politics"
+        ],
+        "audience": [],
+        "cast": [],
+        "humor": [
+          "satire"
+        ],
+        "tone": [
+          "cynical"
+        ]
+      },
+      "source_ids": [
+        "title-utopia-australia-2014",
+        "aacta-2024"
+      ],
+      "field_provenance": {
+        "years": [
+          "title-utopia-australia-2014"
+        ],
+        "awards": [
+          "aacta-2024"
+        ],
+        "editorial_fields": "Classification and tags are editorial interpretations. Only a qualifying award example is recorded."
+      },
+      "qualification": {
+        "status": "documented_award_recognition",
+        "is_universally_well_regarded": null,
+        "curation_reasons": [
+          "comedy-series-recognition"
+        ],
+        "evidence": [
+          {
+            "type": "award_recognition",
+            "organization": "AACTA Awards",
+            "category": "Best Narrative Comedy Series",
+            "year": 2024,
+            "year_basis": "ceremony_year",
+            "result": "nominee",
+            "source_ids": [
+              "aacta-2024"
+            ],
+            "status": "primary_award_record"
+          }
+        ],
+        "review_required": false,
+        "rule_version": "1.0"
+      },
+      "derived": {
+        "premiere_decade": "2010s",
+        "recorded_award_wins": 0,
+        "cross_checked_award_wins": 0
+      }
+    },
+    {
+      "id": "upright-2019",
+      "title": "Upright",
+      "added_on": "2026-12-20",
+      "alternate_titles": [],
+      "legacy_ids": [],
+      "external_ids": {
+        "imdb": null,
+        "tvmaze": null,
+        "thetvdb": null
+      },
+      "kind": "dramedy",
+      "medium": "live-action",
+      "country": [
+        "AU"
+      ],
+      "language": "en",
+      "years": {
+        "start": 2019,
+        "end": null
+      },
+      "status": "unknown",
+      "seasons": null,
+      "awards": [
+        {
+          "organization": "AACTA Awards",
+          "category": "Best Narrative Comedy Series",
+          "year": 2024,
+          "year_basis": "ceremony_year",
+          "result": "nominee",
+          "source_ids": [
+            "aacta-2024"
+          ],
+          "verification_status": "primary_award_record",
+          "credited_program": "Upright"
+        }
+      ],
+      "tags": {
+        "format": "single-cam",
+        "structure": "serialized",
+        "content": null,
+        "devices": [],
+        "setting": [
+          "rural"
+        ],
+        "themes": [
+          "odd-couple",
+          "music"
+        ],
+        "audience": [],
+        "cast": [],
+        "humor": [
+          "dark"
+        ],
+        "tone": [
+          "bittersweet"
+        ]
+      },
+      "source_ids": [
+        "title-upright-2019",
+        "aacta-2024"
+      ],
+      "field_provenance": {
+        "years": [
+          "title-upright-2019"
+        ],
+        "awards": [
+          "aacta-2024"
+        ],
+        "editorial_fields": "Classification and tags are editorial interpretations. Only a qualifying award example is recorded."
+      },
+      "qualification": {
+        "status": "documented_award_recognition",
+        "is_universally_well_regarded": null,
+        "curation_reasons": [
+          "comedy-series-recognition"
+        ],
+        "evidence": [
+          {
+            "type": "award_recognition",
+            "organization": "AACTA Awards",
+            "category": "Best Narrative Comedy Series",
+            "year": 2024,
+            "year_basis": "ceremony_year",
+            "result": "nominee",
+            "source_ids": [
+              "aacta-2024"
+            ],
+            "status": "primary_award_record"
+          }
+        ],
+        "review_required": false,
+        "rule_version": "1.0"
+      },
+      "derived": {
+        "premiere_decade": "2010s",
+        "recorded_award_wins": 0,
+        "cross_checked_award_wins": 0
+      }
+    },
+    {
+      "id": "gold-diggers-2023",
+      "title": "Gold Diggers",
+      "added_on": "2026-12-20",
+      "alternate_titles": [],
+      "legacy_ids": [],
+      "external_ids": {
+        "imdb": null,
+        "tvmaze": null,
+        "thetvdb": null
+      },
+      "kind": "sitcom",
+      "medium": "live-action",
+      "country": [
+        "AU"
+      ],
+      "language": "en",
+      "years": {
+        "start": 2023,
+        "end": null
+      },
+      "status": "unknown",
+      "seasons": null,
+      "awards": [
+        {
+          "organization": "AACTA Awards",
+          "category": "Best Narrative Comedy Series",
+          "year": 2024,
+          "year_basis": "ceremony_year",
+          "result": "nominee",
+          "source_ids": [
+            "aacta-2024"
+          ],
+          "verification_status": "primary_award_record",
+          "credited_program": "Gold Diggers"
+        }
+      ],
+      "tags": {
+        "format": "single-cam",
+        "structure": "mixed",
+        "content": null,
+        "devices": [],
+        "setting": [
+          "period-historical",
+          "rural"
+        ],
+        "themes": [
+          "sibling-rivalry",
+          "marriage"
+        ],
+        "audience": [],
+        "cast": [],
+        "humor": [
+          "farce"
+        ],
+        "tone": [
+          "zany"
+        ]
+      },
+      "source_ids": [
+        "title-gold-diggers-2023",
+        "aacta-2024"
+      ],
+      "field_provenance": {
+        "years": [
+          "title-gold-diggers-2023"
+        ],
+        "awards": [
+          "aacta-2024"
+        ],
+        "editorial_fields": "Classification and tags are editorial interpretations. Only a qualifying award example is recorded."
+      },
+      "qualification": {
+        "status": "documented_award_recognition",
+        "is_universally_well_regarded": null,
+        "curation_reasons": [
+          "comedy-series-recognition"
+        ],
+        "evidence": [
+          {
+            "type": "award_recognition",
+            "organization": "AACTA Awards",
+            "category": "Best Narrative Comedy Series",
+            "year": 2024,
+            "year_basis": "ceremony_year",
+            "result": "nominee",
+            "source_ids": [
+              "aacta-2024"
+            ],
+            "status": "primary_award_record"
+          }
+        ],
+        "review_required": false,
+        "rule_version": "1.0"
+      },
+      "derived": {
+        "premiere_decade": "2020s",
+        "recorded_award_wins": 0,
+        "cross_checked_award_wins": 0
+      }
+    },
+    {
+      "id": "austin-2024",
+      "title": "Austin",
+      "added_on": "2026-12-20",
+      "alternate_titles": [],
+      "legacy_ids": [],
+      "external_ids": {
+        "imdb": null,
+        "tvmaze": null,
+        "thetvdb": null
+      },
+      "kind": "sitcom",
+      "medium": "live-action",
+      "country": [
+        "AU"
+      ],
+      "language": "en",
+      "years": {
+        "start": 2024,
+        "end": null
+      },
+      "status": "unknown",
+      "seasons": null,
+      "awards": [
+        {
+          "organization": "AACTA Awards",
+          "category": "Best Narrative Comedy Series",
+          "year": 2025,
+          "year_basis": "ceremony_year",
+          "result": "nominee",
+          "source_ids": [
+            "aacta-2025"
+          ],
+          "verification_status": "primary_award_record",
+          "credited_program": "Austin"
+        }
+      ],
+      "tags": {
+        "format": "single-cam",
+        "structure": "mixed",
+        "content": null,
+        "devices": [],
+        "setting": [
+          "home"
+        ],
+        "themes": [
+          "family",
+          "showbiz"
+        ],
+        "audience": [],
+        "cast": [],
+        "humor": [
+          "character-driven"
+        ],
+        "tone": [
+          "warm"
+        ]
+      },
+      "source_ids": [
+        "title-austin-2024",
+        "aacta-2025"
+      ],
+      "field_provenance": {
+        "years": [
+          "title-austin-2024"
+        ],
+        "awards": [
+          "aacta-2025"
+        ],
+        "editorial_fields": "Classification and tags are editorial interpretations. Only a qualifying award example is recorded."
+      },
+      "qualification": {
+        "status": "documented_award_recognition",
+        "is_universally_well_regarded": null,
+        "curation_reasons": [
+          "comedy-series-recognition"
+        ],
+        "evidence": [
+          {
+            "type": "award_recognition",
+            "organization": "AACTA Awards",
+            "category": "Best Narrative Comedy Series",
+            "year": 2025,
+            "year_basis": "ceremony_year",
+            "result": "nominee",
+            "source_ids": [
+              "aacta-2025"
+            ],
+            "status": "primary_award_record"
+          }
+        ],
+        "review_required": false,
+        "rule_version": "1.0"
+      },
+      "derived": {
+        "premiere_decade": "2020s",
+        "recorded_award_wins": 0,
+        "cross_checked_award_wins": 0
+      }
+    },
+    {
+      "id": "bump-2021",
+      "title": "Bump",
+      "added_on": "2026-12-20",
+      "alternate_titles": [],
+      "legacy_ids": [],
+      "external_ids": {
+        "imdb": null,
+        "tvmaze": null,
+        "thetvdb": null
+      },
+      "kind": "dramedy",
+      "medium": "live-action",
+      "country": [
+        "AU"
+      ],
+      "language": "en",
+      "years": {
+        "start": 2021,
+        "end": null
+      },
+      "status": "unknown",
+      "seasons": null,
+      "awards": [
+        {
+          "organization": "AACTA Awards",
+          "category": "Best Narrative Comedy Series",
+          "year": 2025,
+          "year_basis": "ceremony_year",
+          "result": "nominee",
+          "source_ids": [
+            "aacta-2025"
+          ],
+          "verification_status": "primary_award_record",
+          "credited_program": "Bump"
+        }
+      ],
+      "tags": {
+        "format": "single-cam",
+        "structure": "serialized",
+        "content": null,
+        "devices": [],
+        "setting": [
+          "school-high",
+          "home"
+        ],
+        "themes": [
+          "parenting",
+          "coming-of-age"
+        ],
+        "audience": [],
+        "cast": [],
+        "humor": [
+          "character-driven"
+        ],
+        "tone": [
+          "heartfelt"
+        ]
+      },
+      "source_ids": [
+        "title-bump-2021",
+        "aacta-2025"
+      ],
+      "field_provenance": {
+        "years": [
+          "title-bump-2021"
+        ],
+        "awards": [
+          "aacta-2025"
+        ],
+        "editorial_fields": "Classification and tags are editorial interpretations. Only a qualifying award example is recorded."
+      },
+      "qualification": {
+        "status": "documented_award_recognition",
+        "is_universally_well_regarded": null,
+        "curation_reasons": [
+          "comedy-series-recognition"
+        ],
+        "evidence": [
+          {
+            "type": "award_recognition",
+            "organization": "AACTA Awards",
+            "category": "Best Narrative Comedy Series",
+            "year": 2025,
+            "year_basis": "ceremony_year",
+            "result": "nominee",
+            "source_ids": [
+              "aacta-2025"
+            ],
+            "status": "primary_award_record"
+          }
+        ],
+        "review_required": false,
+        "rule_version": "1.0"
+      },
+      "derived": {
+        "premiere_decade": "2020s",
+        "recorded_award_wins": 0,
+        "cross_checked_award_wins": 0
+      }
+    },
+    {
+      "id": "strife-2023",
+      "title": "Strife",
+      "added_on": "2026-12-20",
+      "alternate_titles": [],
+      "legacy_ids": [],
+      "external_ids": {
+        "imdb": null,
+        "tvmaze": null,
+        "thetvdb": null
+      },
+      "kind": "dramedy",
+      "medium": "live-action",
+      "country": [
+        "AU"
+      ],
+      "language": "en",
+      "years": {
+        "start": 2023,
+        "end": null
+      },
+      "status": "unknown",
+      "seasons": null,
+      "awards": [
+        {
+          "organization": "AACTA Awards",
+          "category": "Best Narrative Comedy Series",
+          "year": 2025,
+          "year_basis": "ceremony_year",
+          "result": "nominee",
+          "source_ids": [
+            "aacta-2025"
+          ],
+          "verification_status": "primary_award_record",
+          "credited_program": "Strife"
+        }
+      ],
+      "tags": {
+        "format": "single-cam",
+        "structure": "serialized",
+        "content": null,
+        "devices": [],
+        "setting": [
+          "media",
+          "workplace"
+        ],
+        "themes": [
+          "career-woman",
+          "divorce"
+        ],
+        "audience": [],
+        "cast": [],
+        "humor": [
+          "satire"
+        ],
+        "tone": [
+          "edgy"
+        ]
+      },
+      "source_ids": [
+        "title-strife-2023",
+        "aacta-2025"
+      ],
+      "field_provenance": {
+        "years": [
+          "title-strife-2023"
+        ],
+        "awards": [
+          "aacta-2025"
+        ],
+        "editorial_fields": "Classification and tags are editorial interpretations. Only a qualifying award example is recorded."
+      },
+      "qualification": {
+        "status": "documented_award_recognition",
+        "is_universally_well_regarded": null,
+        "curation_reasons": [
+          "comedy-series-recognition"
+        ],
+        "evidence": [
+          {
+            "type": "award_recognition",
+            "organization": "AACTA Awards",
+            "category": "Best Narrative Comedy Series",
+            "year": 2025,
+            "year_basis": "ceremony_year",
+            "result": "nominee",
+            "source_ids": [
+              "aacta-2025"
+            ],
+            "status": "primary_award_record"
+          }
+        ],
+        "review_required": false,
+        "rule_version": "1.0"
+      },
+      "derived": {
+        "premiere_decade": "2020s",
+        "recorded_award_wins": 0,
+        "cross_checked_award_wins": 0
+      }
+    },
+    {
+      "id": "the-office-australia-2024",
+      "title": "The Office (Australia)",
+      "added_on": "2026-12-20",
+      "alternate_titles": [
+        "The Office (AU)"
+      ],
+      "legacy_ids": [],
+      "external_ids": {
+        "imdb": null,
+        "tvmaze": null,
+        "thetvdb": null
+      },
+      "kind": "sitcom",
+      "medium": "live-action",
+      "country": [
+        "AU"
+      ],
+      "language": "en",
+      "years": {
+        "start": 2024,
+        "end": null
+      },
+      "status": "unknown",
+      "seasons": null,
+      "awards": [
+        {
+          "organization": "AACTA Awards",
+          "category": "Best Narrative Comedy Series",
+          "year": 2025,
+          "year_basis": "ceremony_year",
+          "result": "nominee",
+          "source_ids": [
+            "aacta-2025"
+          ],
+          "verification_status": "primary_award_record",
+          "credited_program": "The Office (Australia)"
+        }
+      ],
+      "tags": {
+        "format": "single-cam",
+        "structure": "mixed",
+        "content": null,
+        "devices": [
+          "mockumentary"
+        ],
+        "setting": [
+          "office",
+          "workplace"
+        ],
+        "themes": [
+          "coworkers"
+        ],
+        "audience": [],
+        "cast": [],
+        "humor": [
+          "cringe"
+        ],
+        "tone": [
+          "zany"
+        ]
+      },
+      "source_ids": [
+        "title-the-office-australia-2024",
+        "aacta-2025"
+      ],
+      "field_provenance": {
+        "years": [
+          "title-the-office-australia-2024"
+        ],
+        "awards": [
+          "aacta-2025"
+        ],
+        "editorial_fields": "Classification and tags are editorial interpretations. Only a qualifying award example is recorded."
+      },
+      "qualification": {
+        "status": "documented_award_recognition",
+        "is_universally_well_regarded": null,
+        "curation_reasons": [
+          "comedy-series-recognition"
+        ],
+        "evidence": [
+          {
+            "type": "award_recognition",
+            "organization": "AACTA Awards",
+            "category": "Best Narrative Comedy Series",
+            "year": 2025,
+            "year_basis": "ceremony_year",
+            "result": "nominee",
+            "source_ids": [
+              "aacta-2025"
+            ],
+            "status": "primary_award_record"
+          }
+        ],
+        "review_required": false,
+        "rule_version": "1.0"
+      },
+      "derived": {
+        "premiere_decade": "2020s",
+        "recorded_award_wins": 0,
+        "cross_checked_award_wins": 0
+      }
+    },
+    {
+      "id": "ghosts-australia-2025",
+      "title": "Ghosts (Australia)",
+      "added_on": "2026-12-20",
+      "alternate_titles": [
+        "Ghosts (AU)"
+      ],
+      "legacy_ids": [],
+      "external_ids": {
+        "imdb": null,
+        "tvmaze": null,
+        "thetvdb": null
+      },
+      "kind": "sitcom",
+      "medium": "live-action",
+      "country": [
+        "AU"
+      ],
+      "language": "en",
+      "years": {
+        "start": 2025,
+        "end": null
+      },
+      "status": "unknown",
+      "seasons": null,
+      "awards": [
+        {
+          "organization": "AACTA Awards",
+          "category": "Best Narrative Comedy Series",
+          "year": 2026,
+          "year_basis": "ceremony_year",
+          "result": "nominee",
+          "source_ids": [
+            "aacta-2026"
+          ],
+          "verification_status": "primary_award_record",
+          "credited_program": "Ghosts (Australia)"
+        }
+      ],
+      "tags": {
+        "format": "single-cam",
+        "structure": "mixed",
+        "content": null,
+        "devices": [],
+        "setting": [
+          "home"
+        ],
+        "themes": [
+          "supernatural"
+        ],
+        "audience": [],
+        "cast": [],
+        "humor": [
+          "absurdist"
+        ],
+        "tone": [
+          "warm"
+        ]
+      },
+      "source_ids": [
+        "title-ghosts-australia-2025",
+        "aacta-2026"
+      ],
+      "field_provenance": {
+        "years": [
+          "title-ghosts-australia-2025"
+        ],
+        "awards": [
+          "aacta-2026"
+        ],
+        "editorial_fields": "Classification and tags are editorial interpretations. Only a qualifying award example is recorded."
+      },
+      "qualification": {
+        "status": "documented_award_recognition",
+        "is_universally_well_regarded": null,
+        "curation_reasons": [
+          "comedy-series-recognition"
+        ],
+        "evidence": [
+          {
+            "type": "award_recognition",
+            "organization": "AACTA Awards",
+            "category": "Best Narrative Comedy Series",
+            "year": 2026,
+            "year_basis": "ceremony_year",
+            "result": "nominee",
+            "source_ids": [
+              "aacta-2026"
+            ],
+            "status": "primary_award_record"
+          }
+        ],
+        "review_required": false,
+        "rule_version": "1.0"
+      },
+      "derived": {
+        "premiere_decade": "2020s",
+        "recorded_award_wins": 0,
+        "cross_checked_award_wins": 0
+      }
+    },
+    {
+      "id": "mother-and-son-2023",
+      "title": "Mother and Son (2023)",
+      "added_on": "2026-12-20",
+      "alternate_titles": [],
+      "legacy_ids": [],
+      "external_ids": {
+        "imdb": null,
+        "tvmaze": null,
+        "thetvdb": null
+      },
+      "kind": "sitcom",
+      "medium": "live-action",
+      "country": [
+        "AU"
+      ],
+      "language": "en",
+      "years": {
+        "start": 2023,
+        "end": null
+      },
+      "status": "unknown",
+      "seasons": null,
+      "awards": [
+        {
+          "organization": "AACTA Awards",
+          "category": "Best Narrative Comedy Series",
+          "year": 2026,
+          "year_basis": "ceremony_year",
+          "result": "nominee",
+          "source_ids": [
+            "aacta-2026"
+          ],
+          "verification_status": "primary_award_record",
+          "credited_program": "Mother and Son (2023)"
+        }
+      ],
+      "tags": {
+        "format": "single-cam",
+        "structure": "mixed",
+        "content": null,
+        "devices": [],
+        "setting": [
+          "home"
+        ],
+        "themes": [
+          "aging",
+          "family"
+        ],
+        "audience": [],
+        "cast": [],
+        "humor": [
+          "character-driven"
+        ],
+        "tone": [
+          "warm"
+        ]
+      },
+      "source_ids": [
+        "title-mother-and-son-2023",
+        "aacta-2026"
+      ],
+      "field_provenance": {
+        "years": [
+          "title-mother-and-son-2023"
+        ],
+        "awards": [
+          "aacta-2026"
+        ],
+        "editorial_fields": "Classification and tags are editorial interpretations. Only a qualifying award example is recorded."
+      },
+      "qualification": {
+        "status": "documented_award_recognition",
+        "is_universally_well_regarded": null,
+        "curation_reasons": [
+          "comedy-series-recognition"
+        ],
+        "evidence": [
+          {
+            "type": "award_recognition",
+            "organization": "AACTA Awards",
+            "category": "Best Narrative Comedy Series",
+            "year": 2026,
+            "year_basis": "ceremony_year",
+            "result": "nominee",
+            "source_ids": [
+              "aacta-2026"
+            ],
+            "status": "primary_award_record"
+          }
+        ],
+        "review_required": false,
+        "rule_version": "1.0"
+      },
+      "derived": {
+        "premiere_decade": "2020s",
+        "recorded_award_wins": 0,
+        "cross_checked_award_wins": 0
+      }
+    },
+    {
+      "id": "top-end-bub-2025",
+      "title": "Top End Bub",
+      "added_on": "2026-12-20",
+      "alternate_titles": [],
+      "legacy_ids": [],
+      "external_ids": {
+        "imdb": null,
+        "tvmaze": null,
+        "thetvdb": null
+      },
+      "kind": "sitcom",
+      "medium": "live-action",
+      "country": [
+        "AU"
+      ],
+      "language": "en",
+      "years": {
+        "start": 2025,
+        "end": null
+      },
+      "status": "unknown",
+      "seasons": null,
+      "awards": [
+        {
+          "organization": "AACTA Awards",
+          "category": "Best Narrative Comedy Series",
+          "year": 2026,
+          "year_basis": "ceremony_year",
+          "result": "nominee",
+          "source_ids": [
+            "aacta-2026"
+          ],
+          "verification_status": "primary_award_record",
+          "credited_program": "Top End Bub"
+        }
+      ],
+      "tags": {
+        "format": "single-cam",
+        "structure": "mixed",
+        "content": null,
+        "devices": [],
+        "setting": [
+          "home"
+        ],
+        "themes": [
+          "family",
+          "parenting"
+        ],
+        "audience": [],
+        "cast": [],
+        "humor": [
+          "character-driven"
+        ],
+        "tone": [
+          "heartfelt"
+        ]
+      },
+      "source_ids": [
+        "title-top-end-bub-2025",
+        "aacta-2026"
+      ],
+      "field_provenance": {
+        "years": [
+          "title-top-end-bub-2025"
+        ],
+        "awards": [
+          "aacta-2026"
+        ],
+        "editorial_fields": "Classification and tags are editorial interpretations. Only a qualifying award example is recorded."
+      },
+      "qualification": {
+        "status": "documented_award_recognition",
+        "is_universally_well_regarded": null,
+        "curation_reasons": [
+          "comedy-series-recognition"
+        ],
+        "evidence": [
+          {
+            "type": "award_recognition",
+            "organization": "AACTA Awards",
+            "category": "Best Narrative Comedy Series",
+            "year": 2026,
+            "year_basis": "ceremony_year",
+            "result": "nominee",
+            "source_ids": [
+              "aacta-2026"
+            ],
+            "status": "primary_award_record"
+          }
+        ],
+        "review_required": false,
+        "rule_version": "1.0"
+      },
+      "derived": {
+        "premiere_decade": "2020s",
+        "recorded_award_wins": 0,
+        "cross_checked_award_wins": 0
+      }
+    },
+    {
+      "id": "rosehaven-2016",
+      "title": "Rosehaven",
+      "added_on": "2026-12-20",
+      "alternate_titles": [],
+      "legacy_ids": [],
+      "external_ids": {
+        "imdb": null,
+        "tvmaze": null,
+        "thetvdb": null
+      },
+      "kind": "sitcom",
+      "medium": "live-action",
+      "country": [
+        "AU"
+      ],
+      "language": "en",
+      "years": {
+        "start": 2016,
+        "end": null
+      },
+      "status": "unknown",
+      "seasons": null,
+      "awards": [
+        {
+          "organization": "AACTA Awards",
+          "category": "Best Narrative Comedy Series",
+          "year": 2021,
+          "year_basis": "ceremony_year",
+          "result": "nominee",
+          "source_ids": [
+            "aacta-comedy-history"
+          ],
+          "verification_status": "cross_checked_secondary_reference",
+          "credited_program": "Rosehaven"
+        }
+      ],
+      "tags": {
+        "format": "single-cam",
+        "structure": "mixed",
+        "content": null,
+        "devices": [],
+        "setting": [
+          "small-town",
+          "workplace"
+        ],
+        "themes": [
+          "coworkers",
+          "community"
+        ],
+        "audience": [],
+        "cast": [],
+        "humor": [
+          "deadpan"
+        ],
+        "tone": [
+          "warm"
+        ]
+      },
+      "source_ids": [
+        "title-rosehaven-2016",
+        "aacta-comedy-history"
+      ],
+      "field_provenance": {
+        "years": [
+          "title-rosehaven-2016"
+        ],
+        "awards": [
+          "aacta-comedy-history"
+        ],
+        "editorial_fields": "Classification and tags are editorial interpretations. Only a qualifying award example is recorded."
+      },
+      "qualification": {
+        "status": "documented_award_recognition",
+        "is_universally_well_regarded": null,
+        "curation_reasons": [
+          "comedy-series-recognition"
+        ],
+        "evidence": [
+          {
+            "type": "award_recognition",
+            "organization": "AACTA Awards",
+            "category": "Best Narrative Comedy Series",
+            "year": 2021,
+            "year_basis": "ceremony_year",
+            "result": "nominee",
+            "source_ids": [
+              "aacta-comedy-history"
+            ],
+            "status": "cross_checked_secondary_reference"
+          }
+        ],
+        "review_required": false,
+        "rule_version": "1.0"
+      },
+      "derived": {
+        "premiere_decade": "2010s",
+        "recorded_award_wins": 0,
+        "cross_checked_award_wins": 0
+      }
+    },
+    {
+      "id": "aftertaste-2021",
+      "title": "Aftertaste",
+      "added_on": "2026-12-20",
+      "alternate_titles": [],
+      "legacy_ids": [],
+      "external_ids": {
+        "imdb": null,
+        "tvmaze": null,
+        "thetvdb": null
+      },
+      "kind": "dramedy",
+      "medium": "live-action",
+      "country": [
+        "AU"
+      ],
+      "language": "en",
+      "years": {
+        "start": 2021,
+        "end": null
+      },
+      "status": "unknown",
+      "seasons": null,
+      "awards": [
+        {
+          "organization": "AACTA Awards",
+          "category": "Best Narrative Comedy Series",
+          "year": 2021,
+          "year_basis": "ceremony_year",
+          "result": "nominee",
+          "source_ids": [
+            "aacta-comedy-history"
+          ],
+          "verification_status": "cross_checked_secondary_reference",
+          "credited_program": "Aftertaste"
+        }
+      ],
+      "tags": {
+        "format": "single-cam",
+        "structure": "serialized",
+        "content": null,
+        "devices": [],
+        "setting": [
+          "bar-restaurant"
+        ],
+        "themes": [
+          "family",
+          "working-class"
+        ],
+        "audience": [],
+        "cast": [],
+        "humor": [
+          "dark"
+        ],
+        "tone": [
+          "edgy"
+        ]
+      },
+      "source_ids": [
+        "title-aftertaste-2021",
+        "aacta-comedy-history"
+      ],
+      "field_provenance": {
+        "years": [
+          "title-aftertaste-2021"
+        ],
+        "awards": [
+          "aacta-comedy-history"
+        ],
+        "editorial_fields": "Classification and tags are editorial interpretations. Only a qualifying award example is recorded."
+      },
+      "qualification": {
+        "status": "documented_award_recognition",
+        "is_universally_well_regarded": null,
+        "curation_reasons": [
+          "comedy-series-recognition"
+        ],
+        "evidence": [
+          {
+            "type": "award_recognition",
+            "organization": "AACTA Awards",
+            "category": "Best Narrative Comedy Series",
+            "year": 2021,
+            "year_basis": "ceremony_year",
+            "result": "nominee",
+            "source_ids": [
+              "aacta-comedy-history"
+            ],
+            "status": "cross_checked_secondary_reference"
+          }
+        ],
+        "review_required": false,
+        "rule_version": "1.0"
+      },
+      "derived": {
+        "premiere_decade": "2020s",
+        "recorded_award_wins": 0,
+        "cross_checked_award_wins": 0
+      }
+    },
+    {
+      "id": "frayed-2019",
+      "title": "Frayed",
+      "added_on": "2026-12-20",
+      "alternate_titles": [],
+      "legacy_ids": [],
+      "external_ids": {
+        "imdb": null,
+        "tvmaze": null,
+        "thetvdb": null
+      },
+      "kind": "dramedy",
+      "medium": "live-action",
+      "country": [
+        "AU",
+        "GB"
+      ],
+      "language": "en",
+      "years": {
+        "start": 2019,
+        "end": null
+      },
+      "status": "unknown",
+      "seasons": null,
+      "awards": [
+        {
+          "organization": "AACTA Awards",
+          "category": "Best Narrative Comedy Series",
+          "year": 2021,
+          "year_basis": "ceremony_year",
+          "result": "nominee",
+          "source_ids": [
+            "aacta-comedy-history"
+          ],
+          "verification_status": "cross_checked_secondary_reference",
+          "credited_program": "Frayed"
+        }
+      ],
+      "tags": {
+        "format": "single-cam",
+        "structure": "serialized",
+        "content": null,
+        "devices": [],
+        "setting": [
+          "home",
+          "period-80s"
+        ],
+        "themes": [
+          "family",
+          "wealth-class-clash"
+        ],
+        "audience": [],
+        "cast": [],
+        "humor": [
+          "dark"
+        ],
+        "tone": [
+          "bittersweet"
+        ]
+      },
+      "source_ids": [
+        "title-frayed-2019",
+        "aacta-comedy-history"
+      ],
+      "field_provenance": {
+        "years": [
+          "title-frayed-2019"
+        ],
+        "awards": [
+          "aacta-comedy-history"
+        ],
+        "editorial_fields": "Classification and tags are editorial interpretations. Only a qualifying award example is recorded."
+      },
+      "qualification": {
+        "status": "documented_award_recognition",
+        "is_universally_well_regarded": null,
+        "curation_reasons": [
+          "comedy-series-recognition"
+        ],
+        "evidence": [
+          {
+            "type": "award_recognition",
+            "organization": "AACTA Awards",
+            "category": "Best Narrative Comedy Series",
+            "year": 2021,
+            "year_basis": "ceremony_year",
+            "result": "nominee",
+            "source_ids": [
+              "aacta-comedy-history"
+            ],
+            "status": "cross_checked_secondary_reference"
+          }
+        ],
+        "review_required": false,
+        "rule_version": "1.0"
+      },
+      "derived": {
+        "premiere_decade": "2010s",
+        "recorded_award_wins": 0,
+        "cross_checked_award_wins": 0
+      }
+    },
+    {
+      "id": "preppers-2021",
+      "title": "Preppers",
+      "added_on": "2026-12-20",
+      "alternate_titles": [],
+      "legacy_ids": [],
+      "external_ids": {
+        "imdb": null,
+        "tvmaze": null,
+        "thetvdb": null
+      },
+      "kind": "sitcom",
+      "medium": "live-action",
+      "country": [
+        "AU"
+      ],
+      "language": "en",
+      "years": {
+        "start": 2021,
+        "end": null
+      },
+      "status": "unknown",
+      "seasons": null,
+      "awards": [
+        {
+          "organization": "AACTA Awards",
+          "category": "Best Narrative Comedy Series",
+          "year": 2021,
+          "year_basis": "ceremony_year",
+          "result": "nominee",
+          "source_ids": [
+            "aacta-comedy-history"
+          ],
+          "verification_status": "cross_checked_secondary_reference",
+          "credited_program": "Preppers"
+        }
+      ],
+      "tags": {
+        "format": "single-cam",
+        "structure": "mixed",
+        "content": null,
+        "devices": [],
+        "setting": [
+          "rural"
+        ],
+        "themes": [
+          "community",
+          "race-culture"
+        ],
+        "audience": [],
+        "cast": [],
+        "humor": [
+          "satire"
+        ],
+        "tone": [
+          "edgy"
+        ]
+      },
+      "source_ids": [
+        "title-preppers-2021",
+        "aacta-comedy-history"
+      ],
+      "field_provenance": {
+        "years": [
+          "title-preppers-2021"
+        ],
+        "awards": [
+          "aacta-comedy-history"
+        ],
+        "editorial_fields": "Classification and tags are editorial interpretations. Only a qualifying award example is recorded."
+      },
+      "qualification": {
+        "status": "documented_award_recognition",
+        "is_universally_well_regarded": null,
+        "curation_reasons": [
+          "comedy-series-recognition"
+        ],
+        "evidence": [
+          {
+            "type": "award_recognition",
+            "organization": "AACTA Awards",
+            "category": "Best Narrative Comedy Series",
+            "year": 2021,
+            "year_basis": "ceremony_year",
+            "result": "nominee",
+            "source_ids": [
+              "aacta-comedy-history"
+            ],
+            "status": "cross_checked_secondary_reference"
+          }
+        ],
+        "review_required": false,
+        "rule_version": "1.0"
+      },
+      "derived": {
+        "premiere_decade": "2020s",
+        "recorded_award_wins": 0,
+        "cross_checked_award_wins": 0
+      }
+    },
+    {
+      "id": "the-letdown-2017",
+      "title": "The Letdown",
+      "added_on": "2026-12-20",
+      "alternate_titles": [],
+      "legacy_ids": [],
+      "external_ids": {
+        "imdb": null,
+        "tvmaze": null,
+        "thetvdb": null
+      },
+      "kind": "dramedy",
+      "medium": "live-action",
+      "country": [
+        "AU"
+      ],
+      "language": "en",
+      "years": {
+        "start": 2017,
+        "end": null
+      },
+      "status": "unknown",
+      "seasons": null,
+      "awards": [
+        {
+          "organization": "AACTA Awards",
+          "category": "Comedy series / program",
+          "year": 2019,
+          "year_basis": "ceremony_year",
+          "result": "winner",
+          "source_ids": [
+            "aacta-comedy-history"
+          ],
+          "verification_status": "cross_checked_secondary_reference",
+          "credited_program": "The Letdown"
+        }
+      ],
+      "tags": {
+        "format": "single-cam",
+        "structure": "serialized",
+        "content": null,
+        "devices": [],
+        "setting": [
+          "home"
+        ],
+        "themes": [
+          "parenting",
+          "family"
+        ],
+        "audience": [],
+        "cast": [],
+        "humor": [
+          "observational"
+        ],
+        "tone": [
+          "bittersweet"
+        ]
+      },
+      "source_ids": [
+        "title-the-letdown-2017",
+        "aacta-comedy-history"
+      ],
+      "field_provenance": {
+        "years": [
+          "title-the-letdown-2017"
+        ],
+        "awards": [
+          "aacta-comedy-history"
+        ],
+        "editorial_fields": "Classification and tags are editorial interpretations. Only a qualifying award example is recorded."
+      },
+      "qualification": {
+        "status": "documented_award_recognition",
+        "is_universally_well_regarded": null,
+        "curation_reasons": [
+          "comedy-series-recognition"
+        ],
+        "evidence": [
+          {
+            "type": "award_recognition",
+            "organization": "AACTA Awards",
+            "category": "Comedy series / program",
+            "year": 2019,
+            "year_basis": "ceremony_year",
+            "result": "winner",
+            "source_ids": [
+              "aacta-comedy-history"
+            ],
+            "status": "cross_checked_secondary_reference"
+          }
+        ],
+        "review_required": false,
+        "rule_version": "1.0"
+      },
+      "derived": {
+        "premiere_decade": "2010s",
+        "recorded_award_wins": 1,
+        "cross_checked_award_wins": 1
+      }
+    },
+    {
+      "id": "no-activity-australia-2015",
+      "title": "No Activity (Australia)",
+      "added_on": "2026-12-20",
+      "alternate_titles": [],
+      "legacy_ids": [],
+      "external_ids": {
+        "imdb": null,
+        "tvmaze": null,
+        "thetvdb": null
+      },
+      "kind": "sitcom",
+      "medium": "live-action",
+      "country": [
+        "AU"
+      ],
+      "language": "en",
+      "years": {
+        "start": 2015,
+        "end": null
+      },
+      "status": "unknown",
+      "seasons": null,
+      "awards": [
+        {
+          "organization": "AACTA Awards",
+          "category": "Comedy series / program",
+          "year": 2017,
+          "year_basis": "ceremony_year",
+          "result": "nominee",
+          "source_ids": [
+            "aacta-comedy-history"
+          ],
+          "verification_status": "cross_checked_secondary_reference",
+          "credited_program": "No Activity (Australia)"
+        }
+      ],
+      "tags": {
+        "format": "single-cam",
+        "structure": "mixed",
+        "content": null,
+        "devices": [],
+        "setting": [
+          "police-legal"
+        ],
+        "themes": [
+          "crime",
+          "coworkers"
+        ],
+        "audience": [],
+        "cast": [],
+        "humor": [
+          "deadpan"
+        ],
+        "tone": [
+          "edgy"
+        ]
+      },
+      "source_ids": [
+        "title-no-activity-australia-2015",
+        "aacta-comedy-history"
+      ],
+      "field_provenance": {
+        "years": [
+          "title-no-activity-australia-2015"
+        ],
+        "awards": [
+          "aacta-comedy-history"
+        ],
+        "editorial_fields": "Classification and tags are editorial interpretations. Only a qualifying award example is recorded."
+      },
+      "qualification": {
+        "status": "documented_award_recognition",
+        "is_universally_well_regarded": null,
+        "curation_reasons": [
+          "comedy-series-recognition"
+        ],
+        "evidence": [
+          {
+            "type": "award_recognition",
+            "organization": "AACTA Awards",
+            "category": "Comedy series / program",
+            "year": 2017,
+            "year_basis": "ceremony_year",
+            "result": "nominee",
+            "source_ids": [
+              "aacta-comedy-history"
+            ],
+            "status": "cross_checked_secondary_reference"
+          }
+        ],
+        "review_required": false,
+        "rule_version": "1.0"
+      },
+      "derived": {
+        "premiere_decade": "2010s",
+        "recorded_award_wins": 0,
+        "cross_checked_award_wins": 0
+      }
+    },
+    {
+      "id": "the-other-guy-2017",
+      "title": "The Other Guy",
+      "added_on": "2026-12-20",
+      "alternate_titles": [],
+      "legacy_ids": [],
+      "external_ids": {
+        "imdb": null,
+        "tvmaze": null,
+        "thetvdb": null
+      },
+      "kind": "dramedy",
+      "medium": "live-action",
+      "country": [
+        "AU"
+      ],
+      "language": "en",
+      "years": {
+        "start": 2017,
+        "end": null
+      },
+      "status": "unknown",
+      "seasons": null,
+      "awards": [
+        {
+          "organization": "AACTA Awards",
+          "category": "Comedy series / program",
+          "year": 2020,
+          "year_basis": "ceremony_year",
+          "result": "nominee",
+          "source_ids": [
+            "aacta-comedy-history"
+          ],
+          "verification_status": "cross_checked_secondary_reference",
+          "credited_program": "The Other Guy"
+        }
+      ],
+      "tags": {
+        "format": "single-cam",
+        "structure": "serialized",
+        "content": null,
+        "devices": [],
+        "setting": [
+          "media"
+        ],
+        "themes": [
+          "dating"
+        ],
+        "audience": [],
+        "cast": [],
+        "humor": [
+          "character-driven"
+        ],
+        "tone": [
+          "bittersweet"
+        ]
+      },
+      "source_ids": [
+        "title-the-other-guy-2017",
+        "aacta-comedy-history"
+      ],
+      "field_provenance": {
+        "years": [
+          "title-the-other-guy-2017"
+        ],
+        "awards": [
+          "aacta-comedy-history"
+        ],
+        "editorial_fields": "Classification and tags are editorial interpretations. Only a qualifying award example is recorded."
+      },
+      "qualification": {
+        "status": "documented_award_recognition",
+        "is_universally_well_regarded": null,
+        "curation_reasons": [
+          "comedy-series-recognition"
+        ],
+        "evidence": [
+          {
+            "type": "award_recognition",
+            "organization": "AACTA Awards",
+            "category": "Comedy series / program",
+            "year": 2020,
+            "year_basis": "ceremony_year",
+            "result": "nominee",
+            "source_ids": [
+              "aacta-comedy-history"
+            ],
+            "status": "cross_checked_secondary_reference"
+          }
+        ],
+        "review_required": false,
+        "rule_version": "1.0"
+      },
+      "derived": {
+        "premiere_decade": "2010s",
+        "recorded_award_wins": 0,
+        "cross_checked_award_wins": 0
+      }
+    },
+    {
+      "id": "five-bedrooms-2019",
+      "title": "Five Bedrooms",
+      "added_on": "2026-12-20",
+      "alternate_titles": [],
+      "legacy_ids": [],
+      "external_ids": {
+        "imdb": null,
+        "tvmaze": null,
+        "thetvdb": null
+      },
+      "kind": "dramedy",
+      "medium": "live-action",
+      "country": [
+        "AU"
+      ],
+      "language": "en",
+      "years": {
+        "start": 2019,
+        "end": null
+      },
+      "status": "unknown",
+      "seasons": null,
+      "awards": [
+        {
+          "organization": "AACTA Awards",
+          "category": "Comedy series / program",
+          "year": 2022,
+          "year_basis": "ceremony_year",
+          "result": "nominee",
+          "source_ids": [
+            "aacta-comedy-history"
+          ],
+          "verification_status": "cross_checked_secondary_reference",
+          "credited_program": "Five Bedrooms"
+        }
+      ],
+      "tags": {
+        "format": "single-cam",
+        "structure": "serialized",
+        "content": null,
+        "devices": [],
+        "setting": [
+          "home"
+        ],
+        "themes": [
+          "roommates"
+        ],
+        "audience": [],
+        "cast": [],
+        "humor": [
+          "character-driven"
+        ],
+        "tone": [
+          "heartfelt"
+        ]
+      },
+      "source_ids": [
+        "title-five-bedrooms-2019",
+        "aacta-comedy-history"
+      ],
+      "field_provenance": {
+        "years": [
+          "title-five-bedrooms-2019"
+        ],
+        "awards": [
+          "aacta-comedy-history"
+        ],
+        "editorial_fields": "Classification and tags are editorial interpretations. Only a qualifying award example is recorded."
+      },
+      "qualification": {
+        "status": "documented_award_recognition",
+        "is_universally_well_regarded": null,
+        "curation_reasons": [
+          "comedy-series-recognition"
+        ],
+        "evidence": [
+          {
+            "type": "award_recognition",
+            "organization": "AACTA Awards",
+            "category": "Comedy series / program",
+            "year": 2022,
+            "year_basis": "ceremony_year",
+            "result": "nominee",
+            "source_ids": [
+              "aacta-comedy-history"
+            ],
+            "status": "cross_checked_secondary_reference"
+          }
+        ],
+        "review_required": false,
+        "rule_version": "1.0"
+      },
+      "derived": {
+        "premiere_decade": "2010s",
+        "recorded_award_wins": 0,
+        "cross_checked_award_wins": 0
+      }
+    },
+    {
+      "id": "summer-love-2022",
+      "title": "Summer Love",
+      "added_on": "2026-12-20",
+      "alternate_titles": [],
+      "legacy_ids": [],
+      "external_ids": {
+        "imdb": null,
+        "tvmaze": null,
+        "thetvdb": null
+      },
+      "kind": "dramedy",
+      "medium": "live-action",
+      "country": [
+        "AU"
+      ],
+      "language": "en",
+      "years": {
+        "start": 2022,
+        "end": null
+      },
+      "status": "unknown",
+      "seasons": null,
+      "awards": [
+        {
+          "organization": "AACTA Awards",
+          "category": "Comedy series / program",
+          "year": 2022,
+          "year_basis": "ceremony_year",
+          "result": "nominee",
+          "source_ids": [
+            "aacta-comedy-history"
+          ],
+          "verification_status": "cross_checked_secondary_reference",
+          "credited_program": "Summer Love"
+        }
+      ],
+      "tags": {
+        "format": "single-cam",
+        "structure": "mixed",
+        "content": null,
+        "devices": [],
+        "setting": [
+          "home"
+        ],
+        "themes": [
+          "dating",
+          "marriage"
+        ],
+        "audience": [],
+        "cast": [],
+        "humor": [
+          "character-driven"
+        ],
+        "tone": [
+          "bittersweet"
+        ]
+      },
+      "source_ids": [
+        "title-summer-love-2022",
+        "aacta-comedy-history"
+      ],
+      "field_provenance": {
+        "years": [
+          "title-summer-love-2022"
+        ],
+        "awards": [
+          "aacta-comedy-history"
+        ],
+        "editorial_fields": "Classification and tags are editorial interpretations. Only a qualifying award example is recorded."
+      },
+      "qualification": {
+        "status": "documented_award_recognition",
+        "is_universally_well_regarded": null,
+        "curation_reasons": [
+          "comedy-series-recognition"
+        ],
+        "evidence": [
+          {
+            "type": "award_recognition",
+            "organization": "AACTA Awards",
+            "category": "Comedy series / program",
+            "year": 2022,
+            "year_basis": "ceremony_year",
+            "result": "nominee",
+            "source_ids": [
+              "aacta-comedy-history"
+            ],
+            "status": "cross_checked_secondary_reference"
+          }
+        ],
+        "review_required": false,
+        "rule_version": "1.0"
+      },
+      "derived": {
+        "premiere_decade": "2020s",
+        "recorded_award_wins": 0,
+        "cross_checked_award_wins": 0
+      }
+    },
+    {
+      "id": "trailer-park-boys-2001",
+      "title": "Trailer Park Boys",
+      "added_on": "2026-12-20",
+      "alternate_titles": [],
+      "legacy_ids": [],
+      "external_ids": {
+        "imdb": null,
+        "tvmaze": null,
+        "thetvdb": null
+      },
+      "kind": "sitcom",
+      "medium": "live-action",
+      "country": [
+        "CA"
+      ],
+      "language": "en",
+      "years": {
+        "start": 2001,
+        "end": null
+      },
+      "status": "unknown",
+      "seasons": null,
+      "awards": [
+        {
+          "organization": "Gemini Awards",
+          "category": "Best Comedy Series",
+          "year": 2004,
+          "year_basis": "ceremony_year",
+          "result": "winner",
+          "source_ids": [
+            "canadian-comedy-awards"
+          ],
+          "verification_status": "cross_checked_secondary_reference",
+          "credited_program": "Trailer Park Boys"
+        }
+      ],
+      "tags": {
+        "format": "single-cam",
+        "structure": "mixed",
+        "content": null,
+        "devices": [
+          "mockumentary"
+        ],
+        "setting": [
+          "small-town"
+        ],
+        "themes": [
+          "crime",
+          "working-class"
+        ],
+        "audience": [],
+        "cast": [],
+        "humor": [
+          "absurdist"
+        ],
+        "tone": [
+          "edgy"
+        ]
+      },
+      "source_ids": [
+        "title-trailer-park-boys-2001",
+        "canadian-comedy-awards"
+      ],
+      "field_provenance": {
+        "years": [
+          "title-trailer-park-boys-2001"
+        ],
+        "awards": [
+          "canadian-comedy-awards"
+        ],
+        "editorial_fields": "Classification and tags are editorial interpretations. Only a qualifying award example is recorded."
+      },
+      "qualification": {
+        "status": "documented_award_recognition",
+        "is_universally_well_regarded": null,
+        "curation_reasons": [
+          "comedy-series-recognition"
+        ],
+        "evidence": [
+          {
+            "type": "award_recognition",
+            "organization": "Gemini Awards",
+            "category": "Best Comedy Series",
+            "year": 2004,
+            "year_basis": "ceremony_year",
+            "result": "winner",
+            "source_ids": [
+              "canadian-comedy-awards"
+            ],
+            "status": "cross_checked_secondary_reference"
+          }
+        ],
+        "review_required": false,
+        "rule_version": "1.0"
+      },
+      "derived": {
+        "premiere_decade": "2000s",
+        "recorded_award_wins": 1,
+        "cross_checked_award_wins": 1
+      }
+    },
+    {
+      "id": "little-mosque-on-the-prairie-2007",
+      "title": "Little Mosque on the Prairie",
+      "added_on": "2026-12-20",
+      "alternate_titles": [],
+      "legacy_ids": [],
+      "external_ids": {
+        "imdb": null,
+        "tvmaze": null,
+        "thetvdb": null
+      },
+      "kind": "sitcom",
+      "medium": "live-action",
+      "country": [
+        "CA"
+      ],
+      "language": "en",
+      "years": {
+        "start": 2007,
+        "end": null
+      },
+      "status": "unknown",
+      "seasons": null,
+      "awards": [
+        {
+          "organization": "Gemini Awards",
+          "category": "Best Comedy Series",
+          "year": 2010,
+          "year_basis": "ceremony_year",
+          "result": "nominee",
+          "source_ids": [
+            "canadian-comedy-awards"
+          ],
+          "verification_status": "cross_checked_secondary_reference",
+          "credited_program": "Little Mosque on the Prairie"
+        }
+      ],
+      "tags": {
+        "format": "single-cam",
+        "structure": "mixed",
+        "content": null,
+        "devices": [],
+        "setting": [
+          "small-town"
+        ],
+        "themes": [
+          "religion",
+          "community"
+        ],
+        "audience": [],
+        "cast": [],
+        "humor": [
+          "character-driven"
+        ],
+        "tone": [
+          "warm"
+        ]
+      },
+      "source_ids": [
+        "title-little-mosque-on-the-prairie-2007",
+        "canadian-comedy-awards"
+      ],
+      "field_provenance": {
+        "years": [
+          "title-little-mosque-on-the-prairie-2007"
+        ],
+        "awards": [
+          "canadian-comedy-awards"
+        ],
+        "editorial_fields": "Classification and tags are editorial interpretations. Only a qualifying award example is recorded."
+      },
+      "qualification": {
+        "status": "documented_award_recognition",
+        "is_universally_well_regarded": null,
+        "curation_reasons": [
+          "comedy-series-recognition"
+        ],
+        "evidence": [
+          {
+            "type": "award_recognition",
+            "organization": "Gemini Awards",
+            "category": "Best Comedy Series",
+            "year": 2010,
+            "year_basis": "ceremony_year",
+            "result": "nominee",
+            "source_ids": [
+              "canadian-comedy-awards"
+            ],
+            "status": "cross_checked_secondary_reference"
+          }
+        ],
+        "review_required": false,
+        "rule_version": "1.0"
+      },
+      "derived": {
+        "premiere_decade": "2000s",
+        "recorded_award_wins": 0,
+        "cross_checked_award_wins": 0
+      }
+    },
+    {
+      "id": "mr-d-2012",
+      "title": "Mr. D",
+      "added_on": "2026-12-20",
+      "alternate_titles": [
+        "Mr D"
+      ],
+      "legacy_ids": [],
+      "external_ids": {
+        "imdb": null,
+        "tvmaze": null,
+        "thetvdb": null
+      },
+      "kind": "sitcom",
+      "medium": "live-action",
+      "country": [
+        "CA"
+      ],
+      "language": "en",
+      "years": {
+        "start": 2012,
+        "end": null
+      },
+      "status": "unknown",
+      "seasons": null,
+      "awards": [
+        {
+          "organization": "Canadian Screen Awards",
+          "category": "Best Comedy Series",
+          "year": 2019,
+          "year_basis": "ceremony_year",
+          "result": "nominee",
+          "source_ids": [
+            "canadian-comedy-awards"
+          ],
+          "verification_status": "cross_checked_secondary_reference",
+          "credited_program": "Mr. D"
+        }
+      ],
+      "tags": {
+        "format": "single-cam",
+        "structure": "mixed",
+        "content": null,
+        "devices": [],
+        "setting": [
+          "school-high",
+          "workplace"
+        ],
+        "themes": [
+          "coworkers",
+          "teacher-mentor"
+        ],
+        "audience": [],
+        "cast": [],
+        "humor": [
+          "cringe"
+        ],
+        "tone": [
+          "zany"
+        ]
+      },
+      "source_ids": [
+        "title-mr-d-2012",
+        "canadian-comedy-awards"
+      ],
+      "field_provenance": {
+        "years": [
+          "title-mr-d-2012"
+        ],
+        "awards": [
+          "canadian-comedy-awards"
+        ],
+        "editorial_fields": "Classification and tags are editorial interpretations. Only a qualifying award example is recorded."
+      },
+      "qualification": {
+        "status": "documented_award_recognition",
+        "is_universally_well_regarded": null,
+        "curation_reasons": [
+          "comedy-series-recognition"
+        ],
+        "evidence": [
+          {
+            "type": "award_recognition",
+            "organization": "Canadian Screen Awards",
+            "category": "Best Comedy Series",
+            "year": 2019,
+            "year_basis": "ceremony_year",
+            "result": "nominee",
+            "source_ids": [
+              "canadian-comedy-awards"
+            ],
+            "status": "cross_checked_secondary_reference"
+          }
+        ],
+        "review_required": false,
+        "rule_version": "1.0"
+      },
+      "derived": {
+        "premiere_decade": "2010s",
+        "recorded_award_wins": 0,
+        "cross_checked_award_wins": 0
+      }
+    },
+    {
+      "id": "less-than-kind-2008",
+      "title": "Less Than Kind",
+      "added_on": "2026-12-20",
+      "alternate_titles": [],
+      "legacy_ids": [],
+      "external_ids": {
+        "imdb": null,
+        "tvmaze": null,
+        "thetvdb": null
+      },
+      "kind": "dramedy",
+      "medium": "live-action",
+      "country": [
+        "CA"
+      ],
+      "language": "en",
+      "years": {
+        "start": 2008,
+        "end": null
+      },
+      "status": "unknown",
+      "seasons": null,
+      "awards": [
+        {
+          "organization": "Gemini Awards",
+          "category": "Best Comedy Series",
+          "year": 2010,
+          "year_basis": "ceremony_year",
+          "result": "winner",
+          "source_ids": [
+            "canadian-comedy-awards"
+          ],
+          "verification_status": "cross_checked_secondary_reference",
+          "credited_program": "Less Than Kind"
+        }
+      ],
+      "tags": {
+        "format": "single-cam",
+        "structure": "serialized",
+        "content": null,
+        "devices": [],
+        "setting": [
+          "home"
+        ],
+        "themes": [
+          "family",
+          "coming-of-age"
+        ],
+        "audience": [],
+        "cast": [],
+        "humor": [
+          "dark"
+        ],
+        "tone": [
+          "bittersweet"
+        ]
+      },
+      "source_ids": [
+        "title-less-than-kind-2008",
+        "canadian-comedy-awards"
+      ],
+      "field_provenance": {
+        "years": [
+          "title-less-than-kind-2008"
+        ],
+        "awards": [
+          "canadian-comedy-awards"
+        ],
+        "editorial_fields": "Classification and tags are editorial interpretations. Only a qualifying award example is recorded."
+      },
+      "qualification": {
+        "status": "documented_award_recognition",
+        "is_universally_well_regarded": null,
+        "curation_reasons": [
+          "comedy-series-recognition"
+        ],
+        "evidence": [
+          {
+            "type": "award_recognition",
+            "organization": "Gemini Awards",
+            "category": "Best Comedy Series",
+            "year": 2010,
+            "year_basis": "ceremony_year",
+            "result": "winner",
+            "source_ids": [
+              "canadian-comedy-awards"
+            ],
+            "status": "cross_checked_secondary_reference"
+          }
+        ],
+        "review_required": false,
+        "rule_version": "1.0"
+      },
+      "derived": {
+        "premiere_decade": "2000s",
+        "recorded_award_wins": 1,
+        "cross_checked_award_wins": 1
+      }
+    },
+    {
+      "id": "call-me-fitz-2010",
+      "title": "Call Me Fitz",
+      "added_on": "2026-12-20",
+      "alternate_titles": [],
+      "legacy_ids": [],
+      "external_ids": {
+        "imdb": null,
+        "tvmaze": null,
+        "thetvdb": null
+      },
+      "kind": "sitcom",
+      "medium": "live-action",
+      "country": [
+        "CA"
+      ],
+      "language": "en",
+      "years": {
+        "start": 2010,
+        "end": null
+      },
+      "status": "unknown",
+      "seasons": null,
+      "awards": [
+        {
+          "organization": "Canadian Screen Awards",
+          "category": "Best Comedy Series",
+          "year": 2015,
+          "year_basis": "ceremony_year",
+          "result": "winner",
+          "source_ids": [
+            "canadian-comedy-awards"
+          ],
+          "verification_status": "cross_checked_secondary_reference",
+          "credited_program": "Call Me Fitz"
+        }
+      ],
+      "tags": {
+        "format": "single-cam",
+        "structure": "mixed",
+        "content": null,
+        "devices": [],
+        "setting": [
+          "workplace"
+        ],
+        "themes": [
+          "family",
+          "coworkers"
+        ],
+        "audience": [],
+        "cast": [],
+        "humor": [
+          "dark"
+        ],
+        "tone": [
+          "edgy"
+        ]
+      },
+      "source_ids": [
+        "title-call-me-fitz-2010",
+        "canadian-comedy-awards"
+      ],
+      "field_provenance": {
+        "years": [
+          "title-call-me-fitz-2010"
+        ],
+        "awards": [
+          "canadian-comedy-awards"
+        ],
+        "editorial_fields": "Classification and tags are editorial interpretations. Only a qualifying award example is recorded."
+      },
+      "qualification": {
+        "status": "documented_award_recognition",
+        "is_universally_well_regarded": null,
+        "curation_reasons": [
+          "comedy-series-recognition"
+        ],
+        "evidence": [
+          {
+            "type": "award_recognition",
+            "organization": "Canadian Screen Awards",
+            "category": "Best Comedy Series",
+            "year": 2015,
+            "year_basis": "ceremony_year",
+            "result": "winner",
+            "source_ids": [
+              "canadian-comedy-awards"
+            ],
+            "status": "cross_checked_secondary_reference"
+          }
+        ],
+        "review_required": false,
+        "rule_version": "1.0"
+      },
+      "derived": {
+        "premiere_decade": "2010s",
+        "recorded_award_wins": 1,
+        "cross_checked_award_wins": 1
+      }
+    },
+    {
+      "id": "dan-for-mayor-2010",
+      "title": "Dan for Mayor",
+      "added_on": "2026-12-20",
+      "alternate_titles": [],
+      "legacy_ids": [],
+      "external_ids": {
+        "imdb": null,
+        "tvmaze": null,
+        "thetvdb": null
+      },
+      "kind": "sitcom",
+      "medium": "live-action",
+      "country": [
+        "CA"
+      ],
+      "language": "en",
+      "years": {
+        "start": 2010,
+        "end": null
+      },
+      "status": "unknown",
+      "seasons": null,
+      "awards": [
+        {
+          "organization": "Gemini Awards",
+          "category": "Best Comedy Series",
+          "year": 2010,
+          "year_basis": "ceremony_year",
+          "result": "nominee",
+          "source_ids": [
+            "canadian-comedy-awards"
+          ],
+          "verification_status": "cross_checked_secondary_reference",
+          "credited_program": "Dan for Mayor"
+        }
+      ],
+      "tags": {
+        "format": "single-cam",
+        "structure": "mixed",
+        "content": null,
+        "devices": [],
+        "setting": [
+          "small-town"
+        ],
+        "themes": [
+          "politics",
+          "community"
+        ],
+        "audience": [],
+        "cast": [],
+        "humor": [
+          "satire"
+        ],
+        "tone": [
+          "warm"
+        ]
+      },
+      "source_ids": [
+        "title-dan-for-mayor-2010",
+        "canadian-comedy-awards"
+      ],
+      "field_provenance": {
+        "years": [
+          "title-dan-for-mayor-2010"
+        ],
+        "awards": [
+          "canadian-comedy-awards"
+        ],
+        "editorial_fields": "Classification and tags are editorial interpretations. Only a qualifying award example is recorded."
+      },
+      "qualification": {
+        "status": "documented_award_recognition",
+        "is_universally_well_regarded": null,
+        "curation_reasons": [
+          "comedy-series-recognition"
+        ],
+        "evidence": [
+          {
+            "type": "award_recognition",
+            "organization": "Gemini Awards",
+            "category": "Best Comedy Series",
+            "year": 2010,
+            "year_basis": "ceremony_year",
+            "result": "nominee",
+            "source_ids": [
+              "canadian-comedy-awards"
+            ],
+            "status": "cross_checked_secondary_reference"
+          }
+        ],
+        "review_required": false,
+        "rule_version": "1.0"
+      },
+      "derived": {
+        "premiere_decade": "2010s",
+        "recorded_award_wins": 0,
+        "cross_checked_award_wins": 0
+      }
+    },
+    {
+      "id": "mohawk-girls-2014",
+      "title": "Mohawk Girls",
+      "added_on": "2026-12-20",
+      "alternate_titles": [],
+      "legacy_ids": [],
+      "external_ids": {
+        "imdb": null,
+        "tvmaze": null,
+        "thetvdb": null
+      },
+      "kind": "dramedy",
+      "medium": "live-action",
+      "country": [
+        "CA"
+      ],
+      "language": "en",
+      "years": {
+        "start": 2014,
+        "end": null
+      },
+      "status": "unknown",
+      "seasons": null,
+      "awards": [
+        {
+          "organization": "Canadian Screen Awards",
+          "category": "Best Comedy Series",
+          "year": 2017,
+          "year_basis": "ceremony_year",
+          "result": "nominee",
+          "source_ids": [
+            "canadian-comedy-awards"
+          ],
+          "verification_status": "cross_checked_secondary_reference",
+          "credited_program": "Mohawk Girls"
+        }
+      ],
+      "tags": {
+        "format": "single-cam",
+        "structure": "serialized",
+        "content": null,
+        "devices": [],
+        "setting": [
+          "small-town"
+        ],
+        "themes": [
+          "dating",
+          "friends-hangout"
+        ],
+        "audience": [],
+        "cast": [],
+        "humor": [
+          "witty-banter"
+        ],
+        "tone": [
+          "edgy"
+        ]
+      },
+      "source_ids": [
+        "title-mohawk-girls-2014",
+        "canadian-comedy-awards"
+      ],
+      "field_provenance": {
+        "years": [
+          "title-mohawk-girls-2014"
+        ],
+        "awards": [
+          "canadian-comedy-awards"
+        ],
+        "editorial_fields": "Classification and tags are editorial interpretations. Only a qualifying award example is recorded."
+      },
+      "qualification": {
+        "status": "documented_award_recognition",
+        "is_universally_well_regarded": null,
+        "curation_reasons": [
+          "comedy-series-recognition"
+        ],
+        "evidence": [
+          {
+            "type": "award_recognition",
+            "organization": "Canadian Screen Awards",
+            "category": "Best Comedy Series",
+            "year": 2017,
+            "year_basis": "ceremony_year",
+            "result": "nominee",
+            "source_ids": [
+              "canadian-comedy-awards"
+            ],
+            "status": "cross_checked_secondary_reference"
+          }
+        ],
+        "review_required": false,
+        "rule_version": "1.0"
+      },
+      "derived": {
+        "premiere_decade": "2010s",
+        "recorded_award_wins": 0,
+        "cross_checked_award_wins": 0
+      }
+    },
+    {
+      "id": "seed-2013",
+      "title": "Seed",
+      "added_on": "2026-12-20",
+      "alternate_titles": [],
+      "legacy_ids": [],
+      "external_ids": {
+        "imdb": null,
+        "tvmaze": null,
+        "thetvdb": null
+      },
+      "kind": "sitcom",
+      "medium": "live-action",
+      "country": [
+        "CA"
+      ],
+      "language": "en",
+      "years": {
+        "start": 2013,
+        "end": null
+      },
+      "status": "unknown",
+      "seasons": null,
+      "awards": [
+        {
+          "organization": "Canadian Screen Awards",
+          "category": "Best Comedy Series",
+          "year": 2015,
+          "year_basis": "ceremony_year",
+          "result": "nominee",
+          "source_ids": [
+            "canadian-comedy-awards"
+          ],
+          "verification_status": "cross_checked_secondary_reference",
+          "credited_program": "Seed"
+        }
+      ],
+      "tags": {
+        "format": "single-cam",
+        "structure": "mixed",
+        "content": null,
+        "devices": [],
+        "setting": [
+          "home"
+        ],
+        "themes": [
+          "family",
+          "parenting"
+        ],
+        "audience": [],
+        "cast": [],
+        "humor": [
+          "farce"
+        ],
+        "tone": [
+          "warm"
+        ]
+      },
+      "source_ids": [
+        "title-seed-2013",
+        "canadian-comedy-awards"
+      ],
+      "field_provenance": {
+        "years": [
+          "title-seed-2013"
+        ],
+        "awards": [
+          "canadian-comedy-awards"
+        ],
+        "editorial_fields": "Classification and tags are editorial interpretations. Only a qualifying award example is recorded."
+      },
+      "qualification": {
+        "status": "documented_award_recognition",
+        "is_universally_well_regarded": null,
+        "curation_reasons": [
+          "comedy-series-recognition"
+        ],
+        "evidence": [
+          {
+            "type": "award_recognition",
+            "organization": "Canadian Screen Awards",
+            "category": "Best Comedy Series",
+            "year": 2015,
+            "year_basis": "ceremony_year",
+            "result": "nominee",
+            "source_ids": [
+              "canadian-comedy-awards"
+            ],
+            "status": "cross_checked_secondary_reference"
+          }
+        ],
+        "review_required": false,
+        "rule_version": "1.0"
+      },
+      "derived": {
+        "premiere_decade": "2010s",
+        "recorded_award_wins": 0,
+        "cross_checked_award_wins": 0
+      }
+    },
+    {
+      "id": "second-jen-2016",
+      "title": "Second Jen",
+      "added_on": "2026-12-20",
+      "alternate_titles": [],
+      "legacy_ids": [],
+      "external_ids": {
+        "imdb": null,
+        "tvmaze": null,
+        "thetvdb": null
+      },
+      "kind": "sitcom",
+      "medium": "live-action",
+      "country": [
+        "CA"
+      ],
+      "language": "en",
+      "years": {
+        "start": 2016,
+        "end": null
+      },
+      "status": "unknown",
+      "seasons": null,
+      "awards": [
+        {
+          "organization": "Canadian Screen Awards",
+          "category": "Best Comedy Series",
+          "year": 2019,
+          "year_basis": "ceremony_year",
+          "result": "nominee",
+          "source_ids": [
+            "canadian-comedy-awards"
+          ],
+          "verification_status": "cross_checked_secondary_reference",
+          "credited_program": "Second Jen"
+        }
+      ],
+      "tags": {
+        "format": "single-cam",
+        "structure": "mixed",
+        "content": null,
+        "devices": [],
+        "setting": [
+          "apartment"
+        ],
+        "themes": [
+          "roommates",
+          "race-culture"
+        ],
+        "audience": [],
+        "cast": [],
+        "humor": [
+          "character-driven"
+        ],
+        "tone": [
+          "warm"
+        ]
+      },
+      "source_ids": [
+        "title-second-jen-2016",
+        "canadian-comedy-awards"
+      ],
+      "field_provenance": {
+        "years": [
+          "title-second-jen-2016"
+        ],
+        "awards": [
+          "canadian-comedy-awards"
+        ],
+        "editorial_fields": "Classification and tags are editorial interpretations. Only a qualifying award example is recorded."
+      },
+      "qualification": {
+        "status": "documented_award_recognition",
+        "is_universally_well_regarded": null,
+        "curation_reasons": [
+          "comedy-series-recognition"
+        ],
+        "evidence": [
+          {
+            "type": "award_recognition",
+            "organization": "Canadian Screen Awards",
+            "category": "Best Comedy Series",
+            "year": 2019,
+            "year_basis": "ceremony_year",
+            "result": "nominee",
+            "source_ids": [
+              "canadian-comedy-awards"
+            ],
+            "status": "cross_checked_secondary_reference"
+          }
+        ],
+        "review_required": false,
+        "rule_version": "1.0"
+      },
+      "derived": {
+        "premiere_decade": "2010s",
+        "recorded_award_wins": 0,
+        "cross_checked_award_wins": 0
+      }
+    },
+    {
+      "id": "upper-middle-bogan-2013",
+      "title": "Upper Middle Bogan",
+      "added_on": "2026-12-20",
+      "alternate_titles": [],
+      "legacy_ids": [],
+      "external_ids": {
+        "imdb": null,
+        "tvmaze": null,
+        "thetvdb": null
+      },
+      "kind": "sitcom",
+      "medium": "live-action",
+      "country": [
+        "AU"
+      ],
+      "language": "en",
+      "years": {
+        "start": 2013,
+        "end": null
+      },
+      "status": "unknown",
+      "seasons": null,
+      "awards": [
+        {
+          "organization": "AACTA Awards",
+          "category": "Comedy series / program",
+          "year": 2016,
+          "year_basis": "ceremony_year",
+          "result": "winner",
+          "source_ids": [
+            "aacta-comedy-history"
+          ],
+          "verification_status": "cross_checked_secondary_reference",
+          "credited_program": "Upper Middle Bogan"
+        }
+      ],
+      "tags": {
+        "format": "single-cam",
+        "structure": "mixed",
+        "content": null,
+        "devices": [],
+        "setting": [
+          "suburbs",
+          "home"
+        ],
+        "themes": [
+          "family",
+          "wealth-class-clash"
+        ],
+        "audience": [],
+        "cast": [],
+        "humor": [
+          "satire"
+        ],
+        "tone": [
+          "warm"
+        ]
+      },
+      "source_ids": [
+        "title-upper-middle-bogan-2013",
+        "aacta-comedy-history"
+      ],
+      "field_provenance": {
+        "years": [
+          "title-upper-middle-bogan-2013"
+        ],
+        "awards": [
+          "aacta-comedy-history"
+        ],
+        "editorial_fields": "Classification and tags are editorial interpretations. Only a qualifying award example is recorded."
+      },
+      "qualification": {
+        "status": "documented_award_recognition",
+        "is_universally_well_regarded": null,
+        "curation_reasons": [
+          "comedy-series-recognition"
+        ],
+        "evidence": [
+          {
+            "type": "award_recognition",
+            "organization": "AACTA Awards",
+            "category": "Comedy series / program",
+            "year": 2016,
+            "year_basis": "ceremony_year",
+            "result": "winner",
+            "source_ids": [
+              "aacta-comedy-history"
+            ],
+            "status": "cross_checked_secondary_reference"
+          }
+        ],
+        "review_required": false,
+        "rule_version": "1.0"
+      },
+      "derived": {
+        "premiere_decade": "2010s",
+        "recorded_award_wins": 1,
+        "cross_checked_award_wins": 1
+      }
+    },
+    {
+      "id": "the-family-law-2016",
+      "title": "The Family Law",
+      "added_on": "2026-12-20",
+      "alternate_titles": [],
+      "legacy_ids": [],
+      "external_ids": {
+        "imdb": null,
+        "tvmaze": null,
+        "thetvdb": null
+      },
+      "kind": "dramedy",
+      "medium": "live-action",
+      "country": [
+        "AU"
+      ],
+      "language": "en",
+      "years": {
+        "start": 2016,
+        "end": null
+      },
+      "status": "unknown",
+      "seasons": null,
+      "awards": [
+        {
+          "organization": "AACTA Awards",
+          "category": "Comedy series / program",
+          "year": 2016,
+          "year_basis": "ceremony_year",
+          "result": "nominee",
+          "source_ids": [
+            "aacta-comedy-history"
+          ],
+          "verification_status": "cross_checked_secondary_reference",
+          "credited_program": "The Family Law"
+        }
+      ],
+      "tags": {
+        "format": "single-cam",
+        "structure": "serialized",
+        "content": null,
+        "devices": [],
+        "setting": [
+          "home"
+        ],
+        "themes": [
+          "family",
+          "coming-of-age"
+        ],
+        "audience": [],
+        "cast": [],
+        "humor": [
+          "observational"
+        ],
+        "tone": [
+          "warm"
+        ]
+      },
+      "source_ids": [
+        "title-the-family-law-2016",
+        "aacta-comedy-history"
+      ],
+      "field_provenance": {
+        "years": [
+          "title-the-family-law-2016"
+        ],
+        "awards": [
+          "aacta-comedy-history"
+        ],
+        "editorial_fields": "Classification and tags are editorial interpretations. Only a qualifying award example is recorded."
+      },
+      "qualification": {
+        "status": "documented_award_recognition",
+        "is_universally_well_regarded": null,
+        "curation_reasons": [
+          "comedy-series-recognition"
+        ],
+        "evidence": [
+          {
+            "type": "award_recognition",
+            "organization": "AACTA Awards",
+            "category": "Comedy series / program",
+            "year": 2016,
+            "year_basis": "ceremony_year",
+            "result": "nominee",
+            "source_ids": [
+              "aacta-comedy-history"
+            ],
+            "status": "cross_checked_secondary_reference"
+          }
+        ],
+        "review_required": false,
+        "rule_version": "1.0"
+      },
+      "derived": {
+        "premiere_decade": "2010s",
+        "recorded_award_wins": 0,
+        "cross_checked_award_wins": 0
+      }
+    },
+    {
+      "id": "danger-5-2012",
+      "title": "Danger 5",
+      "added_on": "2026-12-20",
+      "alternate_titles": [],
+      "legacy_ids": [],
+      "external_ids": {
+        "imdb": null,
+        "tvmaze": null,
+        "thetvdb": null
+      },
+      "kind": "sitcom",
+      "medium": "live-action",
+      "country": [
+        "AU"
+      ],
+      "language": "en",
+      "years": {
+        "start": 2012,
+        "end": null
+      },
+      "status": "unknown",
+      "seasons": null,
+      "awards": [
+        {
+          "organization": "AACTA Awards",
+          "category": "Comedy series / program",
+          "year": 2015,
+          "year_basis": "ceremony_year",
+          "result": "nominee",
+          "source_ids": [
+            "aacta-comedy-history"
+          ],
+          "verification_status": "cross_checked_secondary_reference",
+          "credited_program": "Danger 5"
+        }
+      ],
+      "tags": {
+        "format": "single-cam",
+        "structure": "mixed",
+        "content": null,
+        "devices": [],
+        "setting": [
+          "period-60s"
+        ],
+        "themes": [
+          "war",
+          "genre-spoof"
+        ],
+        "audience": [],
+        "cast": [],
+        "humor": [
+          "absurdist"
+        ],
+        "tone": [
+          "zany"
+        ]
+      },
+      "source_ids": [
+        "title-danger-5-2012",
+        "aacta-comedy-history"
+      ],
+      "field_provenance": {
+        "years": [
+          "title-danger-5-2012"
+        ],
+        "awards": [
+          "aacta-comedy-history"
+        ],
+        "editorial_fields": "Classification and tags are editorial interpretations. Only a qualifying award example is recorded."
+      },
+      "qualification": {
+        "status": "documented_award_recognition",
+        "is_universally_well_regarded": null,
+        "curation_reasons": [
+          "comedy-series-recognition"
+        ],
+        "evidence": [
+          {
+            "type": "award_recognition",
+            "organization": "AACTA Awards",
+            "category": "Comedy series / program",
+            "year": 2015,
+            "year_basis": "ceremony_year",
+            "result": "nominee",
+            "source_ids": [
+              "aacta-comedy-history"
+            ],
+            "status": "cross_checked_secondary_reference"
+          }
+        ],
+        "review_required": false,
+        "rule_version": "1.0"
+      },
+      "derived": {
+        "premiere_decade": "2010s",
+        "recorded_award_wins": 0,
+        "cross_checked_award_wins": 0
+      }
     }
   ],
   "normalization_log": [
@@ -141771,11 +147244,11 @@
   "quality_report": {
     "generated_on": "2026-12-20",
     "structural_validation": "pending",
-    "show_count": 307,
+    "show_count": 357,
     "provider_identity_matches": 304,
     "qualification_status_counts": {
       "needs_reputation_evidence": 139,
-      "documented_award_recognition": 141,
+      "documented_award_recognition": 191,
       "sourced_recognition_snapshot": 12,
       "audience_snapshot_threshold": 15
     },
@@ -142095,9 +147568,59 @@
         "widow-s-bay-2026",
         "st-denis-medical-2024",
         "the-fall-and-rise-of-reggie-dinkins-2026",
-        "margos-got-money-troubles-2026"
+        "margos-got-money-troubles-2026",
+        "children-ruin-everything-2022",
+        "north-of-north-2025",
+        "son-of-a-critch-2022",
+        "the-trades-2024",
+        "late-bloomer-2024",
+        "workin-moms-2017",
+        "shelved-2023",
+        "bria-mack-gets-a-life-2023",
+        "dont-even-2024",
+        "the-office-movers-2024",
+        "one-more-time-2024",
+        "sort-of-2021",
+        "astrid-and-lilly-save-the-world-2022",
+        "fakes-2022",
+        "jann-2019",
+        "strays-2021",
+        "fisk-2021",
+        "colin-from-accounts-2022",
+        "deadloch-2023",
+        "utopia-australia-2014",
+        "upright-2019",
+        "gold-diggers-2023",
+        "austin-2024",
+        "bump-2021",
+        "strife-2023",
+        "the-office-australia-2024",
+        "ghosts-australia-2025",
+        "mother-and-son-2023",
+        "top-end-bub-2025",
+        "rosehaven-2016",
+        "aftertaste-2021",
+        "frayed-2019",
+        "preppers-2021",
+        "the-letdown-2017",
+        "no-activity-australia-2015",
+        "the-other-guy-2017",
+        "five-bedrooms-2019",
+        "summer-love-2022",
+        "trailer-park-boys-2001",
+        "little-mosque-on-the-prairie-2007",
+        "mr-d-2012",
+        "less-than-kind-2008",
+        "call-me-fitz-2010",
+        "dan-for-mayor-2010",
+        "mohawk-girls-2014",
+        "seed-2013",
+        "second-jen-2016",
+        "upper-middle-bogan-2013",
+        "the-family-law-2016",
+        "danger-5-2012"
       ],
-      "count": 307
+      "count": 357
     },
     "documented_selection": {
       "purpose": "Default recommendation candidates with at least one explicit award/recognition signal or the stated historical audience-score threshold. These signals are not universal quality judgments.",
@@ -142269,9 +147792,59 @@
         "widow-s-bay-2026",
         "st-denis-medical-2024",
         "the-fall-and-rise-of-reggie-dinkins-2026",
-        "margos-got-money-troubles-2026"
+        "margos-got-money-troubles-2026",
+        "children-ruin-everything-2022",
+        "north-of-north-2025",
+        "son-of-a-critch-2022",
+        "the-trades-2024",
+        "late-bloomer-2024",
+        "workin-moms-2017",
+        "shelved-2023",
+        "bria-mack-gets-a-life-2023",
+        "dont-even-2024",
+        "the-office-movers-2024",
+        "one-more-time-2024",
+        "sort-of-2021",
+        "astrid-and-lilly-save-the-world-2022",
+        "fakes-2022",
+        "jann-2019",
+        "strays-2021",
+        "fisk-2021",
+        "colin-from-accounts-2022",
+        "deadloch-2023",
+        "utopia-australia-2014",
+        "upright-2019",
+        "gold-diggers-2023",
+        "austin-2024",
+        "bump-2021",
+        "strife-2023",
+        "the-office-australia-2024",
+        "ghosts-australia-2025",
+        "mother-and-son-2023",
+        "top-end-bub-2025",
+        "rosehaven-2016",
+        "aftertaste-2021",
+        "frayed-2019",
+        "preppers-2021",
+        "the-letdown-2017",
+        "no-activity-australia-2015",
+        "the-other-guy-2017",
+        "five-bedrooms-2019",
+        "summer-love-2022",
+        "trailer-park-boys-2001",
+        "little-mosque-on-the-prairie-2007",
+        "mr-d-2012",
+        "less-than-kind-2008",
+        "call-me-fitz-2010",
+        "dan-for-mayor-2010",
+        "mohawk-girls-2014",
+        "seed-2013",
+        "second-jen-2016",
+        "upper-middle-bogan-2013",
+        "the-family-law-2016",
+        "danger-5-2012"
       ],
-      "count": 168
+      "count": 218
     },
     "reputation_review_candidates": {
       "purpose": "Retained records needing stronger reputation evidence before entering the default recommendation pool.",
