@@ -54,13 +54,13 @@ for (const [name, p] of Object.entries(examples())) {
 }
 const fresh = emptyProfile();
 assert.equal(rankShows(c, fresh).length, 0);
-assert.equal(rankShows(c, fresh, { includeUnknown: true }).length, 165);
+assert.equal(rankShows(c, fresh, { includeUnknown: true }).length, c.views.documented_selection.count);
 assert.equal(
   rankShows(c, fresh, { includeUnknown: true, includeCandidates: true }).length,
-  304,
+  c.shows.length,
 );
 fresh.viewing[c.views.documented_selection.show_ids[0]] = "seen";
-assert.equal(rankShows(c, fresh, { includeUnknown: true }).length, 164);
+assert.equal(rankShows(c, fresh, { includeUnknown: true }).length, c.views.documented_selection.count - 1);
 const e = ratingEvidence(c, examples().contradictory);
 assert(Object.values(e).some((x) => x.yes.length && x.no.length));
 console.log(
