@@ -88,7 +88,16 @@ function card(show) {
       "",
     )}<button data-id="${escape(show.id)}" data-rate="" ${rating ? "" : "disabled"}>Clear rating</button></div></article>`;
 }
-function filtered() {
+// Future catalog entries can specify added_on (YYYY-MM-DD). Undated
+// originals stay out of this filter, even when their metadata changes.
+function recentlyAdded(show, today) {
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(show.added_on)) return false;
+  const date = Date.parse(show.added_on);
+  return date <= today && today - date < 90 * 86400000 &&
+    new Date(date).toISOString().startsWith(show.added_on);
+}
+
+function filtered(recent) {
   return catalog.shows.filter(
     (s) =>
       (!$("search").value ||
@@ -99,13 +108,17 @@ function filtered() {
       (!$("decade").value ||
         String(Math.floor(s.years.start / 10) * 10) === $("decade").value) &&
       (!$("kind").value || s.kind === $("kind").value) &&
+      (!$("recent").checked || recent.has(s.id)) &&
       (!$("favorites").checked || profile.ratings[s.id] === "fame") &&
       (!$("view-filter").value ||
         statusOf(profile, s.id) === $("view-filter").value),
   );
 }
 function render() {
-  const list = sortShows(filtered(), $("sort").value),
+  const today = Date.parse(new Date().toISOString().slice(0, 10));
+  const recent = new Set(catalog.shows.filter(s => recentlyAdded(s, today)).map(s => s.id));
+  $("recent-count").textContent = recent.size;
+  const list = sortShows(filtered(recent), $("sort").value),
     size = $("compact").checked ? 60 : 30;
   $("shows").classList.toggle("compact", $("compact").checked);
   page = Math.min(page, Math.max(0, Math.ceil(list.length / size) - 1));
@@ -117,7 +130,9 @@ function render() {
       .slice(page * size, (page + 1) * size)
       .map(card)
       .join("") ||
-    ($("favorites").checked && $("favorite-count").textContent === "0"
+    ($("recent").checked && !recent.size
+      ? '<p class="empty">No shows added in the past 90 days. Uncheck New to the Committee to browse the full collection.</p>'
+      : $("favorites").checked && $("favorite-count").textContent === "0"
       ? '<p class="empty">Your Hall of Fame is empty. Uncheck the filter and choose Hall of Fame on a show you love.</p>'
       : '<p class="empty">No shows match. Try a different search or clear your filters.</p>');
   $("page-label").textContent =
@@ -265,7 +280,9 @@ document.addEventListener("click", (event) => {
       ?.focus();
   }
 });
-for (const id of ["search", "decade", "kind", "sort", "favorites"])
+$("favorites").closest("label").insertAdjacentHTML("afterend",
+  '<div><label class="favorites"><input type="checkbox" id="recent"> New to the Committee · last 90 days (<span id="recent-count">0</span>)</label></div>');
+for (const id of ["search", "decade", "kind", "sort", "favorites", "recent"])
   $(id).addEventListener("input", () => {
     page = 0;
     render();
