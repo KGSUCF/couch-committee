@@ -1,9 +1,9 @@
 {
   "meta": {
     "title": "Sitcoms and related English-language comedies, around 1970 onward",
-    "version": "3.2.0",
-    "built_on": "2026-12-20",
-    "show_count": 357,
+    "version": "3.3.0",
+    "built_on": "2026-12-26",
+    "show_count": 358,
     "scope": {
       "language": "English or predominantly English",
       "countries": "Any; production country claims remain attributed where not independently checked.",
@@ -121,6 +121,13 @@
         "date": "2026-12-20",
         "changes": [
           "Added Canadian and Australian scripted comedies with series award evidence. End dates and seasons left open where not reviewed."
+        ]
+      },
+      {
+        "version": "3.3.0",
+        "date": "2026-12-26",
+        "changes": [
+          "Added My Boys (2006–2010) with Jordana Spiro’s Gracie Award for her lead performance."
         ]
       }
     ],
@@ -17092,6 +17099,20 @@
       "kind": "series_reference",
       "url": "https://en.wikipedia.org/wiki/Danger_5",
       "accessed_on": "2026-12-20"
+    },
+    "title-my-boys-2006": {
+      "id": "title-my-boys-2006",
+      "title": "My Boys — series reference",
+      "kind": "series_reference",
+      "url": "https://en.wikipedia.org/wiki/My_Boys",
+      "accessed_on": "2026-12-26"
+    },
+    "gracie-my-boys-2007": {
+      "id": "gracie-my-boys-2007",
+      "title": "Gracie Award Winners Named — Multichannel News",
+      "kind": "award_reference",
+      "url": "https://www.nexttv.com/news/gracie-award-winners-named-293179",
+      "accessed_on": "2026-12-26"
     }
   },
   "id_aliases": {
@@ -146859,6 +146880,126 @@
         "recorded_award_wins": 0,
         "cross_checked_award_wins": 0
       }
+    },
+    {
+      "id": "my-boys-2006",
+      "title": "My Boys",
+      "added_on": "2026-12-26",
+      "alternate_titles": [],
+      "legacy_ids": [],
+      "external_ids": {
+        "imdb": null,
+        "tvmaze": null,
+        "thetvdb": null
+      },
+      "kind": "sitcom",
+      "medium": "live-action",
+      "country": [
+        "US"
+      ],
+      "language": "en",
+      "years": {
+        "start": 2006,
+        "end": 2010
+      },
+      "status": "ended",
+      "seasons": 4,
+      "awards": [
+        {
+          "organization": "Gracie Allen Awards",
+          "category": "Female Lead in a Comedy Series (Jordana Spiro)",
+          "year": 2007,
+          "year_basis": "ceremony_year",
+          "result": "winner",
+          "source_ids": [
+            "gracie-my-boys-2007"
+          ],
+          "verification_status": "cross_checked_secondary_reference",
+          "credited_program": "My Boys",
+          "recipient": "Jordana Spiro"
+        }
+      ],
+      "tags": {
+        "format": "single-cam",
+        "structure": "mixed",
+        "content": null,
+        "devices": [
+          "narration"
+        ],
+        "setting": [
+          "big-city",
+          "apartment",
+          "bar-restaurant"
+        ],
+        "themes": [
+          "friends-hangout",
+          "dating",
+          "sports",
+          "career-woman"
+        ],
+        "audience": [
+          "adult"
+        ],
+        "cast": [
+          "female-led",
+          "ensemble"
+        ],
+        "humor": [
+          "witty-banter",
+          "character-driven"
+        ],
+        "tone": [
+          "warm"
+        ]
+      },
+      "source_ids": [
+        "title-my-boys-2006",
+        "gracie-my-boys-2007"
+      ],
+      "field_provenance": {
+        "years": [
+          "title-my-boys-2006"
+        ],
+        "seasons": [
+          "title-my-boys-2006"
+        ],
+        "awards": [
+          "gracie-my-boys-2007"
+        ],
+        "editorial_fields": "Tags reflect the premise and style of the series."
+      },
+      "qualification": {
+        "status": "sourced_recognition_snapshot",
+        "is_universally_well_regarded": null,
+        "curation_reasons": [
+          "acting-award"
+        ],
+        "evidence": [
+          {
+            "type": "award_recognition",
+            "organization": "Gracie Allen Awards",
+            "category": "Female Lead in a Comedy Series (Jordana Spiro)",
+            "year": 2007,
+            "year_basis": "ceremony_year",
+            "result": "winner",
+            "source_ids": [
+              "gracie-my-boys-2007"
+            ],
+            "status": "cross_checked_secondary_reference"
+          }
+        ],
+        "review_required": false,
+        "rule_version": "1.0"
+      },
+      "derived": {
+        "premiere_decade": "2000s",
+        "recorded_award_wins": 1,
+        "cross_checked_award_wins": 1
+      },
+      "premiere_date": "2006-11-28",
+      "networks": [
+        "TBS"
+      ]
     }
   ],
   "normalization_log": [
@@ -147242,14 +147383,14 @@
     }
   ],
   "quality_report": {
-    "generated_on": "2026-12-20",
+    "generated_on": "2026-12-26",
     "structural_validation": "pending",
-    "show_count": 357,
+    "show_count": 358,
     "provider_identity_matches": 304,
     "qualification_status_counts": {
       "needs_reputation_evidence": 139,
       "documented_award_recognition": 191,
-      "sourced_recognition_snapshot": 12,
+      "sourced_recognition_snapshot": 13,
       "audience_snapshot_threshold": 15
     },
     "reputation_evidence_needed_count": 139,
@@ -147618,9 +147759,10 @@
         "second-jen-2016",
         "upper-middle-bogan-2013",
         "the-family-law-2016",
-        "danger-5-2012"
+        "danger-5-2012",
+        "my-boys-2006"
       ],
-      "count": 357
+      "count": 358
     },
     "documented_selection": {
       "purpose": "Default recommendation candidates with at least one explicit award/recognition signal or the stated historical audience-score threshold. These signals are not universal quality judgments.",
@@ -147842,9 +147984,10 @@
         "second-jen-2016",
         "upper-middle-bogan-2013",
         "the-family-law-2016",
-        "danger-5-2012"
+        "danger-5-2012",
+        "my-boys-2006"
       ],
-      "count": 218
+      "count": 219
     },
     "reputation_review_candidates": {
       "purpose": "Retained records needing stronger reputation evidence before entering the default recommendation pool.",
